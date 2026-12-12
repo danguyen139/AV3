@@ -34,6 +34,6 @@ python scripts/validate-question-bank.py
 | [docs/design-guidelines.md](./docs/design-guidelines.md) | Hệ thống thiết kế mobile-first (iPhone 15 Plus), màu Light/Dark, typography & accessibility |
 | [docs/code-standards.md](./docs/code-standards.md) | Tổ chức thư mục, quy chuẩn modular JS/CSS, naming và kiểm thử |
 | [docs/deployment-guide.md](./docs/deployment-guide.md) | Lưu ý deploy GitHub Pages dưới subpath `/AV3/` |
+| [docs/codebase-summary.md](./docs/codebase-summary.md) | Bản đồ tệp tin và vai trò từng module |
+| [docs/system-architecture.md](./docs/system-architecture.md) | Luồng dữ liệu, thuật toán 80/20, state machine và lưu trữ phiên |
 | [.agent/workflows/deploy.md](./.agent/workflows/deploy.md) | Quy trình đẩy code lên nhánh `main` |
-
-> **Ghi chú:** Các tài liệu mô tả mã nguồn (`docs/codebase-summary.md`, `docs/system-architecture.md`) chưa được tạo ở giai đoạn khởi tạo này và sẽ được bổ sung khi bắt đầu xây dựng mã nguồn ứng dụng.
