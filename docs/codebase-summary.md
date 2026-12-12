@@ -20,7 +20,7 @@
 | `js/theme-controller.js` | Điều khiển đổi theme (`Auto`/`Light`/`Dark`), nút chuyển nhanh và đồng bộ tab |
 | `js/main.js` | State machine điều phối luồng làm bài, popover menu góc, phím tắt và `<dialog>` đặt lại phiên |
 | `data/questions-part2.json` | Ngân hàng 172 câu Phần 2 (60 câu `[RA THI]` trọng số 5; 112 câu khác trọng số 3) |
-| `data/questions-part1-generated.json` | Ngân hàng 80 câu biến thể Phần 1 (trọng số 1) |
+| `data/questions-part1-generated.json` | Ngân hàng 176 câu biến thể Phần 1 (trọng số 1) |
 | `data/source/` | Bản lưu trữ Markdown độc lập từ PDF nguồn (`an3-part1-lessons.md`, `an3-part2-exam-bank.md`) |
 | `scripts/build-part2-json.py` | Chuyển `an3-part2-exam-bank.md` thành `data/questions-part2.json` |
 | `scripts/validate-question-bank.py` | Kiểm tra cấu trúc, phát hiện lộ đáp án và tính tỷ lệ xác suất 2 tầng |

@@ -8,7 +8,7 @@ Tài liệu thiết lập hệ thống thiết kế mobile-first cho **AV3**, t�
 - **Giảm nhiễu tập trung nội dung (Content-First Noise Reduction):**
   - Không dùng popup, modal quảng bá hay màn hình chào chắn lối khi mở trang — vào thẳng giao diện làm bài.
   - Header gọn (`< 12%` chiều cao viewport): hàng trên gồm thương hiệu `AV3 — English 3`, nút chuyển nhanh Light/Dark + vạch ngăn `|` + nút menu góc mở popover (`Auto / Light / Dark` và `Reset session`); hàng dưới là **4 stat card bằng nhau** (`Done`, `Correct`, `Wrong`, `Accuracy`).
-  - Mỗi thẻ câu hỏi hiển thị badge 3 tầng gọn ở góc trên để phân biệt rõ nguồn & mức ưu tiên: **`Exam Focus`** (60 câu `[RA THI]`, icon sao vàng), **`Exam Bank`** (112 câu Phần 2 còn lại, icon bookmark xanh), và **`Practice`** (80 câu biến thể Phần 1, icon sách).
+  - Mỗi thẻ câu hỏi hiển thị badge 3 tầng gọn ở góc trên để phân biệt rõ nguồn & mức ưu tiên: **`Exam Focus`** (60 câu `[RA THI]`, icon sao vàng), **`Exam Bank`** (112 câu Phần 2 còn lại, icon bookmark xanh), và **`Practice`** (176 câu biến thể Phần 1, icon sách).
   - Toàn bộ giao diện người dùng và giải thích đáp án hiển thị 100% bằng tiếng Anh (`<html lang="en">`).
   - Đặt phương án trả lời và nút hành động chính trong **vùng dễ chạm bằng một tay (thumb zone)** ở nửa dưới màn hình.
 - **Viewport & Safe Areas (iPhone 15 Plus):**
