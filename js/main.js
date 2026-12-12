@@ -1,4 +1,4 @@
-import { loadQuestionBank } from './question-bank.js?v=3';
+import { loadQuestionBank } from './question-bank.js?v=4';
 import {
   evaluateAttempt,
   pickNextQuestion,

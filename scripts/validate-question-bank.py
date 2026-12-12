@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate data/questions-part2.json and data/questions-part1-generated.json."""
+"""Validate data/questions-part2.json, data/questions-unit5-6-focus.json, and data/questions-part1-generated.json."""
 
 from __future__ import annotations
 
@@ -11,6 +11,7 @@ import sys
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA_FILES = [
     REPO_ROOT / "data" / "questions-part2.json",
+    REPO_ROOT / "data" / "questions-unit5-6-focus.json",
     REPO_ROOT / "data" / "questions-part1-generated.json",
 ]
 
@@ -146,6 +147,11 @@ def validate() -> int:
                     errors.append(f"{loc}: part2 examFocus must have weight=5, priority='exam-focus'")
                 if ef is False and (w != 3 or prio != "high"):
                     errors.append(f"{loc}: part2 non-examFocus must have weight=3, priority='high'")
+            elif src == "unit5_6_focus":
+                if ef is not True or w != 3 or prio != "exam-focus":
+                    errors.append(
+                        f"{loc}: unit5_6_focus must have examFocus=true, weight=3, priority='exam-focus'"
+                    )
             elif src == "part1_generated":
                 if ef is not False or w != 1 or prio != "practice":
                     errors.append(
@@ -156,32 +162,36 @@ def validate() -> int:
 
             all_items.append(q)
 
-    # Summary statistics (two-stage pool sampling: 80% Part 2 / 20% Part 1 variants)
-    part2_pool_prob = 0.80
+    # Summary statistics (two-stage pool sampling: 80% Exam Pool / 20% Part 1 variants)
+    exam_pool_prob = 0.80
     part1_pool_prob = 0.20
 
     t_focus = [q for q in all_items if q["source"] == "part2" and q["examFocus"]]
     t_high = [q for q in all_items if q["source"] == "part2" and not q["examFocus"]]
-    t_part2 = t_focus + t_high
+    t_u56 = [q for q in all_items if q["source"] == "unit5_6_focus"]
+    t_exam = t_focus + t_high + t_u56
     t_p1 = [q for q in all_items if q["source"] == "part1_generated"]
 
     w_focus = sum(q["weight"] for q in t_focus)
     w_high = sum(q["weight"] for q in t_high)
-    w_part2 = (w_focus + w_high) or 1
+    w_u56 = sum(q["weight"] for q in t_u56)
+    w_exam = (w_focus + w_high + w_u56) or 1
     w_p1 = sum(q["weight"] for q in t_p1)
 
-    p_focus = 100.0 * part2_pool_prob * (w_focus / w_part2)
-    p_high = 100.0 * part2_pool_prob * (w_high / w_part2)
-    p_part2 = 100.0 * part2_pool_prob
+    p_focus = 100.0 * exam_pool_prob * (w_focus / w_exam)
+    p_high = 100.0 * exam_pool_prob * (w_high / w_exam)
+    p_u56 = 100.0 * exam_pool_prob * (w_u56 / w_exam)
+    p_exam = 100.0 * exam_pool_prob
     p_p1 = 100.0 * part1_pool_prob
 
-    print("=== QUESTION BANK SUMMARY (Two-stage: 80% Part 2 / 20% Part 1) ===")
+    print("=== QUESTION BANK SUMMARY (Two-stage: 80% Exam Pool / 20% Part 1) ===")
     for label, count, gw, pct in [
-        ("Part 2 [RA THI] (weight=5)", len(t_focus), w_focus, p_focus),
-        ("Part 2 other    (weight=3)", len(t_high), w_high, p_high),
-        ("Part 2 TOTAL              ", len(t_part2), w_part2, p_part2),
-        ("Part 1 variants (weight=1)", len(t_p1), w_p1, p_p1),
-        ("ALL QUESTIONS             ", len(all_items), w_part2 + w_p1, p_part2 + p_p1),
+        ("Part 2 [RA THI]       (weight=5)", len(t_focus), w_focus, p_focus),
+        ("Part 2 other          (weight=3)", len(t_high), w_high, p_high),
+        ("Unit 5-6 Zoom [RA THI](weight=3)", len(t_u56), w_u56, p_u56),
+        ("Exam Pool TOTAL                 ", len(t_exam), w_exam, p_exam),
+        ("Part 1 variants       (weight=1)", len(t_p1), w_p1, p_p1),
+        ("ALL QUESTIONS                   ", len(all_items), w_exam + w_p1, p_exam + p_p1),
     ]:
         print(f"  {label}: {count:3d} questions | pool weight = {gw:4d} | effective = {pct:5.1f}%")
 

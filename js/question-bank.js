@@ -1,5 +1,6 @@
-const PART2_PATH = './data/questions-part2.json';
-const PART1_PATH = './data/questions-part1-generated.json';
+const PART2_PATH = './data/questions-part2.json?v=4';
+const UNIT56_PATH = './data/questions-unit5-6-focus.json?v=4';
+const PART1_PATH = './data/questions-part1-generated.json?v=4';
 
 /**
  * Validate an individual question object loaded from JSON.
@@ -58,12 +59,13 @@ async function fetchJsonPool(path, label) {
 }
 
 /**
- * Load both Part 2 (80% source) and Part 1 generated variants (20% source).
+ * Load the 80% Exam Pool (Part 2 + Unit 5-6 Zoom focus) and 20% Part 1 practice pool.
  */
 export async function loadQuestionBank() {
-  const [part2Pool, part1Pool] = await Promise.all([
+  const [part2ExamBank, unit56Focus, part1Pool] = await Promise.all([
     fetchJsonPool(PART2_PATH, 'Part 2 exam bank'),
+    fetchJsonPool(UNIT56_PATH, 'Unit 5-6 Zoom focus bank'),
     fetchJsonPool(PART1_PATH, 'Part 1 practice bank'),
   ]);
-  return { part2Pool, part1Pool };
+  return { part2Pool: [...part2ExamBank, ...unit56Focus], part1Pool };
 }

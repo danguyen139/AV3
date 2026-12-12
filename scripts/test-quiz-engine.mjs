@@ -24,9 +24,13 @@ import {
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..');
 
-const part2Pool = JSON.parse(
+const part2Raw = JSON.parse(
   fs.readFileSync(path.join(repoRoot, 'data', 'questions-part2.json'), 'utf8')
 );
+const unit56Pool = JSON.parse(
+  fs.readFileSync(path.join(repoRoot, 'data', 'questions-unit5-6-focus.json'), 'utf8')
+);
+const part2Pool = [...part2Raw, ...unit56Pool];
 const part1Pool = JSON.parse(
   fs.readFileSync(path.join(repoRoot, 'data', 'questions-part1-generated.json'), 'utf8')
 );
@@ -66,31 +70,48 @@ function createThrowingStorage() {
   assert.equal(PART2_PROBABILITY, 0.8);
   const rng = createSeededRng(42);
   const runs = 10000;
-  let part2Count = 0;
-  let examFocusCount = 0;
+  let examPoolCount = 0;
+  let part2FocusCount = 0;
+  let unit56Count = 0;
+  let totalFocusCount = 0;
 
   for (let i = 0; i < runs; i += 1) {
     const q = pickNextQuestion(part2Pool, part1Pool, [], rng);
-    if (q.source === 'part2') {
-      part2Count += 1;
+    if (q.source === 'part2' || q.source === 'unit5_6_focus') {
+      examPoolCount += 1;
       if (q.examFocus) {
-        examFocusCount += 1;
+        totalFocusCount += 1;
+      }
+      if (q.source === 'part2' && q.examFocus) {
+        part2FocusCount += 1;
+      } else if (q.source === 'unit5_6_focus') {
+        unit56Count += 1;
       }
     }
   }
 
-  const part2Pct = (part2Count / runs) * 100;
-  const focusPct = (examFocusCount / runs) * 100;
+  const examPoolPct = (examPoolCount / runs) * 100;
+  const part2FocusPct = (part2FocusCount / runs) * 100;
+  const unit56Pct = (unit56Count / runs) * 100;
+  const totalFocusPct = (totalFocusCount / runs) * 100;
   assert.ok(
-    part2Pct >= 78 && part2Pct <= 82,
-    `Part 2 ratio ${part2Pct.toFixed(2)}% outside [78%, 82%]`
+    examPoolPct >= 78 && examPoolPct <= 82,
+    `Exam pool ratio ${examPoolPct.toFixed(2)}% outside [78%, 82%]`
   );
   assert.ok(
-    focusPct >= 35.7 && focusPct <= 39.7,
-    `[RA THI] ratio ${focusPct.toFixed(2)}% outside [35.7%, 39.7%]`
+    part2FocusPct >= 24.0 && part2FocusPct <= 28.0,
+    `Part 2 [RA THI] ratio ${part2FocusPct.toFixed(2)}% outside [24.0%, 28.0%]`
+  );
+  assert.ok(
+    unit56Pct >= 22.9 && unit56Pct <= 26.9,
+    `Unit 5-6 Zoom [RA THI] ratio ${unit56Pct.toFixed(2)}% outside [22.9%, 26.9%]`
+  );
+  assert.ok(
+    totalFocusPct >= 48.5 && totalFocusPct <= 53.3,
+    `Total examFocus ratio ${totalFocusPct.toFixed(2)}% outside [48.5%, 53.3%]`
   );
   console.log(
-    `Monte Carlo (N=${runs}): Part 2 = ${part2Pct.toFixed(2)}%, [RA THI] = ${focusPct.toFixed(2)}%`
+    `Monte Carlo (N=${runs}): Exam Pool = ${examPoolPct.toFixed(2)}%, Part 2 [RA THI] = ${part2FocusPct.toFixed(2)}%, Unit 5-6 Zoom = ${unit56Pct.toFixed(2)}%, Total Exam Focus = ${totalFocusPct.toFixed(2)}%`
   );
 }
 
@@ -127,18 +148,20 @@ function createThrowingStorage() {
 
 // 4. Shuffled question preserves correct text mapping and actually varies order
 {
-  const q = part2Pool.find((item) => !item.preserveOptionOrder);
-  assert.ok(q);
-  const expectedAnswerText = q.options[q.answerIndex];
-  const rng = createSeededRng(7);
-  const seenOrders = new Set();
+  for (const sample of [part2Pool.find((item) => !item.preserveOptionOrder), unit56Pool[0]]) {
+    assert.ok(sample);
+    assert.equal(sample.preserveOptionOrder, false);
+    const expectedAnswerText = sample.options[sample.answerIndex];
+    const rng = createSeededRng(7);
+    const seenOrders = new Set();
 
-  for (let i = 0; i < 500; i += 1) {
-    const view = prepareQuestionView(q, rng);
-    assert.equal(view.options[view.correctIndex], expectedAnswerText);
-    seenOrders.add(view.options.join('|'));
+    for (let i = 0; i < 500; i += 1) {
+      const view = prepareQuestionView(sample, rng);
+      assert.equal(view.options[view.correctIndex], expectedAnswerText);
+      seenOrders.add(view.options.join('|'));
+    }
+    assert.ok(seenOrders.size > 1, `Expected Fisher-Yates shuffle to vary option order for ${sample.id}`);
   }
-  assert.ok(seenOrders.size > 1, 'Expected Fisher-Yates shuffle to vary option order');
 }
 
 // 5. evaluateAttempt must not leak answer info
