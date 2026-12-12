@@ -1,0 +1,3270 @@
+[
+  {
+    "id": "p2-s1-01",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "passive-voice",
+    "prompt": "He ____ in a small village in Paris in 1945.",
+    "options": [
+      "was born",
+      "was given",
+      "is given",
+      "is taught"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Quá khứ đơn bị động - năm 1945"
+  },
+  {
+    "id": "p2-s1-02",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "passive-voice",
+    "prompt": "I ____ a gold medal in swimming when I studied at high-school.",
+    "options": [
+      "was born",
+      "was given",
+      "is given",
+      "is taught"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Quá khứ đơn bị động - được trao tặng"
+  },
+  {
+    "id": "p2-s1-03",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "passive-voice",
+    "prompt": "He ____ 20 USD for pocket money almost every day.",
+    "options": [
+      "was born",
+      "was given",
+      "is given",
+      "is taught"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Hiện tại đơn bị động - every day"
+  },
+  {
+    "id": "p2-s1-04",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "passive-voice",
+    "prompt": "My son ____ by his mother 5 days a week.",
+    "options": [
+      "was born",
+      "was given",
+      "is given",
+      "is taught"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Hiện tại đơn bị động - 5 days a week"
+  },
+  {
+    "id": "p2-s1-05",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "passive-voice",
+    "prompt": "The letter ____ to me 5 days ago, but I don't know who sent it to me.",
+    "options": [
+      "is sent",
+      "was sent",
+      "is sold",
+      "was sold"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Quá khứ đơn bị động - 5 days ago"
+  },
+  {
+    "id": "p2-s1-06",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "passive-voice",
+    "prompt": "The email from John ____ to her every weekend, but she never replies.",
+    "options": [
+      "is sent",
+      "was sent",
+      "is sold",
+      "was sold"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Hiện tại đơn bị động - every weekend"
+  },
+  {
+    "id": "p2-s1-07",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "passive-voice",
+    "prompt": "Food ____ at the convenience store 24 hours a day, 7 days a week.",
+    "options": [
+      "is sent",
+      "was sent",
+      "is sold",
+      "was sold"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Hiện tại đơn bị động - được bán"
+  },
+  {
+    "id": "p2-s1-08",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "passive-voice",
+    "prompt": "My house ____ to a rich man in the town.",
+    "options": [
+      "is sent",
+      "was sent",
+      "is sold",
+      "was sold"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Quá khứ đơn bị động - đã được bán"
+  },
+  {
+    "id": "p2-s1-09",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "time-clauses",
+    "prompt": "He called me ____ he arrived New York. He did it as he had promised!",
+    "options": [
+      "when",
+      "as soon as",
+      "before",
+      "on"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Ngay khi anh ấy đến New York"
+  },
+  {
+    "id": "p2-s1-10",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "time-clauses",
+    "prompt": "They were driving to work ____ a truck hit them yesterday.",
+    "options": [
+      "when",
+      "as soon as",
+      "before",
+      "on"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Hành động đang diễn ra thì hành động khác xen vào"
+  },
+  {
+    "id": "p2-s1-11",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "time-clauses",
+    "prompt": "_______ hearing the news of his mother's death, he was very sad.",
+    "options": [
+      "When",
+      "As soon as",
+      "Before",
+      "On"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "On + V-ing = Ngay khi vừa nghe tin..."
+  },
+  {
+    "id": "p2-s1-12",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "time-clauses",
+    "prompt": "_______ he cooks, he washes his hand carefully.",
+    "options": [
+      "When",
+      "As soon as",
+      "Before",
+      "On"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Trước khi nấu ăn, anh ấy rửa tay kỹ"
+  },
+  {
+    "id": "p2-s1-13",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "time-clauses",
+    "prompt": "The chef decorated the dish with spring onion ____ he completed it.",
+    "options": [
+      "when",
+      "as soon as",
+      "before",
+      "after"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Trang trí món ăn sau khi hoàn thành"
+  },
+  {
+    "id": "p2-s1-14",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "time-clauses",
+    "prompt": "_______ they are melted, add some salt and green pepper.",
+    "options": [
+      "Once",
+      "As soon as",
+      "Before",
+      "On"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Một khi chúng đã tan chảy, hãy thêm muối và tiêu xanh"
+  },
+  {
+    "id": "p2-s1-15",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "He ____ the cake in the microwave yesterday.",
+    "options": [
+      "baked",
+      "fried",
+      "melted",
+      "roasted"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Nướng bánh"
+  },
+  {
+    "id": "p2-s1-16",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "Beefsteak is a kind of ____ beef.",
+    "options": [
+      "baked",
+      "fried",
+      "melted",
+      "roasted"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Thịt bò nướng/quay"
+  },
+  {
+    "id": "p2-s1-17",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "I love to ____ eggs when cooking them. I don't like greasy food.",
+    "options": [
+      "boil",
+      "grill",
+      "roast",
+      "fried"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Luộc trứng - vì không thích đồ dầu mỡ"
+  },
+  {
+    "id": "p2-s1-18",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "My son loves ____ potato a lot.",
+    "options": [
+      "boil",
+      "grill",
+      "roast",
+      "fried"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Khoai tây chiên - fried potato"
+  },
+  {
+    "id": "p2-s1-19",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "People who suffer heart sickness shouldn't eat ____ food.",
+    "options": [
+      "bland",
+      "salty",
+      "sour",
+      "spicy"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Người bệnh tim không nên ăn đồ mặn"
+  },
+  {
+    "id": "p2-s1-20",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "He gets stomachache so his doctor advised him not to eat ____ food and drinks.",
+    "options": [
+      "bland",
+      "salty",
+      "sour",
+      "spicy"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Đáp án bài học chọn C. sour hoặc D. spicy - lưu ý trên phiếu đáp án tô D. spicy; trong ảnh gốc khác tô C. sour. Cần chú ý đề gốc của trường"
+  },
+  {
+    "id": "p2-s1-21",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "Thai food is so hot and ____, but it's good and delicious.",
+    "options": [
+      "bland",
+      "salty",
+      "sour",
+      "spicy"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Đồ ăn Thái nóng và cay"
+  },
+  {
+    "id": "p2-s1-22",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "This dish is bad and ____, and it isn't worth the price!",
+    "options": [
+      "bland",
+      "salty",
+      "sour",
+      "spicy"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Món ăn dở và nhạt nhẽo"
+  },
+  {
+    "id": "p2-s1-23",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "He is ____! He makes me comfortable when talking with him.",
+    "options": [
+      "sweet",
+      "salty",
+      "bitter",
+      "spicy"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Ngọt ngào, dễ mến"
+  },
+  {
+    "id": "p2-s1-24",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "This beef is too ____ for me to eat. I have lost 10 teeth, you know!",
+    "options": [
+      "chewy",
+      "creamy",
+      "juicy",
+      "sticky"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Thịt bò quá dai"
+  },
+  {
+    "id": "p2-s1-25",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "This kind of ____ rice is used to make our traditional cake.",
+    "options": [
+      "chewy",
+      "creamy",
+      "juicy",
+      "sticky"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Gạo nếp - sticky rice"
+  },
+  {
+    "id": "p2-s1-26",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "food-vocabulary",
+    "prompt": "These cookies are ____ that meets many people's taste.",
+    "options": [
+      "chewy",
+      "clumsy",
+      "juicy",
+      "crunchy"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Bánh quy giòn rụm"
+  },
+  {
+    "id": "p2-s1-27",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "word-forms",
+    "prompt": "He is a ____ staff in the company, I think we should give him a pay-rise.",
+    "options": [
+      "qualify",
+      "qualification",
+      "qualified",
+      "unqualified"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Tính từ: nhân viên có đủ năng lực/trình độ"
+  },
+  {
+    "id": "p2-s1-28",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "word-forms",
+    "prompt": "What ____ have you got, Peter?",
+    "options": [
+      "qualify",
+      "qualifications",
+      "qualified",
+      "unqualified"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Danh từ: bằng cấp/trình độ chuyên môn"
+  },
+  {
+    "id": "p2-s1-29",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "word-forms",
+    "prompt": "I think that Mary Smith is ____ for the project. We should look for someone to replace her.",
+    "options": [
+      "qualify",
+      "qualification",
+      "qualified",
+      "unqualified"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Tính từ: không đủ năng lực nên cần tìm người thay thế"
+  },
+  {
+    "id": "p2-s1-30",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 1",
+    "topic": "word-forms",
+    "prompt": "Alan is a ____ man but he is very popular to young ladies.",
+    "options": [
+      "short",
+      "shorten",
+      "shortage",
+      "shorts"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Tính từ đứng trước danh từ 'man': người đàn ông thấp"
+  },
+  {
+    "id": "p2-s1-31",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "verb-patterns",
+    "prompt": "I look forward to ____ your reply email.",
+    "options": [
+      "received",
+      "receive",
+      "receiving",
+      "receives"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Cấu trúc: look forward to + V-ing"
+  },
+  {
+    "id": "p2-s1-32",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "verb-patterns",
+    "prompt": "They had ____ the email before we came yesterday.",
+    "options": [
+      "received",
+      "receive",
+      "receiving",
+      "receives"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Quá khứ hoàn thành: had + V3/ed"
+  },
+  {
+    "id": "p2-s1-33",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "verb-patterns",
+    "prompt": "I was really excited when I ____ his gift last weekend.",
+    "options": [
+      "received",
+      "receive",
+      "receiving",
+      "receives"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Quá khứ đơn: last weekend"
+  },
+  {
+    "id": "p2-s1-34",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "verb-patterns",
+    "prompt": "My duties include ____ supplies from facility department.",
+    "options": [
+      "received",
+      "receive",
+      "receiving",
+      "receives"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Sau động từ 'include' + V- ing"
+  },
+  {
+    "id": "p2-s1-35",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "verb-patterns",
+    "prompt": "He objected to ____ cargo from TNT company.",
+    "options": [
+      "received",
+      "receive",
+      "receiving",
+      "receives"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Cấu trúc: object to + V-ing = phản đối việc gì"
+  },
+  {
+    "id": "p2-s1-36",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "quantifiers",
+    "prompt": "I have ____ money in the bank now.",
+    "options": [
+      "few",
+      "lots of",
+      "much",
+      "many"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Câu khẳng định + danh từ không đếm được 'money'"
+  },
+  {
+    "id": "p2-s1-37",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "quantifiers",
+    "prompt": "She doesn't earn ____ money in that company.",
+    "options": [
+      "few",
+      "lots of",
+      "much",
+      "many"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Câu phủ định + danh từ không đếm được 'money'"
+  },
+  {
+    "id": "p2-s1-38",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "quantifiers",
+    "prompt": "We have ____ coffee in the jar. We need to buy some.",
+    "options": [
+      "few",
+      "lots of",
+      "much",
+      "little"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Rất ít, không đủ dùng + danh từ không đếm được 'coffee'"
+  },
+  {
+    "id": "p2-s1-39",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "quantifiers",
+    "prompt": "I have ____ friends so I feel lonely.",
+    "options": [
+      "few",
+      "lots of",
+      "much",
+      "many"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Rất ít bạn nên cảm thấy cô đơn + danh từ đếm được số nhiều 'friends'"
+  },
+  {
+    "id": "p2-s1-40",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "quantifiers",
+    "prompt": "How ____ people are there in the meeting.",
+    "options": [
+      "few",
+      "long",
+      "much",
+      "many"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "How many + danh từ đếm được số nhiều 'people'"
+  },
+  {
+    "id": "p2-s1-41",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "quantifiers",
+    "prompt": "_______ wild animals they caught yesterday were enough to open a mini-zoo in the city.",
+    "options": [
+      "Most of",
+      "Most",
+      "Almost",
+      "All"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Cụm 'wild animals they caught' đã xác định cụ thể"
+  },
+  {
+    "id": "p2-s1-42",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "quantifiers",
+    "prompt": "_______ every man like to talk about sports and work.",
+    "options": [
+      "Most of",
+      "Most",
+      "Almost",
+      "Each"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Cụm cố định: Almost every + N = Hầu như mọi..."
+  },
+  {
+    "id": "p2-s1-43",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 1",
+    "topic": "quantifiers",
+    "prompt": "Why did ____ all staff attend the meeting yesterday?",
+    "options": [
+      "most of",
+      "most",
+      "almost",
+      "each"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Cụm cố định: almost all + N = hầu như tất cả..."
+  },
+  {
+    "id": "p2-s2-01",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "He ____ flowers to her everyday.",
+    "options": [
+      "send",
+      "sending",
+      "to send",
+      "sends"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-02",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "She ____ her assignment today.",
+    "options": [
+      "send",
+      "is sending",
+      "to send",
+      "sends"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-03",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "My father ____ at the present time because he is very tired.",
+    "options": [
+      "sleeps",
+      "is sleeping",
+      "slept",
+      "sleep"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-04",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "I always ____ up very early for work.",
+    "options": [
+      "gets",
+      "get",
+      "am getting",
+      "getting"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-05",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "I ____ to Paris this weekend.",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "am going"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-06",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "Peter ____ home late after work.",
+    "options": [
+      "always gets",
+      "always get",
+      "is always getting",
+      "works"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-07",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "She ____ dinner for the family now.",
+    "options": [
+      "cooks",
+      "is cooking",
+      "cook",
+      "has cooked"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-08",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "He often ____ soup for his friends.",
+    "options": [
+      "cooks",
+      "cooking",
+      "cook",
+      "cooked"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-09",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "Alan ____ that dish. I can't stand it anymore!",
+    "options": [
+      "cooks",
+      "cook",
+      "is always cooking",
+      "cooked"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-10",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "Hurry up! She ____ for you at the moment.",
+    "options": [
+      "wait",
+      "waits",
+      "waited",
+      "is.... waiting"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-11",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "Can you ____ a few minutes?",
+    "options": [
+      "wait",
+      "waits",
+      "has been waiting",
+      "am .... waiting"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-12",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "I ____ always ____ for you, man! You are so late!",
+    "options": [
+      "_/ wait",
+      "am/waiting",
+      "_/been waiting",
+      "_/waits"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-13",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "What do you do when you ____ scared?",
+    "options": [
+      "feel",
+      "feels",
+      "are feeling scared",
+      "feeling"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-14",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "verb-patterns",
+    "prompt": "It's essential that she ____ them the report.",
+    "options": [
+      "sent",
+      "has sent",
+      "sends",
+      "send"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn: gặp \"it's essential\" thì chia hiện tại hết"
+  },
+  {
+    "id": "p2-s2-15",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "Your students ____ in the toilet now!",
+    "options": [
+      "smoking",
+      "to smoke",
+      "smoked",
+      "are smoking"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-16",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "Look! There is a lot of ____ from that apartment. I think it's on fire!",
+    "options": [
+      "smoking",
+      "to smoke",
+      "smoked",
+      "smoke"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-17",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "What ____ you ____ last night?",
+    "options": [
+      "were-doing",
+      "did-do",
+      "are-doing",
+      "will-do"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-18",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "What ____ they ____ in two more weeks?",
+    "options": [
+      "were-doing",
+      "did-do",
+      "are-doing",
+      "will-do"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-19",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "verb-patterns",
+    "prompt": "I can't ____ feeling worried about my little son.",
+    "options": [
+      "stand",
+      "help",
+      "admit",
+      "avoid"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn: sau can't help + V-ing"
+  },
+  {
+    "id": "p2-s2-20",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "verb-patterns",
+    "prompt": "You should ____ making culture shock when you go abroad.",
+    "options": [
+      "stand",
+      "help",
+      "admit",
+      "avoid"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn: avoid + V-ing"
+  },
+  {
+    "id": "p2-s2-21",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "prepositions",
+    "prompt": "His new job is completely new experience for him. However, he is familiar ____it now.",
+    "options": [
+      "to",
+      "with",
+      "for",
+      "at"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-22",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "prepositions",
+    "prompt": "Please let me borrow your new camera! I promise I'll take good care ____it.",
+    "options": [
+      "at",
+      "with",
+      "of",
+      "for"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-23",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "prepositions",
+    "prompt": "Mary fired 5 employees last week because they were often absent____ work.",
+    "options": [
+      "at",
+      "from",
+      "in",
+      "for"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-24",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "word-forms",
+    "prompt": "What ____ you ____ now? Nothing special!",
+    "options": [
+      "were-doing",
+      "did-do",
+      "are-doing",
+      "will-do"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-25",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "I'll ____ all expenses for you if you promise to fly to India to train some of my staff there.",
+    "options": [
+      "expanding",
+      "expand",
+      "cover",
+      "covering"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Ảnh đáp án gốc bị thiếu câu này; xét cấu trúc I'll + V0 và cụm cover expenses: C. cover"
+  },
+  {
+    "id": "p2-s2-26",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "passive-voice",
+    "prompt": "I ____ a medal after winning the game last month.",
+    "options": [
+      "gave",
+      "given",
+      "was given",
+      "give"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn: medal là huy chương không tự mua/tự có được thì dùng bị động"
+  },
+  {
+    "id": "p2-s2-27",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "I ____ for you since 7 A.M",
+    "options": [
+      "has waited",
+      "has been waiting",
+      "waited",
+      "have been waiting"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn: D sau since"
+  },
+  {
+    "id": "p2-s2-28",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "How long ____ English class last yesterday?",
+    "options": [
+      "do",
+      "does",
+      "did",
+      "were"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-29",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "What do you think about ____ in your country?",
+    "options": [
+      "education",
+      "educated",
+      "educator",
+      "educational"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-30",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "I ____ in Sony for 5 years. Now I'm working as a HR manager of Samsung.",
+    "options": [
+      "worked",
+      "have worked",
+      "was working",
+      "have been working"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-31",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "He ____ early because of his good performance at work.",
+    "options": [
+      "were promoted",
+      "was promoted",
+      "promoted",
+      "was being promoted"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-32",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "verb-patterns",
+    "prompt": "It's so wonderful ____ from you, Peter!",
+    "options": [
+      "hearing",
+      "heard",
+      "to hear",
+      "hear"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn: it + ADJ + to V"
+  },
+  {
+    "id": "p2-s2-33",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "verb-patterns",
+    "prompt": "I promised ____ you my report tonight, but I couldn't.",
+    "options": [
+      "sending",
+      "send",
+      "to send",
+      "sent"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn: promised + to V"
+  },
+  {
+    "id": "p2-s2-34",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "They ____ news on TV at 6 PM yesterday.",
+    "options": [
+      "was watching",
+      "were watching",
+      "watched",
+      "have watched"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-35",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "I ____ that fantastic film 3 times.",
+    "options": [
+      "was watching",
+      "were watching",
+      "watched",
+      "have watched"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn: số lần + thì HTHT"
+  },
+  {
+    "id": "p2-s2-36",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "adjectives-ed-ing",
+    "prompt": "We ____ it last weekend. It's so boring!",
+    "options": [
+      "was watching",
+      "were watching",
+      "watched",
+      "have watched"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-37",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "I went to Thailand to meet my ____ partners last week.",
+    "options": [
+      "health",
+      "business",
+      "travel",
+      "World"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-38",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "Mari is a ____ agent in a big tourist company in this city.",
+    "options": [
+      "health",
+      "business",
+      "travel",
+      "World"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-39",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "verb-patterns",
+    "prompt": "He let me ____ rooms for the delegate by myself.",
+    "options": [
+      "booking",
+      "to book",
+      "book",
+      "booked"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-40",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "He ____ always ____ me for money, but he never returns.",
+    "options": [
+      "_ / ask",
+      "_ / asks",
+      "_ /asking",
+      "is/ asking"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-41",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "Smoking is dangerous for your ____, man!",
+    "options": [
+      "health",
+      "business",
+      "travel",
+      "World"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-42",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "____ trade is in crisis now due to Covid-19.",
+    "options": [
+      "health",
+      "business",
+      "travel",
+      "World"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-43",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "You have to observe the law and regulations of the ____ country when you travel there!",
+    "options": [
+      "entertainment",
+      "lifestyle",
+      "weather",
+      "local"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-44",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "Men love to talk about work and ____ like football in the UK.",
+    "options": [
+      "entertainment",
+      "lifestyle",
+      "weather",
+      "sports"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-45",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "Watching films and drama is a kind of ____",
+    "options": [
+      "entertainment",
+      "lifestyle",
+      "weather",
+      "sports"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-46",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "I never watch ____ forecast because they almost predict wrong!",
+    "options": [
+      "entertainment",
+      "lifestyle",
+      "weather",
+      "sports"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-47",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "SOS is a sign to ask for a/an ____.",
+    "options": [
+      "attack",
+      "rescue",
+      "threaten",
+      "crash"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-48",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "The USA has declared a threat to ____ China in some months more.",
+    "options": [
+      "attack",
+      "rescue",
+      "threaten",
+      "crash"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-49",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "vocabulary",
+    "prompt": "You shouldn't ____ me! I'm not scared of you!",
+    "options": [
+      "attack",
+      "rescue",
+      "threaten",
+      "crash"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s2-50",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 2",
+    "topic": "tenses",
+    "prompt": "There was a terrible ____ between two planes. 235 passengers and crews died as the news leased last night.",
+    "options": [
+      "attack",
+      "rescue",
+      "threaten",
+      "crash"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-01",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "verb-patterns",
+    "prompt": "Since I arrived last February the heat ____ worse and worse. I can't stand it.",
+    "options": [
+      "got",
+      "has got",
+      "had got",
+      "has been getting"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-02",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "Last Sunday, a group of teachers in our school ____ up the coast to a really awesome beach.",
+    "options": [
+      "come",
+      "came",
+      "head",
+      "headed"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-03",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 3",
+    "topic": "passive-voice",
+    "prompt": "It's suggested this report ____ to the CEO soon.",
+    "options": [
+      "send",
+      "sending",
+      "to send",
+      "be sent"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Ghi chú cô dặn: suggest + dạng bị động, chủ ngữ là vật nên chia bị động → Đáp án D"
+  },
+  {
+    "id": "p2-s3-04",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "It's an ____ magazine to me, I have read it 3 times!",
+    "options": [
+      "bored",
+      "boring",
+      "interested",
+      "interesting"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-05",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "That film is so ____, you shouldn't watch it!",
+    "options": [
+      "bored",
+      "boring",
+      "interested",
+      "interesting"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-06",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "I feel ____ with him, I don't want to see him any longer.",
+    "options": [
+      "bored",
+      "boring",
+      "interested",
+      "interesting"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Lưu ý ôn tập trọng tâm | Ví dụ trọng tâm: chủ ngữ người thêm -ed, chủ ngữ vật thêm -ing"
+  },
+  {
+    "id": "p2-s3-07",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 3",
+    "topic": "adjectives-ed-ing",
+    "prompt": "She is ____ in cooking and travelling. (Cô nhấn mạnh \"lúc nào cũng thi / lúc nào cũng có\": to be interested in + V-ing)",
+    "options": [
+      "bored",
+      "boring",
+      "interested",
+      "interesting"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-08",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "I was ____ to hear about that news. It's unbelievable!",
+    "options": [
+      "shocked",
+      "shocking",
+      "surprising",
+      "surprised"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-09",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "It's a nice ____ to me! Thank you for your gift.",
+    "options": [
+      "shocked",
+      "shocking",
+      "surprise",
+      "surprised"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-10",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "She was ____ when he continued to call her last night.",
+    "options": [
+      "annoying",
+      "annoyed",
+      "disappointed",
+      "hurt"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-11",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "I was ____ when she told me a liar.",
+    "options": [
+      "annoying",
+      "annoyed",
+      "disappointed",
+      "hurt"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-12",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "He was ____ when knowing that he failed the exam.",
+    "options": [
+      "annoying",
+      "annoyed",
+      "disappointed",
+      "hurt"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-13",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "Have you ever ____ others by your bad words?",
+    "options": [
+      "annoying",
+      "annoyed",
+      "disappointed",
+      "hurt"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-14",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "verb-patterns",
+    "prompt": "I want you ____ me the CV at your best convenience.",
+    "options": [
+      "sent",
+      "has sent",
+      "sends",
+      "to send"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-15",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 3",
+    "topic": "verb-patterns",
+    "prompt": "He ____ to send me the report about that accident.",
+    "options": [
+      "refused",
+      "let",
+      "made",
+      "denied"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn cấu trúc: refuse + to V → chọn dạng to send"
+  },
+  {
+    "id": "p2-s3-16",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "She was ____ to cry by Tony last night.",
+    "options": [
+      "refused",
+      "let",
+      "made",
+      "denied"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-17",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "If you love, you ____ me know!",
+    "options": [
+      "refused",
+      "let",
+      "made",
+      "denied"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-18",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 3",
+    "topic": "verb-patterns",
+    "prompt": "He ____ stealing company money at the court.",
+    "options": [
+      "refused",
+      "let",
+      "made",
+      "denied"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn: deny + V-ing"
+  },
+  {
+    "id": "p2-s3-19",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "I think you should ____ your failure! Your employees will sympathize with you.",
+    "options": [
+      "stand",
+      "help",
+      "admit",
+      "avoid"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-20",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 3",
+    "topic": "verb-patterns",
+    "prompt": "She can't ____ her husband any longer. He's too rude to her.",
+    "options": [
+      "stand",
+      "help",
+      "admit",
+      "avoid"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Cô dặn: học thuộc cả can't stand + V-ing và avoid + V-ing vì bốc thăm ngẫu nhiên 1 trong 2 mã đề"
+  },
+  {
+    "id": "p2-s3-21",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "He ____ the crime and was put to the jail.",
+    "options": [
+      "stood",
+      "helped",
+      "admitted",
+      "avoided"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-22",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "I took a short-cut to ____ traffic jams.",
+    "options": [
+      "stand",
+      "help",
+      "admit",
+      "avoid"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-23",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "verb-patterns",
+    "prompt": "Can you help me ____ this exercise, it's too hard for me to do?",
+    "options": [
+      "do",
+      "to do",
+      "doing",
+      "did"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-24",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "word-forms",
+    "prompt": "Do you have any ____ problems in your life?",
+    "options": [
+      "specialty",
+      "special",
+      "specialist",
+      "rapid"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Lưu ý ôn tập trọng tâm | Ghi chú thêm của cô cho câu 24 trong bài giảng: nhìn kỹ cụm turn down + V-ing"
+  },
+  {
+    "id": "p2-s3-25",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "Excuse me, you aren't ____ to park here!",
+    "options": [
+      "made",
+      "let",
+      "admitted",
+      "allowed"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-26",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "I ____ for this company for 8 years.",
+    "options": [
+      "worked",
+      "have worked",
+      "have been working",
+      "B & C are correct"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": true,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-27",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "They ____ for 8 hours. Ask them to take a rest!",
+    "options": [
+      "worked",
+      "have worked",
+      "have been working",
+      "B & C are correct"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": true,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-28",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "They ____ in the USA for 5 years. They are working in the UK now.",
+    "options": [
+      "worked",
+      "have worked",
+      "have been working",
+      "B & C are correct"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": true,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-29",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "She ____ to Rock at midnight.",
+    "options": [
+      "always listen",
+      "always listens",
+      "is always listening",
+      "has listened"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-30",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "I ____ to pop when I feel tired after work.",
+    "options": [
+      "always listen",
+      "always listens",
+      "am always listening",
+      "have listened"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-31",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "How long ____ English?",
+    "options": [
+      "have you studied",
+      "have you been studying",
+      "studied",
+      "had studied"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s3-32",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 3",
+    "topic": "tenses",
+    "prompt": "When ____ you ____ to this city for studying at university?",
+    "options": [
+      "do-come",
+      "did-come",
+      "have-come",
+      "had-come"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-01",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "He has been ____ English for 7 years.",
+    "options": [
+      "study",
+      "studying",
+      "studies",
+      "studied"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-02",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "Have you ever ____ Marketing?",
+    "options": [
+      "study",
+      "studying",
+      "studies",
+      "studied"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-03",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "I often get ____ when I'm hungry. It's so bad!",
+    "options": [
+      "jealous",
+      "angry",
+      "sleepy",
+      "nervous"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-04",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "Whoever feels ____ in class should wash their face with cool water.",
+    "options": [
+      "jealous",
+      "angry",
+      "sleepy",
+      "nervous"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-05",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "Mary often feels ____ before any examination.",
+    "options": [
+      "jealous",
+      "angry",
+      "sleepy",
+      "nervous"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-07",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "There are many ____ for you when eating buffet!",
+    "options": [
+      "choices",
+      "choice",
+      "choose",
+      "chosen"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-08",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "You need to ____ your major for yourself!",
+    "options": [
+      "choices",
+      "choice",
+      "choose",
+      "chosen"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-09",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "He was ____ as the student representative at college.",
+    "options": [
+      "choices",
+      "choice",
+      "choose",
+      "chosen"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-10",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "What do you often do when you are sad and ____?",
+    "options": [
+      "happy",
+      "jealous",
+      "lonely",
+      "blind"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-11",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "She was ____ when she passed the exam.",
+    "options": [
+      "happy",
+      "jealous",
+      "lonely",
+      "blind"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-13",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "She was ____ when discovering she was lied.",
+    "options": [
+      "hurt",
+      "happy",
+      "great",
+      "coward"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-14",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "He is a ____ man because he dare not stand up for what he believes right!",
+    "options": [
+      "hurt",
+      "happy",
+      "great",
+      "coward"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-15",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "Washington is a ____ man in Americans' heart!",
+    "options": [
+      "hurt",
+      "happy",
+      "great",
+      "coward"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-16",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "She was ____ when she failed almost of her exams!",
+    "options": [
+      "hurt",
+      "happy",
+      "great",
+      "disappointed"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-17",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "We have to attend many school ____ at high-school.",
+    "options": [
+      "jobs",
+      "curriculum",
+      "activities",
+      "education"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-18",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "Do you think our school ____ is not effective?",
+    "options": [
+      "jobs",
+      "curriculum",
+      "activities",
+      "education"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-19",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "What do you think about our ____ system?",
+    "options": [
+      "jobs",
+      "curriculum",
+      "activities",
+      "education"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-20",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "He is ____ his students to become the most talented ones for the country.",
+    "options": [
+      "educator",
+      "educating",
+      "education",
+      "educated"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-21",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "I like him because he is very polite and ____",
+    "options": [
+      "educator",
+      "educating",
+      "education",
+      "educated"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-22",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "Mr. Adam Smith is the great ____ of all generations.",
+    "options": [
+      "educator",
+      "educating",
+      "education",
+      "educated"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-23",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "____ is a way to make all countries grow.",
+    "options": [
+      "Educator",
+      "Educating",
+      "Education",
+      "Educated"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-25",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "He will let you ____ more about it.",
+    "options": [
+      "know",
+      "to know",
+      "knew",
+      "knowing"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-26",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "verb-patterns",
+    "prompt": "Can you help me ____ this homework. It's so complicated.",
+    "options": [
+      "do",
+      "does",
+      "doing",
+      "to do"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-27",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "I don't know what ____ when facing this problem!",
+    "options": [
+      "do",
+      "does",
+      "doing",
+      "to do"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-28",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "verb-patterns",
+    "prompt": "I don't mind ____ it again! I'd really appreciate it!",
+    "options": [
+      "do",
+      "does",
+      "doing",
+      "to do"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-29",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "verb-patterns",
+    "prompt": "My lecturer made me ____ it over because there were a lot of errors in my term-paper.",
+    "options": [
+      "do",
+      "does",
+      "doing",
+      "to do"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-30",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "What should we ____ when we get problems in life.",
+    "options": [
+      "do",
+      "does",
+      "doing",
+      "to do"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-31",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "We should keep a vocabulary ____ when we study new words in English.",
+    "options": [
+      "agenda",
+      "note",
+      "letter",
+      "subtitle"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-32",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "We should put a colon after the greeting when writing business ____",
+    "options": [
+      "agenda",
+      "note",
+      "letter",
+      "subtitle"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-33",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "I'd like you set a/an ____ for the meeting tomorrow meeting.",
+    "options": [
+      "agenda",
+      "note",
+      "letter",
+      "subtitle"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-34",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "I don't like to watch films with ____",
+    "options": [
+      "agenda",
+      "note",
+      "letter",
+      "subtitle"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-35",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "One of the best ways to remember new words is using ____",
+    "options": [
+      "flash cards",
+      "native speaker",
+      "online",
+      "video clips"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-36",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "We should watch ____ in English to improve listening skills.",
+    "options": [
+      "flash cards",
+      "native speaker",
+      "online",
+      "video clips"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-37",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "They have just open a business ____",
+    "options": [
+      "flash cards",
+      "native speaker",
+      "online",
+      "video clips"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-38",
+    "source": "part2",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 5,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "Finding chances to speak to a ____ is the good way to improve your communication skills.",
+    "options": [
+      "flash cards",
+      "native speaker",
+      "online",
+      "video clips"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-39",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "What have you been doing recently to ____ your English?",
+    "options": [
+      "improve",
+      "reduce",
+      "contribute",
+      "cut"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-40",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "You need to ____ your time and efforts more to the company if you want to be promoted.",
+    "options": [
+      "improve",
+      "reduce",
+      "contribute",
+      "cut"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-41",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "The government needs to ____ off the budget for expensive state cars.",
+    "options": [
+      "improve",
+      "reduce",
+      "contribute",
+      "cut"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-42",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "Can you ____ a little bit for this laptop?",
+    "options": [
+      "improve",
+      "reduce",
+      "contribute",
+      "cut"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-43",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "We have been starting ____ with native speakers to improve speaking skills.",
+    "options": [
+      "mirror",
+      "conversations",
+      "flash cards",
+      "interpersonal careers"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-44",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "tenses",
+    "prompt": "You can practice speaking English in front of the ____ everyday!",
+    "options": [
+      "mirror",
+      "conversations",
+      "flash cards",
+      "interpersonal careers"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-45",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "Can you give me some ____ to improve my English skills?",
+    "options": [
+      "talks",
+      "tips",
+      "contributions",
+      "hit"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-46",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "Mr. Peter Smith won the prize \"The leader of the Year\" because of his great ____ to the country.",
+    "options": [
+      "talks",
+      "tips",
+      "contributions",
+      "hit"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-47",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "His MV became a big ____ in KPOP last year.",
+    "options": [
+      "talks",
+      "tips",
+      "contributions",
+      "hit"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-48",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "Which one is not a subject of English major?",
+    "options": [
+      "Academic listening",
+      "Reading for business",
+      "Advanced speaking",
+      "Algebra"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-49",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "If you want to take part in IELTS examination, you have to study ____",
+    "options": [
+      "Academic Listening",
+      "Reading for business",
+      "Advanced Math",
+      "Algebra"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  },
+  {
+    "id": "p2-s4-50",
+    "source": "part2",
+    "examFocus": false,
+    "priority": "high",
+    "weight": 3,
+    "set": "Bộ đề 4",
+    "topic": "vocabulary",
+    "prompt": "If you want to pass the test, you have to ____ all entertainment now.",
+    "options": [
+      "set up",
+      "set aside",
+      "set",
+      "stick"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": ""
+  }
+]
