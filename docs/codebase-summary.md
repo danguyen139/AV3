@@ -22,7 +22,7 @@
 | `data/questions-part2.json` | Ngân hàng 172 câu Phần 2 (60 câu `[RA THI]` trọng số 5; 112 câu khác trọng số 3) |
 | `data/questions-unit5-6-focus.json` | Ngân hàng 96 câu trọng tâm Bài 5–6 từ slide Zoom (`examFocus: true`, trọng số 3 trong nhóm 80%) |
 | `data/questions-part1-generated.json` | Ngân hàng 176 câu biến thể Phần 1 (trọng số 1) |
-| `data/source/` | Bản lưu trữ Markdown độc lập từ PDF/ảnh nguồn (`an3-part1-lessons.md`, `an3-part2-exam-bank.md`, `an3-unit5-6-slides.md`) |
+| `data/source/` | Bản lưu trữ Markdown độc lập (`an3-part1-lessons.md`, `an3-part2-exam-bank.md`, `an3-unit5-6-slides.md`) và bảng giải thích tiếng Việt Phần 2 (`an3-part2-explanations-vi.json`) |
 | `scripts/build-part2-json.py` | Chuyển `an3-part2-exam-bank.md` thành `data/questions-part2.json` |
 | `scripts/validate-question-bank.py` | Kiểm tra cấu trúc, phát hiện lộ đáp án và tính tỷ lệ xác suất 2 tầng |
 | `scripts/test-quiz-engine.mjs` | Kiểm thử đơn vị và mô phỏng Monte Carlo 10.000 lượt cho engine & thống kê phiên |
