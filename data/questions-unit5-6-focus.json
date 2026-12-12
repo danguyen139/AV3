@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "u5-a-01",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "Everyone knows New York City. It's a ____ city with many famous landmarks to visit.",
+    "options": [
+      "world-famous",
+      "slow-paced",
+      "self-paced",
+      "disloyal"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "World-famous (adj): known by people in every part of the world."
+  },
+  {
+    "id": "u5-a-02",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "Bangalore is a very ____ place; it is the center of India's computer and software industry.",
+    "options": [
+      "slow-paced",
+      "high-tech",
+      "rebellious",
+      "overbooked"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "High-tech (adj): using advanced modern technology or equipment."
+  },
+  {
+    "id": "u5-a-03",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "For a capital city, Vientiane in Laos is a ____ place where nobody seems to be in a hurry.",
+    "options": [
+      "densely populated",
+      "high-tech",
+      "slow-paced",
+      "overpriced"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Slow-paced (adj): relaxed and unhurried in lifestyle."
+  },
+  {
+    "id": "u5-a-04",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "Lagos is a very ____ city with around 20,000 people living per square kilometer.",
+    "options": [
+      "discounted",
+      "well-planned",
+      "slow-paced",
+      "densely populated"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Densely populated (adj): having a large number of people living in a small area."
+  },
+  {
+    "id": "u5-a-05",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "Brasilia is a ____ city with wide roads, plenty of green space, and great public transportation.",
+    "options": [
+      "well-planned",
+      "fun-loving",
+      "overrated",
+      "packed"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Well-planned (adj): carefully designed and organized in advance."
+  },
+  {
+    "id": "u5-a-06",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "Singapore's citizens are ____; many continue their studies after finishing high school.",
+    "options": [
+      "slow-paced",
+      "highly educated",
+      "world-famous",
+      "overpriced"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Highly educated (adj): having a high level of academic education and training."
+  },
+  {
+    "id": "u5-a-07",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "People in San Francisco are very ____; they are willing to consider new ideas and different opinions.",
+    "options": [
+      "high-tech",
+      "densely populated",
+      "open-minded",
+      "expired"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Open-minded (adj): willing to consider ideas and opinions that are new or different from your own."
+  },
+  {
+    "id": "u5-a-08",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "There are a lot of ____ people in San Juan who love going out and enjoying themselves.",
+    "options": [
+      "rebellious",
+      "well-planned",
+      "highly educated",
+      "fun-loving"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Fun-loving (adj): liking to enjoy oneself and have a lively time."
+  },
+  {
+    "id": "u5-a-09",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "London is an extremely ____ city where people from all over the world live together.",
+    "options": [
+      "culturally diverse",
+      "slow-paced",
+      "overbooked",
+      "studious"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Culturally diverse (adj): consisting of very different people from many cultures."
+  },
+  {
+    "id": "u5-a-10",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "The meeting room features a ____ conference table made of sleek glass and steel.",
+    "options": [
+      "slow-paced",
+      "high-tech",
+      "fun-loving",
+      "loyal"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "High-tech (adj): modern and technologically advanced in design or materials."
+  },
+  {
+    "id": "u5-a-11",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "Which compound adjective describes someone who is willing to accept ideas different from their own?",
+    "options": [
+      "well-planned",
+      "densely populated",
+      "open-minded",
+      "world-famous"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Open-minded means willing to consider new or unfamiliar viewpoints."
+  },
+  {
+    "id": "u5-a-12",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "compound-adjectives",
+    "prompt": "In a ____ neighborhood, apartments and markets sit close together and streets are always busy with residents.",
+    "options": [
+      "discounted",
+      "slow-paced",
+      "highly educated",
+      "densely populated"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Densely populated describes an area with a high concentration of people."
+  },
+  {
+    "id": "u5-a-13",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "The Nile River is 6,650 km long, while the Amazon River is 6,400 km long. The Nile River is ____ the Amazon River.",
+    "options": [
+      "longer than",
+      "shorter than",
+      "the longest",
+      "as long as"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Comparative of short adjective 'long': longer than."
+  },
+  {
+    "id": "u5-a-14",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "The Amazon River is 6,400 km long, whereas the Nile is 6,650 km. The Amazon River is ____ the Nile River.",
+    "options": [
+      "longer than",
+      "shorter than",
+      "the shortest",
+      "more short than"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Comparative of short adjective 'short': shorter than."
+  },
+  {
+    "id": "u5-a-15",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "This suitcase weighs 20 kg and that backpack weighs 8 kg. The suitcase is ____ the backpack.",
+    "options": [
+      "more heavy than",
+      "heaviest",
+      "heavier than",
+      "as heavy as"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Two-syllable adjectives ending in -y change -y to -i and add -er -> heavier than."
+  },
+  {
+    "id": "u5-a-16",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "Countryside villages are usually much ____ big cities at night.",
+    "options": [
+      "more quiet than",
+      "the quietest",
+      "quietest than",
+      "quieter than"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Two-syllable adjectives ending in -et (quiet), -ow, -y, -er, or -le form comparatives with -er -> quieter than."
+  },
+  {
+    "id": "u5-a-17",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "The Samsung S5 costs $561 and the iPhone 5S costs $702. The iPhone is ____ the Samsung.",
+    "options": [
+      "more expensive than",
+      "expensiver than",
+      "cheaper than",
+      "the most expensive"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Comparative of long adjective 'expensive': more expensive than."
+  },
+  {
+    "id": "u5-a-18",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "With the Samsung S5 at $561 and the iPhone 5S at $702, the Samsung is not ____ the iPhone.",
+    "options": [
+      "so expensive than",
+      "as expensive as",
+      "more expensive as",
+      "expensive than"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Negative comparison of equality: not as + adjective + as -> not as expensive as."
+  },
+  {
+    "id": "u5-a-19",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "Between the Nile (6,650 km), Amazon (6,400 km), and Mekong (4,350 km), the Nile River is ____ river in the world.",
+    "options": [
+      "longer",
+      "longest",
+      "the longest",
+      "the most long"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Superlative of short adjective 'long': the + adjective + -est -> the longest."
+  },
+  {
+    "id": "u5-a-20",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "Taipei 101 is 509 m tall, Petronas Twin Towers are 452 m, and Bitexco Tower is 262 m. Taipei 101 is ____ of the three.",
+    "options": [
+      "higher than",
+      "the higher tower",
+      "most high tower",
+      "the highest tower"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Comparing three items uses the superlative: the highest tower of the three."
+  },
+  {
+    "id": "u5-a-21",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "Among Taipei 101 (509 m), Petronas Towers (452 m), and Bitexco Tower (262 m), Bitexco Tower is ____ of the three.",
+    "options": [
+      "the shortest",
+      "shorter",
+      "the most short",
+      "less short"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Superlative for the lowest height among three towers: the shortest."
+  },
+  {
+    "id": "u5-a-22",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "Comparing Samsung S5 ($561), Sony Z3 ($700), and iPhone 6+ ($1,058), the iPhone is ____ phone.",
+    "options": [
+      "the more expensive",
+      "the most expensive",
+      "most expensive than",
+      "expensive of all"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Superlative of long adjective: the most + long adjective -> the most expensive."
+  },
+  {
+    "id": "u5-a-23",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "Comparing prices of Samsung S5 ($561), Sony Z3 ($700), and iPhone 6+ ($1,058), the Samsung S5 is ____ phone.",
+    "options": [
+      "the less expensive",
+      "least expensive than",
+      "the least expensive",
+      "less expensive of all"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Negative superlative of long adjective: the least + long adjective -> the least expensive."
+  },
+  {
+    "id": "u5-a-24",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "Basic arithmetic (2+2=4) is simple, while advanced calculus integrals are tough. Exercise 3 is ____ of all the three.",
+    "options": [
+      "more difficult",
+      "the least difficult",
+      "most difficult than",
+      "the most difficult"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Superlative of long adjective with 'of all the three': the most difficult."
+  },
+  {
+    "id": "u5-a-25",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "Between Curitiba, Sao Paulo, and Santos, Curitiba has the best urban design — it is ____ of the three.",
+    "options": [
+      "the most well-planned",
+      "more well-planned",
+      "well-plannedest",
+      "the least well-planned"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Superlative of a compound/multi-syllable adjective: the most well-planned."
+  },
+  {
+    "id": "u5-a-26",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "In English, Tom scores higher than Alice, so Alice's score is ____ Tom's.",
+    "options": [
+      "badder than",
+      "worse than",
+      "worst than",
+      "more bad than"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Irregular adjective 'bad': comparative is 'worse', superlative is 'the worst'."
+  },
+  {
+    "id": "u5-a-27",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "Peter speaks English better than both Tom and Alice. In fact, Peter is ____ student in the class.",
+    "options": [
+      "the goodest",
+      "the better",
+      "the best",
+      "most good"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Irregular adjective 'good': comparative is 'better', superlative is 'the best'."
+  },
+  {
+    "id": "u5-a-28",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "comparatives-superlatives",
+    "prompt": "This semester I have ____ free time than last term, and our library has ____ old textbooks on that shelf.",
+    "options": [
+      "fewer / less",
+      "more little / more few",
+      "least / fewest",
+      "less / fewer"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Irregular comparatives: 'little -> less' for uncountable nouns ('free time'), and 'few -> fewer' for plural countable nouns ('textbooks')."
+  },
+  {
+    "id": "u5-b-01",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "verb-patterns",
+    "prompt": "My father is strict during weekdays, but he lets me ____ out with friends on Sundays.",
+    "options": [
+      "go",
+      "going",
+      "to go",
+      "went"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Structure: let someone + base verb (without 'to') -> lets me go out."
+  },
+  {
+    "id": "u5-b-02",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "verb-patterns",
+    "prompt": "My boss got the barber ____ his hair before the international conference.",
+    "options": [
+      "cut",
+      "to cut",
+      "cutting",
+      "cuts"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Causative structure with 'get': get somebody + to-infinitive -> got the barber to cut."
+  },
+  {
+    "id": "u5-b-03",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "verb-patterns",
+    "prompt": "Tom felt exhausted after work, so he got the driver ____ him straight home.",
+    "options": [
+      "take",
+      "taking",
+      "to take",
+      "took"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Active causative: get somebody + to-infinitive -> got the driver to take."
+  },
+  {
+    "id": "u5-b-04",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "verb-patterns",
+    "prompt": "My father had the decorator ____ our living room ahead of the holiday.",
+    "options": [
+      "to decorate",
+      "decorated",
+      "decorating",
+      "decorate"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Active causative with 'have': have somebody + base verb -> had the decorator decorate."
+  },
+  {
+    "id": "u5-b-05",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "verb-patterns",
+    "prompt": "I will have the tailor ____ some new shirts for my graduation ceremony.",
+    "options": [
+      "make",
+      "to make",
+      "making",
+      "made"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Active causative: have somebody + base verb (without 'to') -> have the tailor make."
+  },
+  {
+    "id": "u5-b-06",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "verb-patterns",
+    "prompt": "On my tour abroad, I had a problem ____ my passport at the airport checkpoint.",
+    "options": [
+      "about",
+      "with",
+      "on",
+      "for"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Fixed expression: have a problem WITH something."
+  },
+  {
+    "id": "u5-b-07",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "verb-patterns",
+    "prompt": "He had a problem ____ his motorbike this morning, so he arrived twenty minutes late.",
+    "options": [
+      "from",
+      "at",
+      "with",
+      "by"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Fixed collocation: have a problem WITH something (money, motorbike, passport)."
+  },
+  {
+    "id": "u5-b-08",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "verb-patterns",
+    "prompt": "My elder brother usually helps me ____ difficult mathematics exercises before exams.",
+    "options": [
+      "on",
+      "for",
+      "about",
+      "with"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Structure: help somebody WITH something (help someone with housework, exercises, or money)."
+  },
+  {
+    "id": "u5-c-01",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "Luke felt thrilled when the airline ____ him to a first-class seat at no extra charge.",
+    "options": [
+      "upgraded",
+      "delayed",
+      "expired",
+      "overbooked"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Upgraded (adj/v): improved to a higher standard or class (opposite of a bad travel experience)."
+  },
+  {
+    "id": "u5-c-02",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "Although his old travel visa was expired, the officer kindly ____ him a new one on arrival.",
+    "options": [
+      "packed",
+      "issued",
+      "overrated",
+      "delayed"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Issued (v/adj): officially given or supplied (e.g., a visa or receipt)."
+  },
+  {
+    "id": "u5-c-03",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "Because his hotel reservation was ____, the manager put him in a four-star hotel for the same price.",
+    "options": [
+      "expired",
+      "overpriced",
+      "guaranteed",
+      "crowded"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Guaranteed (adj): assured or promised with certainty."
+  },
+  {
+    "id": "u5-c-04",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "Students with a valid ID card can buy a ____ museum ticket at 15% off the normal price.",
+    "options": [
+      "packed",
+      "delayed",
+      "overbooked",
+      "discounted"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Discounted (adj): reduced in price ('discount = reduce')."
+  },
+  {
+    "id": "u5-c-05",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "Because Luke's morning flight was ____ by three hours, he had to take the next plane.",
+    "options": [
+      "delayed",
+      "upgraded",
+      "guaranteed",
+      "discounted"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Delayed (adj): made late or postponed until a later time."
+  },
+  {
+    "id": "u5-c-06",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "You cannot enter the country if your passport or visa has ____.",
+    "options": [
+      "issued",
+      "expired",
+      "upgraded",
+      "guaranteed"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Expired (adj/v): no longer valid because the time limit has ended."
+  },
+  {
+    "id": "u5-c-07",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "When he arrived at the two-star hotel, he found out it was ____ because they had sold too many rooms.",
+    "options": [
+      "issued",
+      "discounted",
+      "overbooked",
+      "upgraded"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Overbooked (adj): having accepted more bookings or passengers than there is room for."
+  },
+  {
+    "id": "u5-c-08",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "The city museums are always ____ with tour groups during July. (Synonym: crowded)",
+    "options": [
+      "guaranteed",
+      "expired",
+      "discounted",
+      "packed"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Packed (adj) means completely full or crowded."
+  },
+  {
+    "id": "u5-c-09",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "Many tourists say that famous cafe is ____; its coffee is ordinary despite all the online praise. (Antonym: underrated)",
+    "options": [
+      "overrated",
+      "guaranteed",
+      "issued",
+      "upgraded"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Overrated (adj): praised or valued more highly than it deserves (opposite of underrated)."
+  },
+  {
+    "id": "u5-c-10",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "Paying $289 for headphones that look identical to a $50 pair feels completely ____.",
+    "options": [
+      "discounted",
+      "overpriced",
+      "guaranteed",
+      "issued"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Overpriced (adj): costing much more than it is worth ('too expensive')."
+  },
+  {
+    "id": "u5-c-11",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "Which pair lists only GOOD travel experiences from Luke's Travel Blog?",
+    "options": [
+      "expired / packed",
+      "delayed / overbooked",
+      "upgraded / guaranteed",
+      "overrated / overpriced"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "In Luke's Travel Blog, good experiences are upgraded, issued, guaranteed, and discounted; the others are bad experiences."
+  },
+  {
+    "id": "u5-c-12",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "travel-vocabulary",
+    "prompt": "Unlike the ____ restaurants in the tourist zone, the local lunch spot was priced right and delicious.",
+    "options": [
+      "guaranteed",
+      "discounted",
+      "upgraded",
+      "overpriced"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Overpriced means too expensive, contrasting with 'priced right'."
+  },
+  {
+    "id": "u5-rs-01",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "'Could you please ring me back in half an hour?' said the secretary. -> The secretary asked me ____ in half an hour.",
+    "options": [
+      "to ring her back",
+      "ring her back",
+      "ringing her back",
+      "rang her back"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Reported request: ask + object + to-infinitive -> asked me to ring her back."
+  },
+  {
+    "id": "u5-rs-02",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "The instructor said to Mr. Bakers, 'You should take the driving test again.' -> The instructor advised Mr. Bakers ____ the driving test again.",
+    "options": [
+      "take",
+      "to take",
+      "taking",
+      "took"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Reported advice: advise + object + to-infinitive -> advised Mr. Bakers to take."
+  },
+  {
+    "id": "u5-rs-03",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "Ann said to Tom, 'Would you like to come to my party on Sunday?' -> Ann ____ Tom to come to her party on Sunday.",
+    "options": [
+      "suggested",
+      "refused",
+      "invited",
+      "accused"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Reporting 'Would you like to...': invite + object + to-infinitive -> invited Tom to come."
+  },
+  {
+    "id": "u5-rs-04",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "He said, 'Shall we leave the suitcase at the station?' -> He suggested ____ the suitcase at the station.",
+    "options": [
+      "to leave",
+      "leave",
+      "left",
+      "leaving"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Reported suggestion: suggest + V-ing -> suggested leaving."
+  },
+  {
+    "id": "u5-rs-05",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "'Don't forget to take your passport with you,' he told me. -> He ____ me to take my passport with me.",
+    "options": [
+      "reminded",
+      "denied",
+      "suggested",
+      "apologized"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Reporting 'Remember / Don't forget to...': remind + object + to-infinitive."
+  },
+  {
+    "id": "u5-rs-06",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "My brother said to me, 'I'm sorry I can't help you now.' -> My brother refused ____ me immediately.",
+    "options": [
+      "help",
+      "to help",
+      "helping",
+      "helped"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Reported refusal: refuse + to-infinitive -> refused to help."
+  },
+  {
+    "id": "u5-rs-07",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "The Prime Minister said, 'We won't break our word to the voters.' -> The Prime Minister promised ____ his word.",
+    "options": [
+      "not breaking",
+      "don't break",
+      "not to break",
+      "to not breaking"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Negative reported promise: promise + not + to-infinitive -> promised not to break."
+  },
+  {
+    "id": "u5-rs-08",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "Tom said to Mary, 'Shall I carry the handbag for you?' -> Tom offered ____ the handbag for Mary.",
+    "options": [
+      "carried",
+      "carrying",
+      "carry",
+      "to carry"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Reported offer: offer + to-infinitive -> offered to carry."
+  },
+  {
+    "id": "u5-rs-09",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "Tom said to Mary, 'I'm sorry I was late.' -> Tom apologized to Mary ____ late.",
+    "options": [
+      "for being",
+      "of being",
+      "to be",
+      "about be"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Reported apology: apologize + to somebody + FOR + V-ing -> apologized to Mary for being late."
+  },
+  {
+    "id": "u5-rs-10",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "Tom said to Mary, 'I didn't copy John's work.' -> Tom denied ____ John's work.",
+    "options": [
+      "to copy",
+      "copying",
+      "copy",
+      "copied"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Reported denial: deny + V-ing -> denied copying."
+  },
+  {
+    "id": "u5-rs-11",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "Tom said to Mary, 'You lied to me.' -> Tom accused Mary ____ to him.",
+    "options": [
+      "for lying",
+      "to lie",
+      "of lying",
+      "on lying"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Reported accusation: accuse + somebody + OF + V-ing -> accused Mary of lying."
+  },
+  {
+    "id": "u5-rs-12",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "Tom said to Mary, 'Run immediately!' -> Tom ordered Mary ____ immediately.",
+    "options": [
+      "run",
+      "running",
+      "ran",
+      "to run"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Reported command: order + object + to-infinitive -> ordered Mary to run."
+  },
+  {
+    "id": "u5-rs-13",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "Which reported sentence is grammatically CORRECT for: 'You broke my camera!' Sarah told Ben?",
+    "options": [
+      "Sarah accused Ben of breaking her camera.",
+      "Sarah accused Ben for breaking her camera.",
+      "Sarah accused Ben to break her camera.",
+      "Sarah denied Ben of breaking her camera."
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Correct pattern: accuse somebody OF doing something (not 'for' or 'to')."
+  },
+  {
+    "id": "u5-rs-14",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 5 (Slide Zoom)",
+    "topic": "reported-speech",
+    "prompt": "Which reported sentence correctly transforms: 'Let's check the hotel reviews first,' said Linh?",
+    "options": [
+      "Linh offered checking the hotel reviews first.",
+      "Linh suggested checking the hotel reviews first.",
+      "Linh refused checking the hotel reviews first.",
+      "Linh reminded checking the hotel reviews first."
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Use 'suggest + V-ing' to report a 'Let's...' suggestion; 'offer/refuse/remind' take to-infinitive."
+  },
+  {
+    "id": "u6-a-01",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-vocabulary",
+    "prompt": "Ronaldo is a very ____ athlete; he always wants to be better than everyone else on the pitch.",
+    "options": [
+      "rebellious",
+      "studious",
+      "competitive",
+      "shy"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Competitive (adj): eager to win or be more successful than others."
+  },
+  {
+    "id": "u6-a-02",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-vocabulary",
+    "prompt": "Nadal is extremely ____ on court — he plays every match with remarkable energy and enthusiasm.",
+    "options": [
+      "slow-paced",
+      "disloyal",
+      "overpriced",
+      "energetic"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Energetic (adj): showing high energy, vitality, and enthusiasm."
+  },
+  {
+    "id": "u6-a-03",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-vocabulary",
+    "prompt": "Joanne Rowling is an ____ writer who created a whole magical world across her fiction books.",
+    "options": [
+      "imaginative",
+      "rebellious",
+      "crowded",
+      "expired"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Imaginative (adj): having or showing creativity and original ideas."
+  },
+  {
+    "id": "u6-a-04",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-vocabulary",
+    "prompt": "Living alone since university, she handles every bill by herself and is completely ____ her parents.",
+    "options": [
+      "dependent of",
+      "independent of",
+      "competitive to",
+      "loyal with"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Independent (adj) collocates with 'of' (independent of someone); 'dependent' collocates with 'on'."
+  },
+  {
+    "id": "u6-a-05",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-vocabulary",
+    "prompt": "Even under pressure, she has always remained ____ to her personal and political principles.",
+    "options": [
+      "rebellious",
+      "disloyal",
+      "loyal",
+      "imaginative"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Loyal to (adj): faithful and supportive (opposite of disloyal)."
+  },
+  {
+    "id": "u6-a-06",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-vocabulary",
+    "prompt": "During the safety announcement, all passengers must remain ____ until the airplane comes to a full stop.",
+    "options": [
+      "seat",
+      "to seat",
+      "seating",
+      "seated"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Linking verb 'remain' is followed by an adjective describing a continuing state -> remain seated / silent / motionless."
+  },
+  {
+    "id": "u6-a-07",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-vocabulary",
+    "prompt": "____ teenagers are often unwilling to obey school rules or accept normal standards of behavior.",
+    "options": [
+      "Rebellious",
+      "Studious",
+      "Loyal",
+      "Well-planned"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Rebellious (adj): resisting authority, rules, or conventional behavior."
+  },
+  {
+    "id": "u6-a-08",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-vocabulary",
+    "prompt": "Minh spends four hours every evening reading textbooks and taking notes; everyone knows he is ____.",
+    "options": [
+      "rebellious",
+      "studious",
+      "disloyal",
+      "overrated"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Studious (adj): spending a lot of time studying or reading carefully."
+  },
+  {
+    "id": "u6-a-09",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "word-forms",
+    "prompt": "More than two hundred talented runners will ____ each other in the national marathon next month.",
+    "options": [
+      "competitor to",
+      "competitive with",
+      "compete with",
+      "competition for"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "After modal 'will', use the verb phrase 'compete with'."
+  },
+  {
+    "id": "u6-a-10",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "word-forms",
+    "prompt": "The annual robotics ____ attracted thirty university teams from across the country.",
+    "options": [
+      "compete",
+      "competitive",
+      "competitively",
+      "competition"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "After the adjective 'robotics', a noun is required -> competition."
+  },
+  {
+    "id": "u6-a-11",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "word-forms",
+    "prompt": "Regular morning exercise gives students enough ____ to stay focused during afternoon lectures.",
+    "options": [
+      "energy",
+      "energetic",
+      "energetically",
+      "energize"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "After 'enough', use the noun -> energy."
+  },
+  {
+    "id": "u6-a-12",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "word-forms",
+    "prompt": "Great storytellers use their vivid ____ to turn ordinary daily events into memorable novels.",
+    "options": [
+      "imagine",
+      "imagination",
+      "imaginative",
+      "imaginatively"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "After the adjective 'vivid', a noun is needed -> imagination."
+  },
+  {
+    "id": "u6-a-13",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "word-forms",
+    "prompt": "Many small coastal towns ____ tourism for most of their annual income.",
+    "options": [
+      "independence of",
+      "dependent on",
+      "depend on",
+      "dependence"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "A main verb is needed after the plural subject 'Many small coastal towns' -> depend on."
+  },
+  {
+    "id": "u6-a-14",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "word-forms",
+    "prompt": "True financial ____ allows young graduates to make career choices without relying on family support.",
+    "options": [
+      "depend",
+      "dependent",
+      "independent",
+      "independence"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "After the adjective 'financial', a noun is required -> independence."
+  },
+  {
+    "id": "u6-b-01",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-types",
+    "prompt": "A ____ is someone who tries to persuade people or countries to stop arguing or fighting and make peace.",
+    "options": [
+      "peacemaker",
+      "challenger",
+      "reformer",
+      "investigator"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Peacemaker (n): a person who resolves conflicts and helps others reach peace."
+  },
+  {
+    "id": "u6-b-02",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-types",
+    "prompt": "A political or economic ____ works to change and improve outdated laws or social systems.",
+    "options": [
+      "loyalist",
+      "reformer",
+      "helper",
+      "enthusiast"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Reformer (n): someone who works to improve a political, economic, or social system."
+  },
+  {
+    "id": "u6-b-03",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-types",
+    "prompt": "She is a natural ____ who always volunteers to assist classmates whenever they fall behind.",
+    "options": [
+      "individualist",
+      "challenger",
+      "helper",
+      "reformer"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Helper (n): a supportive person who willingly helps others."
+  },
+  {
+    "id": "u6-b-04",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-types",
+    "prompt": "As a high ____, Tuan sets clear career goals and works persistently until he succeeds.",
+    "options": [
+      "loyalist",
+      "peacemaker",
+      "individualist",
+      "achiever"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Achiever (n): a person who achieves success through hard work and ambition."
+  },
+  {
+    "id": "u6-b-05",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-types",
+    "prompt": "Because he values personal originality and rarely follows group trends, friends call him an ____.",
+    "options": [
+      "individualist",
+      "loyalist",
+      "helper",
+      "peacemaker"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Individualist (n): a person who behaves independently and values personal uniqueness."
+  },
+  {
+    "id": "u6-b-06",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-types",
+    "prompt": "An ____ is curious by nature and prefers gathering evidence, analyzing data, and researching deeply.",
+    "options": [
+      "enthusiast",
+      "investigator",
+      "peacemaker",
+      "helper"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Investigator (n): someone who examines facts carefully and conducts research."
+  },
+  {
+    "id": "u6-b-07",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-types",
+    "prompt": "Even when the club faced tough times, Nam stayed a true ____ who never abandoned his team.",
+    "options": [
+      "reformer",
+      "challenger",
+      "loyalist",
+      "individualist"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Loyalist (n): a person who remains faithful and committed to a person, group, or cause."
+  },
+  {
+    "id": "u6-b-08",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "personality-types",
+    "prompt": "She is a travel ____ who approaches every new trip with excitement, whereas her brother is a bold ____ who loves testing limits.",
+    "options": [
+      "investigator / achiever",
+      "reformer / helper",
+      "loyalist / peacemaker",
+      "enthusiast / challenger"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Enthusiast (n): a person full of excitement and passion; Challenger (n): someone who confronts difficulties directly."
+  },
+  {
+    "id": "u6-rc-01",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "I really like the man ____ has blond hair and sits near the window.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Subject relative pronoun referring to a person ('the man'): use 'who' or 'that' (not 'whom', which is only for objects)."
+  },
+  {
+    "id": "u6-rc-02",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "The girl ____ is wearing a long white dress is our university choir singer.",
+    "options": [
+      "which",
+      "who",
+      "whose",
+      "whom"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Subject relative pronoun for a person ('The girl'): use 'who' or 'that'."
+  },
+  {
+    "id": "u6-rc-03",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "The woman ____ hair is long and blond was elected as the group leader.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "that"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Possessive relative pronoun before a noun ('hair') for people or things: use 'whose'."
+  },
+  {
+    "id": "u6-rc-04",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "'Dat Nuoc' is the famous song ____ Mr. Pham Minh Tuan wrote.",
+    "options": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Object relative pronoun referring to a thing ('the song'): use 'which' or 'that'."
+  },
+  {
+    "id": "u6-rc-05",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "The travel agent ____ we met at the seminar yesterday gave us a discounted tour map.",
+    "options": [
+      "whom",
+      "which",
+      "whose",
+      "what"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Object relative pronoun referring to a person ('The travel agent ... we met'): use 'who(m)' or 'that'."
+  },
+  {
+    "id": "u6-rc-06",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "We stayed in a well-planned city ____ wide roads and green parks impressed every visitor.",
+    "options": [
+      "which",
+      "whose",
+      "who",
+      "whom"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Possessive relative pronoun modifying a noun ('wide roads') even for a place/thing: use 'whose'."
+  },
+  {
+    "id": "u6-rc-07",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "The high-tech laptop ____ sits on the glass desk belongs to our team leader.",
+    "options": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Subject relative pronoun referring to a thing ('The high-tech laptop'): use 'which' or 'that'."
+  },
+  {
+    "id": "u6-rc-08",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "Do you know the student ____ project won first prize in the English competition?",
+    "options": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Possession before a noun ('project'): use 'whose' ('whose project' = the student's project)."
+  },
+  {
+    "id": "u6-rc-09",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "Combine the two sentences correctly: 'The man is my advisor. You spoke to him after class.'",
+    "options": [
+      "The man whom you spoke to after class is my advisor.",
+      "The man which you spoke to after class is my advisor.",
+      "The man whose you spoke to after class is my advisor.",
+      "The man whom you spoke to him after class is my advisor."
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Use 'whom' (or 'who'/'that') for a person as object, and remove the original pronoun 'him' from the relative clause."
+  },
+  {
+    "id": "u6-rc-10",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "Combine the two sentences correctly: 'That is the novel. My sister recommended it yesterday.'",
+    "options": [
+      "That is the novel which my sister recommended it yesterday.",
+      "That is the novel which my sister recommended yesterday.",
+      "That is the novel who my sister recommended yesterday.",
+      "That is the novel whose my sister recommended yesterday."
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Use 'which' (or 'that') for a thing and drop the redundant object pronoun 'it'."
+  },
+  {
+    "id": "u6-rc-11",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "The hotel ____ we booked online turned out to be overbooked when we arrived.",
+    "options": [
+      "who",
+      "whose",
+      "that",
+      "whom"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Both 'which' and 'that' can serve as the object relative pronoun for a thing ('The hotel')."
+  },
+  {
+    "id": "u6-rc-12",
+    "source": "unit5_6_focus",
+    "examFocus": true,
+    "priority": "exam-focus",
+    "weight": 3,
+    "set": "Bài 6 (Slide Zoom)",
+    "topic": "relative-clauses",
+    "prompt": "Students ____ are studious and open-minded usually adapt quickly to international programs.",
+    "options": [
+      "which",
+      "whom",
+      "whose",
+      "that"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Subject relative pronoun for people ('Students'): use 'who' or 'that' (never 'whom' before a verb)."
+  }
+]
