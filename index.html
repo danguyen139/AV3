@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <script src="./js/theme-init.js"></script>
+  <script src="./js/theme-init.js?v=3"></script>
   <meta name="text-scale" content="scale">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self';">
   <title>AV3 — English 3 Practice</title>
@@ -12,10 +12,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin referrerpolicy="no-referrer">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" referrerpolicy="no-referrer">
   <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
-  <link rel="stylesheet" href="./css/tokens.css">
-  <link rel="stylesheet" href="./css/base.css">
-  <link rel="stylesheet" href="./css/components.css">
-  <script type="module" src="./js/main.js"></script>
+  <link rel="stylesheet" href="./css/tokens.css?v=3">
+  <link rel="stylesheet" href="./css/base.css?v=3">
+  <link rel="stylesheet" href="./css/components.css?v=3">
+  <script type="module" src="./js/main.js?v=3"></script>
 </head>
 <body>
   <header class="app-header">
@@ -127,12 +127,7 @@
     <section id="status-panel" class="status-panel" aria-live="polite" hidden></section>
 
     <article id="quiz-card" class="question-card" hidden>
-      <div id="exam-focus-indicator" class="focus-indicator" hidden>
-        <svg class="icon icon-focus" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12 2.5l2.85 5.77 6.37.93-4.61 4.49 1.09 6.34L12 17.03l-5.7 3 1.09-6.34L2.78 9.2l6.37-.93L12 2.5z"/>
-        </svg>
-        <span class="visually-hidden">High-priority exam question</span>
-      </div>
+      <div id="question-tier-badge" class="tier-badge"></div>
 
       <p id="question-prompt" class="question-prompt" tabindex="-1"></p>
 

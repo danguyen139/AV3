@@ -1,18 +1,18 @@
-import { loadQuestionBank } from './question-bank.js';
+import { loadQuestionBank } from './question-bank.js?v=3';
 import {
   evaluateAttempt,
   pickNextQuestion,
   prepareQuestionView,
-} from './quiz-engine.js';
-import { createQuizView } from './quiz-view.js';
+} from './quiz-engine.js?v=3';
+import { createQuizView } from './quiz-view.js?v=3';
 import {
   getAccuracy,
   loadSessionStats,
   pushRecentId,
   recordFirstAttempt,
   resetSessionStats,
-} from './session-stats.js';
-import { initThemeController } from './theme-controller.js';
+} from './session-stats.js?v=3';
+import { initThemeController } from './theme-controller.js?v=3';
 
 const view = createQuizView();
 initThemeController();

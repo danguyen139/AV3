@@ -48,8 +48,9 @@ def check_target(
         errors.append(f"{rel_src}: unallowlisted external URL: {target}")
         return
 
+    clean_target = target.split("?", 1)[0].split("#", 1)[0]
     base_dir = REPO_ROOT if resolve_from_root else source_file.parent
-    resolved = (base_dir / target).resolve()
+    resolved = (base_dir / clean_target).resolve()
     try:
         resolved.relative_to(REPO_ROOT)
     except ValueError:

@@ -53,6 +53,8 @@ export function prepareQuestionView(question, rng = Math.random) {
   if (question.preserveOptionOrder === true) {
     return {
       id: question.id,
+      source: question.source,
+      priority: question.priority,
       prompt: question.prompt,
       options: [...question.options],
       correctIndex: question.answerIndex,
@@ -73,6 +75,8 @@ export function prepareQuestionView(question, rng = Math.random) {
 
   return {
     id: question.id,
+    source: question.source,
+    priority: question.priority,
     prompt: question.prompt,
     options,
     correctIndex,
