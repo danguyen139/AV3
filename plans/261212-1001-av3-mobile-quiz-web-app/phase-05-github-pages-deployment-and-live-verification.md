@@ -1,7 +1,7 @@
 ---
 phase: 5
 title: "GitHub Pages Deployment and Live Verification"
-status: pending
+status: completed
 priority: P1
 effort: "1h"
 dependencies: [4]
@@ -47,10 +47,10 @@ dependencies: [4]
 
 ## Todo
 
-- [ ] Vượt qua cổng kiểm tra trước deploy
-- [ ] Commit & push lên `origin/main` qua `/ak-git cp`
-- [ ] Kích hoạt GitHub Pages và chờ trạng thái `built`
-- [ ] Kiểm tra thực tế tại `https://danguyen139.github.io/AV3/`
+- [x] Vượt qua cổng kiểm tra trước deploy
+- [x] Commit & push lên `origin/main` qua `/ak-git cp`
+- [x] Kích hoạt GitHub Pages và chờ trạng thái `built`
+- [x] Kiểm tra thực tế tại `https://danguyen139.github.io/AV3/`
 
 ## Verification
 

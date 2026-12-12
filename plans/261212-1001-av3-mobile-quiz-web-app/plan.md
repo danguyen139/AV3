@@ -1,7 +1,7 @@
 ---
 title: "AV3 Mobile Quiz Web App (GitHub Pages)"
 description: "Xây dựng và triển khai web ôn thi Tiếng Anh 3 (AN3) chuẩn mobile-first cho iPhone 15 Plus trên GitHub Pages (/AV3/)."
-status: in-progress
+status: completed
 priority: P1
 effort: 8h
 branch: main
@@ -53,7 +53,7 @@ Xây dựng ứng dụng web tĩnh zero-build (HTML5, Modern CSS, Vanilla ES Mod
 | 2 | [Core Quiz Engine and Session Stats](./phase-02-core-quiz-engine-and-session-stats.md) | Completed |
 | 3 | [Interactive Quiz UI and Accessibility](./phase-03-interactive-quiz-ui-and-accessibility.md) | Completed |
 | 4 | [Testing Code Review and Docs Update](./phase-04-testing-code-review-and-docs-update.md) | Completed |
-| 5 | [GitHub Pages Deployment and Live Verification](./phase-05-github-pages-deployment-and-live-verification.md) | In Progress |
+| 5 | [GitHub Pages Deployment and Live Verification](./phase-05-github-pages-deployment-and-live-verification.md) | Completed |
 
 ## Deployment Contract & Live Environment Notes
 
@@ -108,8 +108,8 @@ Nếu sau này mở rộng thêm bộ lọc theo bài (`Bài 1`–`Bài 4`) ho�
 
 ## Success Criteria
 
-- [ ] Toàn bộ 5 phase hoàn thành và vượt qua `validate-question-bank.py`, `test-quiz-engine.mjs`, `check-relative-paths.py`.
-- [ ] Kiểm thử trên viewport `430×932` (Light & Dark) và `320px`: không cuộn ngang, không lộ đáp án khi sai, 0 lỗi console.
-- [ ] Trang live `https://danguyen139.github.io/AV3/` trả về HTTP 200 cho HTML, CSS, ES Modules và cả 2 file JSON.
+- [x] Toàn bộ 5 phase hoàn thành và vượt qua `validate-question-bank.py`, `test-quiz-engine.mjs`, `check-relative-paths.py`.
+- [x] Kiểm thử trên viewport `430×932` (Light & Dark) và `320px`: không cuộn ngang, không lộ đáp án khi sai, 0 lỗi console.
+- [x] Trang live `https://danguyen139.github.io/AV3/` trả về HTTP 200 cho HTML, CSS, ES Modules và cả 2 file JSON.
 
 <!-- slug: av3-mobile-quiz-web-app -->
