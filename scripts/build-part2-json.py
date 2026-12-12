@@ -20,9 +20,26 @@ OPT_SPLIT_RE = re.compile(r"\s*\|\s*")
 OPT_ITEM_RE = re.compile(r"^(?:\*\*)?([A-D])\.\s*(.+)$")
 
 TEACHER_NOTE_RE = re.compile(
-    r"\s*\(((?:Cô dặn|Ghi chú|Ví dụ trọng tâm|Ảnh đáp án gốc)[^)]*)\)\s*$"
+    r"\s*\(((?:Cô dặn|Cô nhấn mạnh|Ghi chú|Ví dụ trọng tâm|Ảnh đáp án gốc)[^)]*)\)\s*$"
 )
 OPTION_HINT_RE = re.compile(r"\s*\((?:theo ngữ pháp|theo ghi chú của cô)\)\s*", re.I)
+EXPLANATION_OVERRIDES: dict[str, str] = {
+    "p2-s1-20": (
+        'Đáp án bài học lưu ý "spicy" (hoặc "sour" tùy đề gốc của trường); '
+        'trên phiếu đáp án chính chọn "spicy".'
+    ),
+    "p2-s2-25": (
+        'Cấu trúc "I\'ll + V0" và cụm "cover expenses" (chi trả chi phí) → chọn "cover".'
+    ),
+    "p2-s2-27": (
+        'Có "since 7 A.M" và chủ ngữ "I" → dùng thì Hiện tại hoàn thành tiếp diễn: '
+        '"have been waiting".'
+    ),
+    "p2-s3-03": (
+        'Cấu trúc "It\'s suggested (that) + S + (should) + V0" ở dạng bị động vì chủ ngữ '
+        '"this report" là vật → "be sent".'
+    ),
+}
 
 
 def _clean_prompt_and_notes(raw_prompt: str) -> tuple[str, bool, list[str]]:
@@ -241,15 +258,17 @@ def build_questions() -> tuple[list[dict], list[str]]:
                 continue
             seen_prompts.add(norm_prompt)
 
+            qid = f"p2-s{current_set}-{q_num:02d}"
             all_notes = p_notes + o_notes
             explanation = " | ".join(dict.fromkeys(n for n in all_notes if n))
+            explanation = EXPLANATION_OVERRIDES.get(qid, explanation)
             preserve_order = any(
                 re.search(r"\b[A-D]\s*&\s*[A-D]\b", opt, re.I) for opt in options
             )
 
             items.append(
                 {
-                    "id": f"p2-s{current_set}-{q_num:02d}",
+                    "id": qid,
                     "source": "part2",
                     "examFocus": exam_focus,
                     "priority": "exam-focus" if exam_focus else "high",

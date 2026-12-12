@@ -30,10 +30,13 @@ REQUIRED_TYPES: dict[str, type] = {
 }
 
 SPOILER_RE = re.compile(
-    r"(\[RA THI|theo ngữ pháp|theo ghi chú|Cô dặn|Đáp án\s+[A-D])", re.I
+    r"(\[RA THI|theo ngữ pháp|theo ghi chú|Cô dặn|Cô nhấn mạnh|Đáp án\s+[A-D])", re.I
 )
 OPT_PREFIX_RE = re.compile(r"^[A-D]\.\s")
 LETTER_REF_RE = re.compile(r"\b[A-D]\s*(?:&|and)\s*[A-D]\b", re.I)
+EXPLANATION_LETTER_RE = re.compile(
+    r"(?:(?:[Đđ]áp án|chọn|tô|→|:)\s*[A-D]\b|\b[A-D]\.\s|\b[B-D]\b)"
+)
 
 
 def validate() -> int:
@@ -122,6 +125,16 @@ def validate() -> int:
             ans = q.get("answerIndex")
             if not isinstance(ans, int) or isinstance(ans, bool) or not (0 <= ans <= 3):
                 errors.append(f"{loc}: answerIndex out of range 0..3: {ans}")
+
+            exp = q.get("explanation", "")
+            if (
+                isinstance(exp, str)
+                and not q.get("preserveOptionOrder")
+                and EXPLANATION_LETTER_RE.search(exp)
+            ):
+                errors.append(
+                    f"{loc}: explanation references option letter without preserveOptionOrder=true: {exp}"
+                )
 
             src = q.get("source")
             ef = q.get("examFocus")

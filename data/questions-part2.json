@@ -377,7 +377,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Đáp án bài học chọn C. sour hoặc D. spicy - lưu ý trên phiếu đáp án tô D. spicy; trong ảnh gốc khác tô C. sour. Cần chú ý đề gốc của trường"
+    "explanation": "Đáp án bài học lưu ý \"spicy\" (hoặc \"sour\" tùy đề gốc của trường); trên phiếu đáp án chính chọn \"spicy\"."
   },
   {
     "id": "p2-s1-21",
@@ -1289,7 +1289,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Ảnh đáp án gốc bị thiếu câu này; xét cấu trúc I'll + V0 và cụm cover expenses: C. cover"
+    "explanation": "Cấu trúc \"I'll + V0\" và cụm \"cover expenses\" (chi trả chi phí) → chọn \"cover\"."
   },
   {
     "id": "p2-s2-26",
@@ -1327,7 +1327,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Cô dặn: D sau since"
+    "explanation": "Có \"since 7 A.M\" và chủ ngữ \"I\" → dùng thì Hiện tại hoàn thành tiếp diễn: \"have been waiting\"."
   },
   {
     "id": "p2-s2-28",
@@ -1821,7 +1821,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Ghi chú cô dặn: suggest + dạng bị động, chủ ngữ là vật nên chia bị động → Đáp án D"
+    "explanation": "Cấu trúc \"It's suggested (that) + S + (should) + V0\" ở dạng bị động vì chủ ngữ \"this report\" là vật → \"be sent\"."
   },
   {
     "id": "p2-s3-04",
@@ -1888,7 +1888,7 @@
     "weight": 5,
     "set": "Bộ đề 3",
     "topic": "adjectives-ed-ing",
-    "prompt": "She is ____ in cooking and travelling. (Cô nhấn mạnh \"lúc nào cũng thi / lúc nào cũng có\": to be interested in + V-ing)",
+    "prompt": "She is ____ in cooking and travelling.",
     "options": [
       "bored",
       "boring",
@@ -1897,7 +1897,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": ""
+    "explanation": "Cô nhấn mạnh \"lúc nào cũng thi / lúc nào cũng có\": to be interested in + V-ing"
   },
   {
     "id": "p2-s3-08",
