@@ -608,6 +608,310 @@
     "explanation": "Past Perfect Continuous (had been + V-ing) emphasizes duration before a past event ('before + Past Simple')."
   },
   {
+    "id": "p1-u1-33",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "Our tour guide introduced us to an experienced ____ who arranged our train passes and hotel rooms.",
+    "options": [
+      "travel agent",
+      "travel agency",
+      "sportsmanship",
+      "shortage"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "A travel agent is a person whose job is to book tickets and arrange hotel rooms for travelers; a travel agency is the company."
+  },
+  {
+    "id": "p1-u1-34",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "They celebrated their graduation with a ____ dinner at a five-star restaurant. (Synonym: luxurious)",
+    "options": [
+      "bland",
+      "lavish",
+      "icy",
+      "primary"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Lavish means luxurious, elaborate, and impressive."
+  },
+  {
+    "id": "p1-u1-35",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "Many families prefer living in a quiet ____ rather than in the noisy downtown area. (Synonym: outskirts)",
+    "options": [
+      "continent",
+      "hurricane",
+      "suburb",
+      "studio"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Suburb is synonymous with outskirts, referring to a residential area on the outer edge of a city."
+  },
+  {
+    "id": "p1-u1-36",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "Employees working on construction sites are required to have valid ____ in case of accidents or illness.",
+    "options": [
+      "junk food",
+      "world news",
+      "traveller's cheques",
+      "health insurance"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Health insurance covers medical care and relates to workplace health and safety regulations."
+  },
+  {
+    "id": "p1-u1-37",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "Every evening after dinner, Mai ____ the dishes and checks her study schedule for tomorrow.",
+    "options": [
+      "washes",
+      "wash",
+      "is washing",
+      "washed"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Simple Present for daily habits ('every evening'); verbs ending in -sh take -es with a singular subject -> washes."
+  },
+  {
+    "id": "p1-u1-38",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "What does the abbreviation 'PAW' ____ in that texting competition story?",
+    "options": [
+      "means",
+      "mean",
+      "meaning",
+      "meant"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "In a Simple Present question with 'does', the main verb stays in the base form -> mean."
+  },
+  {
+    "id": "p1-u1-39",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "Our university football team ____ against the defending champions at the stadium this Saturday.",
+    "options": [
+      "plays",
+      "played",
+      "is playing",
+      "has played"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Present Continuous is used for a scheduled, arranged future event ('this Saturday')."
+  },
+  {
+    "id": "p1-u1-40",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "The Austin Sun Times printed its last paper issue last Sunday, and it ____ again next month as an online paper.",
+    "options": [
+      "opens",
+      "opened",
+      "has opened",
+      "will open"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Use 'will + base verb' for a future action ('next month') stated as a general announcement or decision rather than a personal arrangement."
+  },
+  {
+    "id": "p1-u1-41",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "____ you ever ____ to China or any other country in East Asia?",
+    "options": [
+      "Have / been",
+      "Did / go",
+      "Are / going",
+      "Were / being"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Use Present Perfect ('Have/Has + subject + ever + past participle') to ask about life experience up to now."
+  },
+  {
+    "id": "p1-u1-42",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "I haven't seen my cousin Lan ____; she moved to another province three years ago.",
+    "options": [
+      "yesterday",
+      "for ages",
+      "last week",
+      "next month"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Time expression 'for ages' (unspecified long duration up to the present) goes with Present Perfect."
+  },
+  {
+    "id": "p1-u1-43",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "Up to now, the students in class AN3 ____ five practice quizzes on grammar and vocabulary.",
+    "options": [
+      "completed",
+      "complete",
+      "have completed",
+      "were completing"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Marker 'Up to now' signals Present Perfect (have/has + past participle)."
+  },
+  {
+    "id": "p1-u1-44",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "Ms. Huong has taught English at this college ____ 2018.",
+    "options": [
+      "for",
+      "ago",
+      "during",
+      "since"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Use 'since' before a specific starting point in time (2018); use 'for' before a duration."
+  },
+  {
+    "id": "p1-u1-45",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "Fifteen-year-old Kate Moore ____ against twenty contestants last Tuesday and won the texting prize.",
+    "options": [
+      "competed",
+      "has competed",
+      "competes",
+      "is competing"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Finished past time marker ('last Tuesday') requires Past Simple -> competed."
+  },
+  {
+    "id": "p1-u1-46",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "It is 4 o'clock now, and my father is still at his desk. He ____ continuously since 2 o'clock.",
+    "options": [
+      "is working",
+      "has been working",
+      "worked",
+      "had worked"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Present Perfect Continuous ('has been working') describes an uninterrupted action that started in the past and continues right now."
+  },
+  {
+    "id": "p1-u1-47",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "The store owner ____ when he stepped outside to stop an argument between two shoppers.",
+    "options": [
+      "hasn't smiled",
+      "isn't smiling",
+      "wasn't smiling",
+      "didn't smiling"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Ongoing background state interrupted by a past action ('when he stepped outside') takes Past Continuous -> wasn't smiling."
+  },
+  {
+    "id": "p1-u1-48",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 1 (Biến thể)",
+    "topic": "tenses",
+    "prompt": "Before we arrived at the conference hall yesterday, the guest speakers ____ all the welcome emails.",
+    "options": [
+      "receive",
+      "have received",
+      "were receiving",
+      "had received"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "An action completed prior to another past action ('Before we arrived') uses Past Perfect -> had received."
+  },
+  {
     "id": "p1-u2-01",
     "source": "part1_generated",
     "examFocus": false,
@@ -910,6 +1214,614 @@
     "answerIndex": 1,
     "preserveOptionOrder": false,
     "explanation": "Named universities before 'University' take NO 'the' (Dalat University); 'The University of + name' takes 'the'."
+  },
+  {
+    "id": "p1-u2-17",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "Please ____ to the client's email before 5 p.m. so she knows we received her documents.",
+    "options": [
+      "respond",
+      "ignore",
+      "mow",
+      "debilitate"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Respond to something (v): reply or answer a message or request."
+  },
+  {
+    "id": "p1-u2-18",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "I always ____ two hours on Sunday mornings to review vocabulary flashcards for my English exam.",
+    "options": [
+      "stick to",
+      "set aside",
+      "turn down",
+      "screen out"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Set aside (time/money): reserve or keep time or money for a specific purpose."
+  },
+  {
+    "id": "p1-u2-19",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "Constant worry and lack of sleep can ____ your energy and make it hard to concentrate.",
+    "options": [
+      "improve",
+      "increase",
+      "debilitate",
+      "encourage"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Debilitate (v): make someone or something physically or mentally weak."
+  },
+  {
+    "id": "p1-u2-20",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "Our teacher shared a practical ____ for remembering irregular verbs faster before the final test.",
+    "options": [
+      "overload",
+      "lawn",
+      "self-pity",
+      "tip"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Tip for doing something (n): a helpful piece of advice or practical suggestion."
+  },
+  {
+    "id": "p1-u2-21",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "Every Sunday morning, my grandfather likes to ____ the front lawn while listening to the radio.",
+    "options": [
+      "mow",
+      "screen",
+      "respond",
+      "stick"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Mow (v): cut grass using a lawnmower (mow the lawn)."
+  },
+  {
+    "id": "p1-u2-22",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "Rent prices in the city center continue to ____ every year, forcing students to share apartments.",
+    "options": [
+      "ignore",
+      "increase",
+      "debilitate",
+      "avoid"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Increase (v): rise or go up in amount, level, or price."
+  },
+  {
+    "id": "p1-u2-23",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "word-forms",
+    "prompt": "Clear ____ between team members is essential to avoid misunderstandings during a group project.",
+    "options": [
+      "communicate",
+      "communicative",
+      "communication",
+      "communicated"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "After the adjective 'Clear', a noun is required -> communication."
+  },
+  {
+    "id": "p1-u2-24",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "word-forms",
+    "prompt": "Because the customer service team received no ____ within three days, they sent a follow-up note.",
+    "options": [
+      "respond",
+      "responsive",
+      "responding",
+      "response"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "After 'no', a noun is needed -> response."
+  },
+  {
+    "id": "p1-u2-25",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "word-forms",
+    "prompt": "After practicing speaking every day, her test scores showed a noticeable ____.",
+    "options": [
+      "improvement",
+      "improved",
+      "improving",
+      "improve"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "After the article and adjective 'a noticeable', a noun is required -> improvement."
+  },
+  {
+    "id": "p1-u2-26",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "word-forms",
+    "prompt": "High ____ in both spoken and written English is required for the international internship.",
+    "options": [
+      "fluent",
+      "fluency",
+      "fluently",
+      "fluentness"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "After the adjective 'High', use the noun form -> fluency."
+  },
+  {
+    "id": "p1-u2-27",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "word-forms",
+    "prompt": "Public ____ of traffic regulations often leads to unnecessary accidents at busy intersections.",
+    "options": [
+      "ignore",
+      "ignorant",
+      "ignorance",
+      "ignoring"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "After the adjective 'Public', a noun is needed -> ignorance (lack of knowledge or awareness)."
+  },
+  {
+    "id": "p1-u2-28",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "word-forms",
+    "prompt": "Many students felt ____ during the three-hour lecture because there were no interactive activities.",
+    "options": [
+      "boring",
+      "boredom",
+      "bore",
+      "bored"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Adjectives ending in -ed describe a person's feeling ('students felt bored'); -ing describes the thing causing the feeling."
+  },
+  {
+    "id": "p1-u2-29",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "word-forms",
+    "prompt": "The documentary about street food across Asia was so ____ that we watched every single episode.",
+    "options": [
+      "interesting",
+      "interest",
+      "interested",
+      "interestingly"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Adjectives ending in -ing describe a thing or situation ('The documentary was interesting')."
+  },
+  {
+    "id": "p1-u2-30",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "word-forms",
+    "prompt": "Working two shifts in a row is ____, so make sure you drink plenty of water and rest afterward.",
+    "options": [
+      "tired",
+      "tiring",
+      "tire",
+      "tiredly"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Use -ing ('tiring') to describe an activity or situation that causes tiredness."
+  },
+  {
+    "id": "p1-u2-31",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "verb-patterns",
+    "prompt": "Would you please let me ____ you carry those heavy boxes up to the second floor?",
+    "options": [
+      "to help",
+      "helping",
+      "help",
+      "helped"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Structure: let + object + bare infinitive (without 'to') -> let me help."
+  },
+  {
+    "id": "p1-u2-32",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "verb-patterns",
+    "prompt": "The manager persuaded the senior engineer ____ the new project for one more quarter.",
+    "options": [
+      "lead",
+      "led",
+      "leading",
+      "to lead"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Verbs such as persuade, advise, tell, ask, force, and permit take object + to-infinitive -> to lead."
+  },
+  {
+    "id": "p1-u2-33",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "verb-patterns",
+    "prompt": "Most university students in our class are interested in ____ an English club this semester.",
+    "options": [
+      "joining",
+      "to join",
+      "join",
+      "joined"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Prepositional phrase 'to be interested in' is always followed by a gerund (V-ing) -> joining."
+  },
+  {
+    "id": "p1-u2-34",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "verb-patterns",
+    "prompt": "The supplier refused ____ the contract price even after two rounds of negotiation.",
+    "options": [
+      "lower",
+      "to lower",
+      "lowering",
+      "lowered"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "The verb 'refuse' is followed by to-infinitive -> refused to lower."
+  },
+  {
+    "id": "p1-u2-35",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "verb-patterns",
+    "prompt": "The witness denied ____ anyone enter the office building after midnight.",
+    "options": [
+      "see",
+      "to see",
+      "seeing",
+      "saw"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "The verb 'deny' is followed by a gerund (V-ing) -> denied seeing."
+  },
+  {
+    "id": "p1-u2-36",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "verb-patterns",
+    "prompt": "I can't stand ____ in heavy traffic every morning, so I usually leave home at 6.30 a.m.",
+    "options": [
+      "wait",
+      "to wait",
+      "waited",
+      "waiting"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Both 'can't stand' and 'avoid' take a gerund (V-ing) -> can't stand waiting."
+  },
+  {
+    "id": "p1-u2-37",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "verb-patterns",
+    "prompt": "To prevent mistakes on the final exam, students should avoid ____ unfamiliar idioms without checking.",
+    "options": [
+      "using",
+      "to use",
+      "use",
+      "used"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "The verb 'avoid' is followed by a gerund (V-ing) -> avoid using."
+  },
+  {
+    "id": "p1-u2-38",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "verb-patterns",
+    "prompt": "He turned down ____ overtime on Sunday because he had promised to visit his parents.",
+    "options": [
+      "work",
+      "working",
+      "to work",
+      "worked"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Phrasal verb 'turn down' (reject) takes a gerund (V-ing) -> turned down working."
+  },
+  {
+    "id": "p1-u2-39",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "verb-patterns",
+    "prompt": "The safety committee suggested the old elevator ____ next week for everyone's protection.",
+    "options": [
+      "repair",
+      "to repair",
+      "being repaired",
+      "repairing"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "When the subject of the action is a thing ('the old elevator'), 'suggest' takes the passive gerund: being + past participle -> being repaired."
+  },
+  {
+    "id": "p1-u2-40",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "verb-patterns",
+    "prompt": "It is essential that every candidate ____ the registration form before Friday afternoon.",
+    "options": [
+      "submits",
+      "to submit",
+      "submitted",
+      "submit"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Subjunctive pattern: It is essential that + subject + base verb (bare infinitive) -> submit."
+  },
+  {
+    "id": "p1-u2-41",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "articles",
+    "prompt": "Ships crossing ____ Atlantic Ocean must monitor weather reports for strong storms.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "Ø"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Oceans, seas, rivers, and bays take 'the' -> the Atlantic Ocean."
+  },
+  {
+    "id": "p1-u2-42",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "articles",
+    "prompt": "Climbers gathered at the base of ____ Mount Langbiang early in the morning to watch the sunrise.",
+    "options": [
+      "a",
+      "Ø",
+      "the",
+      "an"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "The name of a single mountain takes NO article (Ø) -> Mount Langbiang (unlike mountain ranges, which take 'the')."
+  },
+  {
+    "id": "p1-u2-43",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "articles",
+    "prompt": "While ____ moon orbits ____ Earth, astronomers are also studying distant planets like ____ Mars.",
+    "options": [
+      "Ø / the / Ø",
+      "a / an / the",
+      "the / the / Ø",
+      "the / Ø / the"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Unique celestial objects take 'the' (the moon, the Earth), whereas individual named planets take NO article (Mars)."
+  },
+  {
+    "id": "p1-u2-44",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "articles",
+    "prompt": "My uncle works in ____ United States, while my sister plans to study in ____ New Zealand.",
+    "options": [
+      "Ø / Ø",
+      "Ø / the",
+      "the / the",
+      "the / Ø"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Countries with plural or multi-word official names take 'the' (the United States), while countries starting with 'New' take NO article (New Zealand)."
+  },
+  {
+    "id": "p1-u2-45",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "articles",
+    "prompt": "Although she enjoys ____ Mathematics at school, her favorite holiday of the year is ____ Christmas.",
+    "options": [
+      "Ø / Ø",
+      "the / the",
+      "the / Ø",
+      "Ø / the"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "School subjects (Mathematics) and public holidays (Christmas) take NO article (Ø)."
+  },
+  {
+    "id": "p1-u2-46",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "articles",
+    "prompt": "Excuse me, could you pass me ____ salt on the table and turn off ____ light before leaving?",
+    "options": [
+      "a / the",
+      "the / the",
+      "Ø / a",
+      "the / Ø"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Both 'the salt' and 'the light' refer to specific items understood in the shared context."
+  },
+  {
+    "id": "p1-u2-47",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "articles",
+    "prompt": "Our startup is looking for engineers with ____ practical experience in mobile design.",
+    "options": [
+      "a",
+      "an",
+      "Ø",
+      "the"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Uncountable noun 'experience' used in a general sense takes NO article (Ø)."
+  },
+  {
+    "id": "p1-u2-48",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 2 (Biến thể)",
+    "topic": "articles",
+    "prompt": "When you go to ____ bed at night, the bakery staff go to ____ work to prepare fresh bread.",
+    "options": [
+      "the / the",
+      "a / a",
+      "the / Ø",
+      "Ø / Ø"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Fixed idioms 'go to bed' and 'go to work' take NO article (Ø)."
   },
   {
     "id": "p1-u3-01",
@@ -1216,6 +2128,462 @@
     "explanation": "In time clauses (as soon as, when, before, after, until), use Present Simple for future meaning."
   },
   {
+    "id": "p1-u3-17",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "food-vocabulary",
+    "prompt": "For Sunday lunch, my mom prepared ____ chicken in the oven with garlic and rosemary.",
+    "options": [
+      "roast",
+      "boiled",
+      "steamed",
+      "icy"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Roast (adj/v): cooked in an oven or over an open fire (roast/roasted chicken)."
+  },
+  {
+    "id": "p1-u3-18",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "food-vocabulary",
+    "prompt": "For a healthier breakfast, he prefers ____ eggs and fresh fruit instead of fried sausages.",
+    "options": [
+      "spicy",
+      "boiled",
+      "crunchy",
+      "sticky"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Boiled eggs are cooked in boiling water."
+  },
+  {
+    "id": "p1-u3-19",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "food-vocabulary",
+    "prompt": "The soup tastes rather ____ because the cook forgot to add salt and pepper.",
+    "options": [
+      "spicy",
+      "salty",
+      "bland",
+      "sour"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Bland (adj): lacking a strong taste or flavor."
+  },
+  {
+    "id": "p1-u3-20",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "food-vocabulary",
+    "prompt": "Bun Bo is often served with fresh chili, which gives the broth a pleasantly ____ flavor.",
+    "options": [
+      "sweet",
+      "icy",
+      "creamy",
+      "spicy"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Spicy (adj): having a strong, hot flavor from spices or chili."
+  },
+  {
+    "id": "p1-u3-21",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "food-vocabulary",
+    "prompt": "Freshly baked spring rolls should be ____ on the outside so they make a crisp sound when you bite them.",
+    "options": [
+      "crunchy",
+      "bland",
+      "chewy",
+      "sticky"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Crunchy (adj): firm and crisp, making a sharp sound when chewed."
+  },
+  {
+    "id": "p1-u3-22",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "food-vocabulary",
+    "prompt": "Glutinous rice becomes ____ when steamed, making it easy to roll into traditional cakes.",
+    "options": [
+      "sour",
+      "sticky",
+      "icy",
+      "grilled"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Sticky (adj): tending to stick to things it touches (sticky rice)."
+  },
+  {
+    "id": "p1-u3-23",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "food-vocabulary",
+    "prompt": "Because this caramel candy is quite ____, you have to chew it for a long time before swallowing.",
+    "options": [
+      "icy",
+      "salty",
+      "chewy",
+      "steamed"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Chewy (adj): needing to be chewed a lot before it can be swallowed."
+  },
+  {
+    "id": "p1-u3-24",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "food-vocabulary",
+    "prompt": "After grinding roasted cocoa beans into a smooth ____, chocolatiers pour it into a metal ____ to shape the bars.",
+    "options": [
+      "herb / cheque",
+      "flour / suburb",
+      "sauce / lawn",
+      "paste / mold"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Paste is a thick soft mixture; a mold is a hollow container used to give shape to liquid food as it cools."
+  },
+  {
+    "id": "p1-u3-25",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "communication",
+    "prompt": "'I have no idea where the new cafeteria is.' has the closest meaning to ____.",
+    "options": [
+      "I don't know where the new cafeteria is.",
+      "I've already eaten at the new cafeteria.",
+      "You should visit the new cafeteria.",
+      "The new cafeteria is closed today."
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Idiom: I have no idea = I don't know."
+  },
+  {
+    "id": "p1-u3-26",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "communication",
+    "prompt": "His suggestion for the street-food festival ____ very practical to everyone on the committee.",
+    "options": [
+      "hears",
+      "sounds",
+      "listens",
+      "talks"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Pattern: subject + sound(s) + adjective = seem or appear based on what you hear."
+  },
+  {
+    "id": "p1-u3-27",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "communication",
+    "prompt": "Your plan for the weekend ____ great! Let's book the tickets tonight.",
+    "options": [
+      "is sounding",
+      "sounded well",
+      "sounds",
+      "sound"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Linking verb 'sound' takes an adjective ('great'), and singular subject 'Your plan' requires 'sounds'."
+  },
+  {
+    "id": "p1-u3-28",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "communication",
+    "prompt": "Why don't you ____ the grilled seafood while we are visiting the coastal town?",
+    "options": [
+      "tried",
+      "to try",
+      "trying",
+      "try"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Suggestion structure: Why don't you + base verb...? (= You should...)."
+  },
+  {
+    "id": "p1-u3-29",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "passive-voice",
+    "prompt": "In this city, dustbins ____ and main streets ____ early every morning.",
+    "options": [
+      "are emptied / are swept",
+      "empty / sweep",
+      "are emptying / sweep",
+      "have emptied / swept"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Routine general truth ('every morning') in passive voice uses Simple Present Passive: are + past participle."
+  },
+  {
+    "id": "p1-u3-30",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "passive-voice",
+    "prompt": "Factory workers at that company ____ on the last Friday of every month.",
+    "options": [
+      "pay",
+      "are always paid",
+      "are always paying",
+      "have always paid"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Simple Present Passive with frequency adverb: are + always + past participle (paid)."
+  },
+  {
+    "id": "p1-u3-31",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "passive-voice",
+    "prompt": "Mi Quang is a traditional dish that ____ rice powder and served with pork, shrimp, and fresh herbs.",
+    "options": [
+      "makes from",
+      "is making of",
+      "is made from",
+      "made by"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Simple Present Passive describing ingredients/origin: is made from."
+  },
+  {
+    "id": "p1-u3-32",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "passive-voice",
+    "prompt": "Please wait outside for a moment; the lobby floor ____ by the cleaning staff right now.",
+    "options": [
+      "is washing",
+      "was washed",
+      "has been washed",
+      "is being washed"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Action happening right now in passive voice -> Present Continuous Passive (is being + past participle)."
+  },
+  {
+    "id": "p1-u3-33",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "passive-voice",
+    "prompt": "Three quarterly sales reports ____ by the finance team so far this year.",
+    "options": [
+      "have been written",
+      "were written",
+      "are written",
+      "are being written"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Marker 'so far' in passive voice -> Present Perfect Passive (have been + past participle)."
+  },
+  {
+    "id": "p1-u3-34",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "passive-voice",
+    "prompt": "Our original travel plan ____ because of the heavy storm along the coast.",
+    "options": [
+      "has changed",
+      "has been changed",
+      "is changing",
+      "was change"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Present result with passive subject ('Our original travel plan') -> Present Perfect Passive: has been changed."
+  },
+  {
+    "id": "p1-u3-35",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "time-clauses",
+    "prompt": "____ you pour hot water into the filter, put two spoons of ground coffee inside.",
+    "options": [
+      "After",
+      "Until",
+      "Before",
+      "During"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Logical sequence: put the coffee in first, so use 'Before' you pour hot water (with a comma between clauses)."
+  },
+  {
+    "id": "p1-u3-36",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "time-clauses",
+    "prompt": "When the water in the kettle ____, pour it slowly over the coffee grounds.",
+    "options": [
+      "is boiling",
+      "will boil",
+      "boiled",
+      "boils"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "In a future time clause starting with 'when', use Simple Present -> boils."
+  },
+  {
+    "id": "p1-u3-37",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "time-clauses",
+    "prompt": "I will keep studying hard at university ____ I pass the final exam and graduate.",
+    "options": [
+      "until",
+      "after",
+      "before",
+      "as soon as"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "'Until' means up to the point when an event happens ('keep studying until I pass')."
+  },
+  {
+    "id": "p1-u3-38",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "time-clauses",
+    "prompt": "After Hoa ____ a full-time job next summer, she will save money for further education.",
+    "options": [
+      "will get",
+      "gets",
+      "got",
+      "is getting"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Time clauses beginning with 'after' use Simple Present (not 'will') for future events -> gets."
+  },
+  {
+    "id": "p1-u3-39",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "time-clauses",
+    "prompt": "Before he ____ a promotion next year, he will work very hard on every team project.",
+    "options": [
+      "got",
+      "will get",
+      "gets",
+      "had got"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "After 'before' referring to a future milestone, use Simple Present -> gets."
+  },
+  {
+    "id": "p1-u3-40",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 3 (Biến thể)",
+    "topic": "time-clauses",
+    "prompt": "Before they get married next autumn, the couple ____ engaged at a family dinner.",
+    "options": [
+      "get",
+      "got",
+      "have got",
+      "will get"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "The main clause expresses a future action ('will get engaged'), while the 'before' clause takes Simple Present ('get married')."
+  },
+  {
     "id": "p1-u4-01",
     "source": "part1_generated",
     "examFocus": false,
@@ -1518,5 +2886,461 @@
     "answerIndex": 0,
     "preserveOptionOrder": false,
     "explanation": "Past Modal: would have + past participle (imagined result in an unreal past situation)."
+  },
+  {
+    "id": "p1-u4-17",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "I am really sorry to keep you ____ outside in the rain; my meeting ran twenty minutes late.",
+    "options": [
+      "waiting",
+      "to wait",
+      "wait",
+      "waited"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Collocation: keep someone waiting (keep + object + V-ing)."
+  },
+  {
+    "id": "p1-u4-18",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "After realizing he had spoken too harshly, Minh decided to ____ a sincere apology to his colleague.",
+    "options": [
+      "keep",
+      "offer",
+      "excuse",
+      "compliment"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Collocations with 'apology': offer / make / demand / accept an apology."
+  },
+  {
+    "id": "p1-u4-19",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "It is thoughtful to ____ someone a small gift when visiting their new home for the first time.",
+    "options": [
+      "demand",
+      "keep",
+      "give",
+      "make"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Fixed phrase: give someone a gift."
+  },
+  {
+    "id": "p1-u4-20",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "vocabulary",
+    "prompt": "Good managers treat every staff member fairly without showing any ____ to close friends.",
+    "options": [
+      "fluency",
+      "apology",
+      "overload",
+      "favor"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Favor (n): unfair preference or a kind helpful act (do someone a favor / show favor)."
+  },
+  {
+    "id": "p1-u4-21",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "prepositions",
+    "prompt": "The airline sent a written apology ____ all passengers ____ the six-hour flight delay.",
+    "options": [
+      "to / for",
+      "for / to",
+      "with / about",
+      "at / on"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Noun phrase pattern: an apology TO somebody FOR something."
+  },
+  {
+    "id": "p1-u4-22",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "prepositions",
+    "prompt": "Customers frequently compliment the chef ____ the fresh flavor of his seafood dishes.",
+    "options": [
+      "for",
+      "on",
+      "at",
+      "about"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "The verb and noun 'compliment' collocate with 'on' -> compliment someone ON something."
+  },
+  {
+    "id": "p1-u4-23",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "prepositions",
+    "prompt": "He apologized to his study partner for ____ to bring the shared notes to class.",
+    "options": [
+      "forget",
+      "to forget",
+      "forgetting",
+      "forgot"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "After the preposition 'for' in 'apologize to somebody for ...', use a gerund (V-ing) -> forgetting."
+  },
+  {
+    "id": "p1-u4-24",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "prepositions",
+    "prompt": "The student offered a reasonable explanation ____ his absence, so the teacher excused him.",
+    "options": [
+      "to",
+      "on",
+      "with",
+      "for"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Fixed preposition: an explanation FOR something."
+  },
+  {
+    "id": "p1-u4-25",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "conditionals",
+    "prompt": "I am not tall enough to become a runway model. -> If I ____ taller, I could become a model.",
+    "options": [
+      "were",
+      "am",
+      "will be",
+      "would be"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Second Conditional (Pattern 1, unreal present): use 'were' for all subjects in the if-clause."
+  },
+  {
+    "id": "p1-u4-26",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "conditionals",
+    "prompt": "We can't fly across the city because we don't have wings. -> If we ____ wings, we ____ fly.",
+    "options": [
+      "have / can",
+      "had / could",
+      "had / will",
+      "would have / could"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Second Conditional (Pattern 1): If + subject + Past Simple ('had'), subject + would/could + base verb ('could fly')."
+  },
+  {
+    "id": "p1-u4-27",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "conditionals",
+    "prompt": "If that house ____ so expensive, my parents would buy it right away.",
+    "options": [
+      "isn't",
+      "won't be",
+      "weren't",
+      "wouldn't be"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Second Conditional (Pattern 1): negative unreal present uses 'weren't' in the if-clause."
+  },
+  {
+    "id": "p1-u4-28",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "conditionals",
+    "prompt": "If I were you, I ____ late to the job interview tomorrow.",
+    "options": [
+      "don't arrive",
+      "didn't arrive",
+      "won't arrive",
+      "wouldn't arrive"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Second Conditional (Pattern 2, polite advice): If I were you, I would (not) + base verb."
+  },
+  {
+    "id": "p1-u4-29",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "conditionals",
+    "prompt": "If I could be somebody else for a day, I ____ to be a famous footballer.",
+    "options": [
+      "would like",
+      "will like",
+      "like",
+      "liked"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Second Conditional (Pattern 3, present wish): If I could be somebody else, I would like to be + noun."
+  },
+  {
+    "id": "p1-u4-30",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "conditionals",
+    "prompt": "'If he didn't practice speaking every day, he wouldn't improve.' is equivalent to '____ he practiced speaking every day, he wouldn't improve.'",
+    "options": [
+      "Without",
+      "Unless",
+      "If",
+      "Because"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Second Conditional (Pattern 4): 'Unless + affirmative Past Simple' equals 'If ... not'."
+  },
+  {
+    "id": "p1-u4-31",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "conditionals",
+    "prompt": "Without ____ a steady job, he would find it hard to pay his monthly rent.",
+    "options": [
+      "have",
+      "to have",
+      "having",
+      "had"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Second Conditional (Pattern 5): 'Without + Noun / V-ing, subject + would + base verb' -> Without having."
+  },
+  {
+    "id": "p1-u4-32",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "conditionals",
+    "prompt": "Which sentence has the same meaning as 'Without electricity, modern hospitals couldn't operate'?",
+    "options": [
+      "Without electricity, modern hospitals can operate.",
+      "If there is electricity, modern hospitals couldn't operate.",
+      "Unless there were no electricity, modern hospitals couldn't operate.",
+      "If there were no electricity, modern hospitals couldn't operate."
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Second Conditional (Pattern 5): 'Without + Noun' is equivalent to 'If there were no + Noun' in unreal present conditions."
+  },
+  {
+    "id": "p1-u4-33",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "past-modals",
+    "prompt": "I didn't lend him my laptop yesterday, and he missed the online deadline. -> I ____ him my laptop.",
+    "options": [
+      "should have lent",
+      "shouldn't have lent",
+      "would lend",
+      "could lend"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Past Modal: 'should have + past participle' expresses regret about a right action not taken in the past."
+  },
+  {
+    "id": "p1-u4-34",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "past-modals",
+    "prompt": "She forgot to bring her umbrella and got soaked in the storm. She ____ the weather forecast before leaving.",
+    "options": [
+      "should check",
+      "should have checked",
+      "shouldn't have checked",
+      "would check"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Use 'should have + past participle' to say what someone ought to have done in the past."
+  },
+  {
+    "id": "p1-u4-35",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "past-modals",
+    "prompt": "We ____ so much money on unnecessary gadgets last year; now our savings account is nearly empty.",
+    "options": [
+      "shouldn't spend",
+      "should have spent",
+      "shouldn't have spent",
+      "would have spent"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Past Modal: 'shouldn't have + past participle' criticizes a past mistake."
+  },
+  {
+    "id": "p1-u4-36",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "past-modals",
+    "prompt": "Why did you walk two kilometers in the rain? You ____ a taxi to get home dry.",
+    "options": [
+      "mustn't take",
+      "can take",
+      "shouldn't have taken",
+      "could have taken"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Past Modal: 'could have + past participle' describes an available past option or possibility that wasn't used."
+  },
+  {
+    "id": "p1-u4-37",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "past-modals",
+    "prompt": "He failed the test because he didn't study at all, even though he ____ easily with a bit of effort.",
+    "options": [
+      "could have passed",
+      "can pass",
+      "shouldn't have passed",
+      "would pass"
+    ],
+    "answerIndex": 0,
+    "preserveOptionOrder": false,
+    "explanation": "Use 'could have + past participle' for an unrealized past ability or possibility."
+  },
+  {
+    "id": "p1-u4-38",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "past-modals",
+    "prompt": "If I had seen a real tiger on my walk home last night, I ____ as fast as I could!",
+    "options": [
+      "will run",
+      "would have run",
+      "should run",
+      "could run"
+    ],
+    "answerIndex": 1,
+    "preserveOptionOrder": false,
+    "explanation": "Past Modal: 'would have + past participle' expresses an imagined action in a hypothetical past situation."
+  },
+  {
+    "id": "p1-u4-39",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "past-modals",
+    "prompt": "A robber escaped to a deserted island years ago and nobody has seen him since. Police think he ____ on the island.",
+    "options": [
+      "can die",
+      "should die",
+      "would have died",
+      "mustn't have died"
+    ],
+    "answerIndex": 2,
+    "preserveOptionOrder": false,
+    "explanation": "Past Modal: 'would have + past participle' states an imagined or expected outcome in a past scenario."
+  },
+  {
+    "id": "p1-u4-40",
+    "source": "part1_generated",
+    "examFocus": false,
+    "priority": "practice",
+    "weight": 1,
+    "set": "Bài 4 (Biến thể)",
+    "topic": "past-modals",
+    "prompt": "You broke your classmate's ruler by accident. At the very least, you ____ to him right away.",
+    "options": [
+      "could not apologize",
+      "shouldn't have apologized",
+      "would apologize",
+      "should have apologized"
+    ],
+    "answerIndex": 3,
+    "preserveOptionOrder": false,
+    "explanation": "Use 'should have + past participle' to point out the proper action someone failed to do in the past."
   }
 ]
