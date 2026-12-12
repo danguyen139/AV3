@@ -16,7 +16,9 @@
 | `js/quiz-engine.js` | Bộ chọn ngẫu nhiên 2 tầng `80% / 20%`, xáo trộn Fisher-Yates tôn trọng `preserveOptionOrder`, chấm điểm không lộ đáp án |
 | `js/session-stats.js` | Lưu trữ, kiểm tra hợp lệ và cập nhật thống kê phiên (`av3_session_v1`) trong `localStorage` |
 | `js/quiz-view.js` | Kết xuất DOM an toàn (`textContent`/`createElementNS`), quản lý phản hồi Đúng/Sai, `aria-live` và khung **"Xem đáp án"** |
-| `js/main.js` | State machine điều phối luồng làm bài, bảo vệ phím tắt bàn phím và `<dialog>` xác nhận làm mới |
+| `js/theme-init.js` | Script đồng bộ ngăn chớp theme (FOUC) trước khi vẽ giao diện từ `av3_theme_v1` |
+| `js/theme-controller.js` | Điều khiển đổi theme (`Auto`/`Light`/`Dark`), nút chuyển nhanh và đồng bộ tab |
+| `js/main.js` | State machine điều phối luồng làm bài, popover menu góc, phím tắt và `<dialog>` đặt lại phiên |
 | `data/questions-part2.json` | Ngân hàng 172 câu Phần 2 (60 câu `[RA THI]` trọng số 5; 112 câu khác trọng số 3) |
 | `data/questions-part1-generated.json` | Ngân hàng 80 câu biến thể Phần 1 (trọng số 1) |
 | `data/source/` | Bản lưu trữ Markdown độc lập từ PDF nguồn (`an3-part1-lessons.md`, `an3-part2-exam-bank.md`) |

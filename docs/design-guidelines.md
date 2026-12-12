@@ -7,7 +7,8 @@ Tài liệu thiết lập hệ thống thiết kế mobile-first cho **AV3**, t�
 - **Phong cách:** **Minimal Single Column** + **Flat Touch-First** + **Subtle Micro-interactions**. Ưu tiên khoảng trắng thoáng, phân cấp bằng kích thước chữ, đường viền tinh gọn và tương phản rõ ràng thay vì bóng đổ nặng hay trang trí thừa.
 - **Giảm nhiễu tập trung nội dung (Content-First Noise Reduction):**
   - Không dùng popup, modal quảng bá hay màn hình chào chắn lối khi mở trang — vào thẳng giao diện làm bài.
-  - Thanh thống kê phiên đặt gọn trong **1 hàng duy nhất** ở đầu màn hình (chiếm `< 12%` chiều cao viewport).
+  - Header gọn (`< 12%` chiều cao viewport): hàng trên gồm thương hiệu `AV3 — English 3`, nút chuyển nhanh Light/Dark + vạch ngăn `|` + nút menu góc mở popover (`Auto / Light / Dark` và `Reset session`); hàng dưới là **4 stat card bằng nhau** (`Done`, `Correct`, `Wrong`, `Accuracy`).
+  - Toàn bộ giao diện người dùng và giải thích đáp án hiển thị 100% bằng tiếng Anh (`<html lang="en">`).
   - Đặt phương án trả lời và nút hành động chính trong **vùng dễ chạm bằng một tay (thumb zone)** ở nửa dưới màn hình.
 - **Viewport & Safe Areas (iPhone 15 Plus):**
   - Khai báo `<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">` (tuyệt đối không tắt pinch-to-zoom).
@@ -24,16 +25,17 @@ Tài liệu thiết lập hệ thống thiết kế mobile-first cho **AV3**, t�
 
 | Vai trò (Semantic) | Light Mode | Dark Mode | Ghi chú tương phản (WCAG AA) |
 |---|---|---|---|
-| Nền trang (`--bg-canvas`) | `#F8FAFC` | `#0F172A` | Dịu mắt khi ôn thi ban đêm |
-| Bề mặt thẻ (`--bg-surface`) | `#FFFFFF` | `#1E293B` | Tách lớp rõ với viền mảnh |
-| Chữ chính (`--text-primary`) | `#0F172A` | `#F8FAFC` | Tương phản `> 12:1` |
-| Chữ phụ (`--text-muted`) | `#475569` | `#CBD5E1` | Đạt chuẩn `≥ 4.5:1` |
+| Nền trang (`--bg-canvas`) | `#F1F5F9` | `#0B1120` | Dịu mắt khi ôn thi ban đêm |
+| Bề mặt thẻ (`--bg-surface`) | `#FFFFFF` | `#131C31` | Tách lớp rõ với viền mảnh |
+| Bề mặt phụ (`--bg-surface-elevated`) | `#F8FAFC` | `#1C2742` | Thẻ thống kê & nút chữ cái |
+| Chữ chính (`--text-primary`) | `#0F172A` | `#F1F5F9` | Tương phản `> 12:1` |
+| Chữ phụ (`--text-muted`) | `#475569` | `#94A3B8` | Đạt chuẩn `≥ 4.5:1` |
 | Viền chuẩn (`--border-default`) | `#CBD5E1` | `#334155` | Đạt `≥ 3:1` cho UI boundaries |
 | Nhấn chính (`--color-primary`) | `#2563EB` | `#60A5FA` | Nút CTA & trạng thái chọn |
-| Chữ trên nền nhấn (`--on-primary`) | `#FFFFFF` | `#0F172A` | Bảo đảm đọc rõ cả 2 mode |
-| Đúng (`--color-success` / tint) | `#15803D` / `#DCFCE7` | `#4ADE80` / `#14532D` | Luôn đi kèm icon checkmark |
-| Sai (`--color-error` / tint) | `#B91C1C` / `#FEE2E2` | `#F87171` / `#7F1D1D` | Luôn đi kèm icon X |
-| Xem đáp án (`--color-reveal` / tint) | `#B45309` / `#FEF3C7` | `#FBBF24` / `#451A03` | Phân biệt với Đúng/Sai |
+| Chữ trên nền nhấn (`--on-primary`) | `#FFFFFF` | `#0B1120` | Bảo đảm đọc rõ cả 2 mode |
+| Đúng (`--color-success` / tint) | `#15803D` / `#DCFCE7` | `#4ADE80` / `#103725` | Luôn đi kèm icon checkmark |
+| Sai (`--color-error` / tint) | `#DC2626` / `#FEE2E2` | `#FB7185` / `#3F1522` | Luôn đi kèm icon X |
+| Xem đáp án (`--color-reveal` / tint) | `#B45309` / `#FEF3C7` | `#FBBF24` / `#3B2407` | Phân biệt với Đúng/Sai |
 
 - **Không dùng màu đơn lẻ (WCAG 1.4.1):** Trạng thái Đúng/Sai/Đang chọn phải luôn kết hợp **màu sắc + icon SVG + chữ/viền rõ ràng**.
 - **Forced Colors Mode:** Hỗ trợ `@media (forced-colors: active)` — dùng `border` thật và `outline` thay vì chỉ dựa vào `box-shadow` hay màu nền.
