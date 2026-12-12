@@ -35,7 +35,8 @@ SPOILER_RE = re.compile(
 OPT_PREFIX_RE = re.compile(r"^[A-D]\.\s")
 LETTER_REF_RE = re.compile(r"\b[A-D]\s*(?:&|and)\s*[A-D]\b", re.I)
 EXPLANATION_LETTER_RE = re.compile(
-    r"(?:(?:[Đđ]áp án|chọn|tô|→|:)\s*[A-D]\b|\b[A-D]\.\s|\b[B-D]\b)"
+    r"(?:(?:[Đđ]áp án|chọn|tô|answer|option|choose|→|:)\s*[A-D]\b|\b[A-D]\.\s|\b[B-D]\b)",
+    re.UNICODE,
 )
 
 
