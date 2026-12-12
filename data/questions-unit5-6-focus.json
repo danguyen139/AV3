@@ -16,7 +16,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "World-famous (adj): known by people in every part of the world."
+    "explanation": "World-famous (adj): nổi tiếng khắp thế giới."
   },
   {
     "id": "u5-a-02",
@@ -35,7 +35,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "High-tech (adj): using advanced modern technology or equipment."
+    "explanation": "High-tech (adj): công nghệ cao (trung tâm công nghiệp máy tính và phần mềm)."
   },
   {
     "id": "u5-a-03",
@@ -54,7 +54,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Slow-paced (adj): relaxed and unhurried in lifestyle."
+    "explanation": "Slow-paced (adj): nhịp sống chậm rãi, thư thái (không vội vã)."
   },
   {
     "id": "u5-a-04",
@@ -73,7 +73,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Densely populated (adj): having a large number of people living in a small area."
+    "explanation": "Densely populated (adj): đông dân cư, mật độ dân số cao (~20.000 người/km²)."
   },
   {
     "id": "u5-a-05",
@@ -92,7 +92,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Well-planned (adj): carefully designed and organized in advance."
+    "explanation": "Well-planned (adj): được quy hoạch tốt (đường rộng, nhiều cây xanh, giao thông công cộng thuận tiện)."
   },
   {
     "id": "u5-a-06",
@@ -111,7 +111,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Highly educated (adj): having a high level of academic education and training."
+    "explanation": "Highly educated (adj): có trình độ học vấn cao (nhiều người tiếp tục học sau trung học)."
   },
   {
     "id": "u5-a-07",
@@ -130,7 +130,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Open-minded (adj): willing to consider ideas and opinions that are new or different from your own."
+    "explanation": "Open-minded (adj): cởi mở, sẵn sàng tiếp nhận ý tưởng và quan điểm mới."
   },
   {
     "id": "u5-a-08",
@@ -149,7 +149,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Fun-loving (adj): liking to enjoy oneself and have a lively time."
+    "explanation": "Fun-loving (adj): thích vui chơi, thích tận hưởng cuộc sống."
   },
   {
     "id": "u5-a-09",
@@ -168,7 +168,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Culturally diverse (adj): consisting of very different people from many cultures."
+    "explanation": "Culturally diverse (adj): đa dạng văn hóa (nhiều người đến từ các nền văn hóa khác nhau)."
   },
   {
     "id": "u5-a-10",
@@ -187,7 +187,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "High-tech (adj): modern and technologically advanced in design or materials."
+    "explanation": "High-tech (adj): hiện đại, công nghệ cao (bàn làm bằng kính và thép)."
   },
   {
     "id": "u5-a-11",
@@ -206,7 +206,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Open-minded means willing to consider new or unfamiliar viewpoints."
+    "explanation": "Open-minded (adj): sẵn sàng cân nhắc các ý kiến khác biệt với bản thân."
   },
   {
     "id": "u5-a-12",
@@ -225,7 +225,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Densely populated describes an area with a high concentration of people."
+    "explanation": "Densely populated (adj): khu vực có mật độ dân cư tập trung rất đông."
   },
   {
     "id": "u5-a-13",
@@ -244,7 +244,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Comparative of short adjective 'long': longer than."
+    "explanation": "So sánh hơn của tính từ ngắn 'long': tính từ + -er + than → longer than."
   },
   {
     "id": "u5-a-14",
@@ -263,7 +263,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Comparative of short adjective 'short': shorter than."
+    "explanation": "So sánh hơn của tính từ ngắn 'short': tính từ + -er + than → shorter than."
   },
   {
     "id": "u5-a-15",
@@ -282,7 +282,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Two-syllable adjectives ending in -y change -y to -i and add -er -> heavier than."
+    "explanation": "Tính từ 2 âm tiết tận cùng bằng -y đổi -y thành -i rồi thêm -er → heavier than."
   },
   {
     "id": "u5-a-16",
@@ -301,7 +301,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Two-syllable adjectives ending in -et (quiet), -ow, -y, -er, or -le form comparatives with -er -> quieter than."
+    "explanation": "Tính từ 2 âm tiết kết thúc bằng -et (quiet), -ow, -y, -er, -le chia so sánh hơn như tính từ ngắn → quieter than."
   },
   {
     "id": "u5-a-17",
@@ -320,7 +320,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Comparative of long adjective 'expensive': more expensive than."
+    "explanation": "So sánh hơn của tính từ dài 'expensive': more + tính từ dài + than → more expensive than."
   },
   {
     "id": "u5-a-18",
@@ -339,7 +339,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Negative comparison of equality: not as + adjective + as -> not as expensive as."
+    "explanation": "So sánh không bằng với tính từ: not as + tính từ + as → not as expensive as."
   },
   {
     "id": "u5-a-19",
@@ -358,7 +358,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Superlative of short adjective 'long': the + adjective + -est -> the longest."
+    "explanation": "So sánh nhất của tính từ ngắn 'long': the + tính từ + -est → the longest."
   },
   {
     "id": "u5-a-20",
@@ -377,7 +377,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Comparing three items uses the superlative: the highest tower of the three."
+    "explanation": "So sánh nhất giữa 3 tòa tháp dùng: the + tính từ ngắn + -est → the highest tower."
   },
   {
     "id": "u5-a-21",
@@ -396,7 +396,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Superlative for the lowest height among three towers: the shortest."
+    "explanation": "So sánh nhất chỉ chiều cao thấp nhất trong 3 tòa tháp: the shortest."
   },
   {
     "id": "u5-a-22",
@@ -415,7 +415,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Superlative of long adjective: the most + long adjective -> the most expensive."
+    "explanation": "So sánh nhất của tính từ dài 'expensive': the most + tính từ dài → the most expensive."
   },
   {
     "id": "u5-a-23",
@@ -434,7 +434,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Negative superlative of long adjective: the least + long adjective -> the least expensive."
+    "explanation": "So sánh nhất mức ít nhất của tính từ dài: the least + tính từ dài → the least expensive."
   },
   {
     "id": "u5-a-24",
@@ -453,7 +453,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Superlative of long adjective with 'of all the three': the most difficult."
+    "explanation": "So sánh nhất của tính từ dài với cụm 'of all the three': the most difficult."
   },
   {
     "id": "u5-a-25",
@@ -472,7 +472,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Superlative of a compound/multi-syllable adjective: the most well-planned."
+    "explanation": "So sánh nhất của tính từ ghép/nhiều âm tiết: the most well-planned."
   },
   {
     "id": "u5-a-26",
@@ -491,7 +491,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Irregular adjective 'bad': comparative is 'worse', superlative is 'the worst'."
+    "explanation": "Tính từ bất quy tắc 'bad': so sánh hơn là 'worse', so sánh nhất là 'the worst'."
   },
   {
     "id": "u5-a-27",
@@ -510,7 +510,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Irregular adjective 'good': comparative is 'better', superlative is 'the best'."
+    "explanation": "Tính từ bất quy tắc 'good': so sánh hơn là 'better', so sánh nhất là 'the best'."
   },
   {
     "id": "u5-a-28",
@@ -529,7 +529,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Irregular comparatives: 'little -> less' for uncountable nouns ('free time'), and 'few -> fewer' for plural countable nouns ('textbooks')."
+    "explanation": "So sánh hơn bất quy tắc: 'little → less' dùng cho danh từ không đếm được ('free time'), 'few → fewer' dùng cho danh từ đếm được số nhiều ('textbooks')."
   },
   {
     "id": "u5-b-01",
@@ -548,7 +548,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Structure: let someone + base verb (without 'to') -> lets me go out."
+    "explanation": "Cấu trúc truyền khiến: let + tân ngữ + động từ nguyên mẫu không 'to' → lets me go out."
   },
   {
     "id": "u5-b-02",
@@ -567,7 +567,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Causative structure with 'get': get somebody + to-infinitive -> got the barber to cut."
+    "explanation": "Cấu trúc nhờ vả chủ động với 'get': get somebody + to-V → got the barber to cut."
   },
   {
     "id": "u5-b-03",
@@ -586,7 +586,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Active causative: get somebody + to-infinitive -> got the driver to take."
+    "explanation": "Cấu trúc chủ động với 'get': get somebody + to-V → got the driver to take."
   },
   {
     "id": "u5-b-04",
@@ -605,7 +605,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Active causative with 'have': have somebody + base verb -> had the decorator decorate."
+    "explanation": "Cấu trúc nhờ vả chủ động với 'have': have somebody + V0 (không 'to') → had the decorator decorate."
   },
   {
     "id": "u5-b-05",
@@ -624,7 +624,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Active causative: have somebody + base verb (without 'to') -> have the tailor make."
+    "explanation": "Cấu trúc chủ động với 'have': have somebody + V0 (không 'to') → have the tailor make."
   },
   {
     "id": "u5-b-06",
@@ -643,7 +643,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Fixed expression: have a problem WITH something."
+    "explanation": "Cụm từ cố định: have a problem WITH something (gặp rắc rối với cái gì)."
   },
   {
     "id": "u5-b-07",
@@ -662,7 +662,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Fixed collocation: have a problem WITH something (money, motorbike, passport)."
+    "explanation": "Cụm từ cố định: have a problem WITH something (gặp sự cố với xe máy)."
   },
   {
     "id": "u5-b-08",
@@ -681,7 +681,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Structure: help somebody WITH something (help someone with housework, exercises, or money)."
+    "explanation": "Cấu trúc cố định: help somebody WITH something (giúp ai việc gì)."
   },
   {
     "id": "u5-c-01",
@@ -700,7 +700,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Upgraded (adj/v): improved to a higher standard or class (opposite of a bad travel experience)."
+    "explanation": "Upgraded (adj/v): được nâng hạng (nâng lên hạng nhất) — trải nghiệm du lịch tốt."
   },
   {
     "id": "u5-c-02",
@@ -719,7 +719,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Issued (v/adj): officially given or supplied (e.g., a visa or receipt)."
+    "explanation": "Issued (v/adj): được cấp phát chính thức (cấp thị thực mới khi đến sân bay)."
   },
   {
     "id": "u5-c-03",
@@ -738,7 +738,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Guaranteed (adj): assured or promised with certainty."
+    "explanation": "Guaranteed (adj): được bảo đảm chắc chắn (đặt phòng đã được bảo đảm)."
   },
   {
     "id": "u5-c-04",
@@ -757,7 +757,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Discounted (adj): reduced in price ('discount = reduce')."
+    "explanation": "Discounted (adj): được giảm giá (discount = reduce)."
   },
   {
     "id": "u5-c-05",
@@ -776,7 +776,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Delayed (adj): made late or postponed until a later time."
+    "explanation": "Delayed (adj): bị hoãn, bị trễ chuyến bay."
   },
   {
     "id": "u5-c-06",
@@ -795,7 +795,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Expired (adj/v): no longer valid because the time limit has ended."
+    "explanation": "Expired (adj/v): hết hạn sử dụng hoặc hết hiệu lực (visa/hộ chiếu hết hạn)."
   },
   {
     "id": "u5-c-07",
@@ -814,7 +814,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Overbooked (adj): having accepted more bookings or passengers than there is room for."
+    "explanation": "Overbooked (adj): bị đặt vượt quá số phòng/chỗ hiện có."
   },
   {
     "id": "u5-c-08",
@@ -833,7 +833,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Packed (adj) means completely full or crowded."
+    "explanation": "Packed (adj): chật kín, đông nghẹt người (đồng nghĩa với crowded)."
   },
   {
     "id": "u5-c-09",
@@ -852,7 +852,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Overrated (adj): praised or valued more highly than it deserves (opposite of underrated)."
+    "explanation": "Overrated (adj): bị đánh giá cao hơn giá trị thực tế (trái nghĩa với underrated)."
   },
   {
     "id": "u5-c-10",
@@ -871,7 +871,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Overpriced (adj): costing much more than it is worth ('too expensive')."
+    "explanation": "Overpriced (adj): quá đắt đỏ, bán cao hơn giá trị thực (= too expensive)."
   },
   {
     "id": "u5-c-11",
@@ -890,7 +890,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "In Luke's Travel Blog, good experiences are upgraded, issued, guaranteed, and discounted; the others are bad experiences."
+    "explanation": "Trong bài Luke's Travel Blog, nhóm trải nghiệm tốt gồm: upgraded, issued, guaranteed, discounted; các từ còn lại là trải nghiệm xấu."
   },
   {
     "id": "u5-c-12",
@@ -909,7 +909,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Overpriced means too expensive, contrasting with 'priced right'."
+    "explanation": "Overpriced (quá đắt đỏ) đối lập với 'priced right' (giá hợp lý)."
   },
   {
     "id": "u5-rs-01",
@@ -928,7 +928,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Reported request: ask + object + to-infinitive -> asked me to ring her back."
+    "explanation": "Câu tường thuật đề nghị lịch sự: ask + tân ngữ + to-V → asked me to ring her back."
   },
   {
     "id": "u5-rs-02",
@@ -947,7 +947,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Reported advice: advise + object + to-infinitive -> advised Mr. Bakers to take."
+    "explanation": "Câu tường thuật lời khuyên: advise + tân ngữ + to-V → advised Mr. Bakers to take."
   },
   {
     "id": "u5-rs-03",
@@ -966,7 +966,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Reporting 'Would you like to...': invite + object + to-infinitive -> invited Tom to come."
+    "explanation": "Tường thuật lời mời ('Would you like to...'): invite + tân ngữ + to-V → invited Tom to come."
   },
   {
     "id": "u5-rs-04",
@@ -985,7 +985,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Reported suggestion: suggest + V-ing -> suggested leaving."
+    "explanation": "Tường thuật lời rủ/gợi ý ('Shall we / Let's'): suggest + V-ing → suggested leaving."
   },
   {
     "id": "u5-rs-05",
@@ -1004,7 +1004,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Reporting 'Remember / Don't forget to...': remind + object + to-infinitive."
+    "explanation": "Tường thuật lời nhắc nhở ('Don't forget to...'): remind + tân ngữ + to-V."
   },
   {
     "id": "u5-rs-06",
@@ -1023,7 +1023,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Reported refusal: refuse + to-infinitive -> refused to help."
+    "explanation": "Tường thuật lời từ chối: refuse + to-V → refused to help."
   },
   {
     "id": "u5-rs-07",
@@ -1042,7 +1042,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Negative reported promise: promise + not + to-infinitive -> promised not to break."
+    "explanation": "Tường thuật lời hứa phủ định: promise + not + to-V → promised not to break."
   },
   {
     "id": "u5-rs-08",
@@ -1061,7 +1061,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Reported offer: offer + to-infinitive -> offered to carry."
+    "explanation": "Tường thuật lời đề nghị giúp đỡ ('Shall I...'): offer + to-V → offered to carry."
   },
   {
     "id": "u5-rs-09",
@@ -1080,7 +1080,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Reported apology: apologize + to somebody + FOR + V-ing -> apologized to Mary for being late."
+    "explanation": "Tường thuật lời xin lỗi: apologize + to somebody + FOR + V-ing → apologized to Mary for being late."
   },
   {
     "id": "u5-rs-10",
@@ -1099,7 +1099,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Reported denial: deny + V-ing -> denied copying."
+    "explanation": "Tường thuật lời phủ nhận: deny + V-ing → denied copying."
   },
   {
     "id": "u5-rs-11",
@@ -1118,7 +1118,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Reported accusation: accuse + somebody + OF + V-ing -> accused Mary of lying."
+    "explanation": "Tường thuật lời buộc tội: accuse + somebody + OF + V-ing → accused Mary of lying."
   },
   {
     "id": "u5-rs-12",
@@ -1137,7 +1137,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Reported command: order + object + to-infinitive -> ordered Mary to run."
+    "explanation": "Tường thuật mệnh lệnh: order + tân ngữ + to-V → ordered Mary to run."
   },
   {
     "id": "u5-rs-13",
@@ -1156,7 +1156,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Correct pattern: accuse somebody OF doing something (not 'for' or 'to')."
+    "explanation": "Cấu trúc đúng của 'accuse': accuse somebody OF doing something (không dùng 'for' hay 'to')."
   },
   {
     "id": "u5-rs-14",
@@ -1175,7 +1175,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Use 'suggest + V-ing' to report a 'Let's...' suggestion; 'offer/refuse/remind' take to-infinitive."
+    "explanation": "Với lời đề nghị 'Let's...', dùng 'suggest + V-ing'; các động từ 'offer/refuse/remind' đều đi với to-V."
   },
   {
     "id": "u6-a-01",
@@ -1194,7 +1194,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Competitive (adj): eager to win or be more successful than others."
+    "explanation": "Competitive (adj): có tính cạnh tranh, luôn muốn vượt trội hơn người khác."
   },
   {
     "id": "u6-a-02",
@@ -1213,7 +1213,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Energetic (adj): showing high energy, vitality, and enthusiasm."
+    "explanation": "Energetic (adj): tràn đầy năng lượng, nhiệt huyết."
   },
   {
     "id": "u6-a-03",
@@ -1232,7 +1232,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Imaginative (adj): having or showing creativity and original ideas."
+    "explanation": "Imaginative (adj): giàu trí tưởng tượng và sáng tạo."
   },
   {
     "id": "u6-a-04",
@@ -1251,7 +1251,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Independent (adj) collocates with 'of' (independent of someone); 'dependent' collocates with 'on'."
+    "explanation": "Tính từ 'independent' đi với giới từ 'of' (tự lập, không phụ thuộc); còn 'dependent' đi với 'on'."
   },
   {
     "id": "u6-a-05",
@@ -1270,7 +1270,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Loyal to (adj): faithful and supportive (opposite of disloyal)."
+    "explanation": "Loyal to (adj): trung thành, kiên định (trái nghĩa với disloyal)."
   },
   {
     "id": "u6-a-06",
@@ -1289,7 +1289,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Linking verb 'remain' is followed by an adjective describing a continuing state -> remain seated / silent / motionless."
+    "explanation": "Động từ nối 'remain' đi kèm tính từ chỉ trạng thái duy trì → remain seated / silent / motionless."
   },
   {
     "id": "u6-a-07",
@@ -1308,7 +1308,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Rebellious (adj): resisting authority, rules, or conventional behavior."
+    "explanation": "Rebellious (adj): nổi loạn, không chịu tuân theo quy tắc hay chuẩn mực thông thường."
   },
   {
     "id": "u6-a-08",
@@ -1327,7 +1327,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Studious (adj): spending a lot of time studying or reading carefully."
+    "explanation": "Studious (adj): chăm chỉ, dành nhiều thời gian học tập và đọc sách."
   },
   {
     "id": "u6-a-09",
@@ -1346,7 +1346,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "After modal 'will', use the verb phrase 'compete with'."
+    "explanation": "Sau động từ khuyết thiếu 'will' cần cụm động từ nguyên mẫu → compete with (cạnh tranh với)."
   },
   {
     "id": "u6-a-10",
@@ -1365,7 +1365,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "After the adjective 'robotics', a noun is required -> competition."
+    "explanation": "Sau danh từ/tính từ bổ nghĩa 'robotics' cần danh từ chính → competition (cuộc thi)."
   },
   {
     "id": "u6-a-11",
@@ -1384,7 +1384,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "After 'enough', use the noun -> energy."
+    "explanation": "Sau lượng từ 'enough' cần danh từ → energy (năng lượng)."
   },
   {
     "id": "u6-a-12",
@@ -1403,7 +1403,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "After the adjective 'vivid', a noun is needed -> imagination."
+    "explanation": "Sau tính từ 'vivid' cần danh từ → imagination (trí tưởng tượng)."
   },
   {
     "id": "u6-a-13",
@@ -1422,7 +1422,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "A main verb is needed after the plural subject 'Many small coastal towns' -> depend on."
+    "explanation": "Sau chủ ngữ số nhiều 'Many small coastal towns' cần động từ chính → depend on (phụ thuộc vào)."
   },
   {
     "id": "u6-a-14",
@@ -1441,7 +1441,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "After the adjective 'financial', a noun is required -> independence."
+    "explanation": "Sau tính từ 'financial' cần danh từ → independence (sự độc lập tài chính)."
   },
   {
     "id": "u6-b-01",
@@ -1460,7 +1460,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Peacemaker (n): a person who resolves conflicts and helps others reach peace."
+    "explanation": "Peacemaker (n): người hòa giải, thuyết phục các bên ngừng tranh cãi hoặc xung đột để lập lại hòa bình."
   },
   {
     "id": "u6-b-02",
@@ -1479,7 +1479,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Reformer (n): someone who works to improve a political, economic, or social system."
+    "explanation": "Reformer (n): nhà cải cách (người thúc đẩy thay đổi, cải thiện hệ thống chính trị hoặc kinh tế)."
   },
   {
     "id": "u6-b-03",
@@ -1498,7 +1498,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Helper (n): a supportive person who willingly helps others."
+    "explanation": "Helper (n): người hay giúp đỡ, sẵn sàng hỗ trợ người khác."
   },
   {
     "id": "u6-b-04",
@@ -1517,7 +1517,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Achiever (n): a person who achieves success through hard work and ambition."
+    "explanation": "Achiever (n): người thành đạt, có mục tiêu rõ ràng và nỗ lực đạt thành tích."
   },
   {
     "id": "u6-b-05",
@@ -1536,7 +1536,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Individualist (n): a person who behaves independently and values personal uniqueness."
+    "explanation": "Individualist (n): người theo chủ nghĩa cá nhân, đề cao sự khác biệt và độc lập riêng."
   },
   {
     "id": "u6-b-06",
@@ -1555,7 +1555,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Investigator (n): someone who examines facts carefully and conducts research."
+    "explanation": "Investigator (n): người điều tra, nghiên cứu, thích tìm tòi và phân tích dữ liệu sâu."
   },
   {
     "id": "u6-b-07",
@@ -1574,7 +1574,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Loyalist (n): a person who remains faithful and committed to a person, group, or cause."
+    "explanation": "Loyalist (n): người trung thành, luôn gắn bó và giữ vững cam kết với tập thể."
   },
   {
     "id": "u6-b-08",
@@ -1593,7 +1593,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Enthusiast (n): a person full of excitement and passion; Challenger (n): someone who confronts difficulties directly."
+    "explanation": "Enthusiast (n): người nhiệt tình, hăng hái; Challenger (n): người thích thử thách, dám đương đầu khó khăn."
   },
   {
     "id": "u6-rc-01",
@@ -1612,7 +1612,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Subject relative pronoun referring to a person ('the man'): use 'who' or 'that' (not 'whom', which is only for objects)."
+    "explanation": "Đại từ quan hệ làm chủ ngữ chỉ người ('the man'): dùng 'who' hoặc 'that' (không dùng 'whom' cho chủ ngữ)."
   },
   {
     "id": "u6-rc-02",
@@ -1631,7 +1631,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Subject relative pronoun for a person ('The girl'): use 'who' or 'that'."
+    "explanation": "Đại từ quan hệ làm chủ ngữ chỉ người ('The girl'): dùng 'who' hoặc 'that'."
   },
   {
     "id": "u6-rc-03",
@@ -1650,7 +1650,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Possessive relative pronoun before a noun ('hair') for people or things: use 'whose'."
+    "explanation": "Đại từ quan hệ chỉ sở hữu đứng trước danh từ ('hair') cho người hoặc vật: dùng 'whose'."
   },
   {
     "id": "u6-rc-04",
@@ -1669,7 +1669,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Object relative pronoun referring to a thing ('the song'): use 'which' or 'that'."
+    "explanation": "Đại từ quan hệ làm tân ngữ chỉ vật ('the song'): dùng 'which' hoặc 'that'."
   },
   {
     "id": "u6-rc-05",
@@ -1688,7 +1688,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Object relative pronoun referring to a person ('The travel agent ... we met'): use 'who(m)' or 'that'."
+    "explanation": "Đại từ quan hệ làm tân ngữ chỉ người ('The travel agent ... we met'): dùng 'who(m)' hoặc 'that'."
   },
   {
     "id": "u6-rc-06",
@@ -1707,7 +1707,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Possessive relative pronoun modifying a noun ('wide roads') even for a place/thing: use 'whose'."
+    "explanation": "Đại từ quan hệ sở hữu dùng cho cả địa điểm/vật đứng trước danh từ ('wide roads'): dùng 'whose'."
   },
   {
     "id": "u6-rc-07",
@@ -1726,7 +1726,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Subject relative pronoun referring to a thing ('The high-tech laptop'): use 'which' or 'that'."
+    "explanation": "Đại từ quan hệ làm chủ ngữ chỉ vật ('The high-tech laptop'): dùng 'which' hoặc 'that'."
   },
   {
     "id": "u6-rc-08",
@@ -1745,7 +1745,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Possession before a noun ('project'): use 'whose' ('whose project' = the student's project)."
+    "explanation": "Chỉ quan hệ sở hữu trước danh từ ('project' = dự án của sinh viên đó): dùng 'whose'."
   },
   {
     "id": "u6-rc-09",
@@ -1764,7 +1764,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Use 'whom' (or 'who'/'that') for a person as object, and remove the original pronoun 'him' from the relative clause."
+    "explanation": "Dùng 'whom' (hoặc 'who'/'that') thay cho tân ngữ chỉ người và lược bỏ đại từ 'him' bị lặp ở cuối mệnh đề quan hệ."
   },
   {
     "id": "u6-rc-10",
@@ -1783,7 +1783,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Use 'which' (or 'that') for a thing and drop the redundant object pronoun 'it'."
+    "explanation": "Dùng 'which' (hoặc 'that') thay cho tân ngữ chỉ vật và bỏ đại từ 'it' bị thừa trong mệnh đề quan hệ."
   },
   {
     "id": "u6-rc-11",
@@ -1802,7 +1802,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Both 'which' and 'that' can serve as the object relative pronoun for a thing ('The hotel')."
+    "explanation": "Cả 'which' và 'that' đều dùng làm đại từ quan hệ tân ngữ chỉ vật ('The hotel')."
   },
   {
     "id": "u6-rc-12",
@@ -1821,6 +1821,6 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Subject relative pronoun for people ('Students'): use 'who' or 'that' (never 'whom' before a verb)."
+    "explanation": "Đại từ quan hệ làm chủ ngữ chỉ người ('Students'): dùng 'who' hoặc 'that' (không đứng trước động từ bằng 'whom')."
   }
 ]

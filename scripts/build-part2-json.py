@@ -12,6 +12,7 @@ import re
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 MD_PATH = REPO_ROOT / "data" / "source" / "an3-part2-exam-bank.md"
+EXPLANATIONS_VI_PATH = REPO_ROOT / "data" / "source" / "an3-part2-explanations-vi.json"
 OUT_PATH = REPO_ROOT / "data" / "questions-part2.json"
 
 SET_RE = re.compile(r"^##\s+BỘ ĐỀ\s+(\d+)\s*:")
@@ -23,67 +24,13 @@ TEACHER_NOTE_RE = re.compile(
     r"\s*\(((?:Cô dặn|Cô nhấn mạnh|Ghi chú|Ví dụ trọng tâm|Ảnh đáp án gốc)[^)]*)\)\s*$"
 )
 OPTION_HINT_RE = re.compile(r"\s*\((?:theo ngữ pháp|theo ghi chú của cô)\)\s*", re.I)
-EXPLANATION_EN: dict[str, str] = {
-    "p2-s1-01": "Past Simple Passive (specific past year: in 1945).",
-    "p2-s1-02": "Past Simple Passive: was/were + past participle (awarded).",
-    "p2-s1-03": "Present Simple Passive (habitual action: every day).",
-    "p2-s1-04": "Present Simple Passive (regular schedule: 5 days a week).",
-    "p2-s1-05": "Past Simple Passive (specific past time: 5 days ago).",
-    "p2-s1-06": "Present Simple Passive (repeated event: every weekend).",
-    "p2-s1-07": "Present Simple Passive: is/are + sold.",
-    "p2-s1-08": "Past Simple Passive: was/were + sold.",
-    "p2-s1-09": "Time clause: As soon as he arrived in New York.",
-    "p2-s1-10": "Interrupted past action: Past Continuous + when + Past Simple.",
-    "p2-s1-11": "Structure: On + V-ing = as soon as (hearing the news).",
-    "p2-s1-12": "Time clause: Before cooking, he washes his hands thoroughly.",
-    "p2-s1-13": "Time clause: Garnish the dish after finishing it.",
-    "p2-s1-14": "Time clause: Once they melt, add salt and green peppercorns.",
-    "p2-s1-15": "Bake (v): cook in an oven using dry heat (bread, cakes).",
-    "p2-s1-16": "Roast beef: beef cooked in an oven or over a fire.",
-    "p2-s1-17": "Boiled eggs: cooked in boiling water without oil.",
-    "p2-s1-18": "Fried potato: cooked in hot oil.",
-    "p2-s1-19": "Salty (adj): containing a lot of salt (not recommended for heart patients).",
-    "p2-s1-20": "Course key notes \"spicy\" (some school answer sheets accept \"sour\"; \"spicy\" is marked primary).",
-    "p2-s1-21": "Spicy (adj): hot and strongly flavored with spices (Thai food).",
-    "p2-s1-22": "Bland (adj): lacking strong flavor; tasteless.",
-    "p2-s1-23": "Sweet (adj): having a pleasant, sugary taste.",
-    "p2-s1-24": "Chewy (adj): requiring prolonged chewing; tough.",
-    "p2-s1-25": "Sticky rice: glutinous rice that sticks together when cooked.",
-    "p2-s1-26": "Crunchy (adj): crisp and making a loud sound when bitten.",
-    "p2-s1-27": "Adjective form modifying the noun 'staff': qualified staff.",
-    "p2-s1-28": "Noun form after possessive 'their': qualifications.",
-    "p2-s1-29": "Negative adjective after 'is': unqualified (lacking required qualifications).",
-    "p2-s1-30": "Adjective before noun 'man': a short man.",
-    "p2-s1-31": "Fixed phrase: look forward to + V-ing.",
-    "p2-s1-32": "Past Perfect: had + past participle (had seen).",
-    "p2-s1-33": "Past Simple (finished past time: last weekend).",
-    "p2-s1-34": "Verb pattern: include + V-ing.",
-    "p2-s1-35": "Fixed phrase: object to + V-ing (disapprove of something).",
-    "p2-s1-36": "Affirmative sentence with uncountable noun 'money' -> use 'some'.",
-    "p2-s1-37": "Negative sentence with uncountable noun 'money' -> use 'any'.",
-    "p2-s1-38": "Uncountable noun 'coffee', very little/almost none -> use 'little'.",
-    "p2-s1-39": "Plural countable noun 'friends', very few -> use 'few'.",
-    "p2-s1-40": "Plural countable noun 'people' in a quantity question -> use 'How many'.",
-    "p2-s1-41": "Specific defined group ('the wild animals they caught') -> use 'the'.",
-    "p2-s1-42": "Collocation: Almost every + singular noun.",
-    "p2-s1-43": "Collocation: Almost all + plural/uncountable noun.",
-    "p2-s2-14": "Subjunctive / present structure after \"it's essential\" -> use present tense forms.",
-    "p2-s2-19": "Verb pattern: can't help + V-ing.",
-    "p2-s2-20": "Verb pattern: avoid + V-ing.",
-    "p2-s2-25": "Structure \"I'll + base verb\" and collocation \"cover expenses\" -> \"cover\".",
-    "p2-s2-26": "Passive voice: a medal is awarded/given to someone (was given).",
-    "p2-s2-27": "Time marker \"since 7 A.M\" with subject \"I\" -> Present Perfect Continuous: \"have been waiting\".",
-    "p2-s2-32": "Pattern: It + be + adjective + to-infinitive.",
-    "p2-s2-33": "Verb pattern: promise + to-infinitive.",
-    "p2-s2-35": "Repeated experience up to now (number of times) -> Present Perfect.",
-    "p2-s3-03": "Passive subjunctive after \"It's suggested (that) + subject + (should) + be + past participle\" -> \"be sent\".",
-    "p2-s3-06": "Participle adjectives: -ed describes how a person feels; -ing describes the thing causing the feeling.",
-    "p2-s3-07": "Fixed structure: to be interested in + V-ing.",
-    "p2-s3-15": "Verb pattern: refuse + to-infinitive -> \"to send\".",
-    "p2-s3-18": "Verb pattern: deny + V-ing.",
-    "p2-s3-20": "Both \"can't stand\" and \"avoid\" take V-ing.",
-    "p2-s3-24": "Phrasal verb pattern: turn down + V-ing.",
-}
+
+
+def _load_explanations_vi() -> dict[str, str]:
+    data = json.loads(EXPLANATIONS_VI_PATH.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"{EXPLANATIONS_VI_PATH} must be a JSON object")
+    return data
 
 
 def _clean_prompt_and_notes(raw_prompt: str) -> tuple[str, bool, list[str]]:
@@ -249,6 +196,7 @@ def _infer_topic(set_num: int, q_num: int, prompt: str, explanation: str) -> str
 
 
 def build_questions() -> tuple[list[dict], list[str]]:
+    explanations_vi = _load_explanations_vi()
     lines = MD_PATH.read_text(encoding="utf-8").splitlines()
     current_set = 0
     pending_q: tuple[int, str] | None = None
@@ -304,8 +252,12 @@ def build_questions() -> tuple[list[dict], list[str]]:
 
             qid = f"p2-s{current_set}-{q_num:02d}"
             all_notes = p_notes + o_notes
-            explanation = " | ".join(dict.fromkeys(n for n in all_notes if n))
-            explanation = EXPLANATION_EN.get(qid, explanation)
+            fallback_note = " | ".join(dict.fromkeys(n for n in all_notes if n))
+            explanation = explanations_vi.get(qid, "").strip()
+            if not explanation:
+                raise KeyError(
+                    f"Missing Vietnamese explanation for {qid} in {EXPLANATIONS_VI_PATH.name} (fallback={fallback_note!r})"
+                )
             preserve_order = any(
                 re.search(r"\b[A-D]\s*&\s*[A-D]\b", opt, re.I) for opt in options
             )

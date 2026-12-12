@@ -129,9 +129,10 @@ def validate() -> int:
                 errors.append(f"{loc}: answerIndex out of range 0..3: {ans}")
 
             exp = q.get("explanation", "")
-            if (
-                isinstance(exp, str)
-                and not q.get("preserveOptionOrder")
+            if not isinstance(exp, str) or not exp.strip():
+                errors.append(f"{loc}: explanation must be a non-empty string")
+            elif (
+                not q.get("preserveOptionOrder")
                 and EXPLANATION_LETTER_RE.search(exp)
             ):
                 errors.append(

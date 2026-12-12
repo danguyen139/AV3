@@ -16,7 +16,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Travel agency (n): a company that arranges trips and accommodations; a travel agent is the person who works there."
+    "explanation": "Travel agency (n): công ty/đại lý du lịch sắp xếp chuyến đi và chỗ ở; travel agent là nhân viên đại lý."
   },
   {
     "id": "p1-u1-02",
@@ -35,7 +35,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Travel agent (n): a person who books tickets, tours, and hotel rooms for travelers."
+    "explanation": "Travel agent (n): nhân viên đại lý du lịch (người làm nghề đặt vé, phòng khách sạn cho khách)."
   },
   {
     "id": "p1-u1-03",
@@ -54,7 +54,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Traveller's check / cheque (n): a pre-printed check that can be exchanged for cash abroad."
+    "explanation": "Traveller's check / cheque (n): séc du lịch có thể đổi ra tiền mặt khi ra nước ngoài."
   },
   {
     "id": "p1-u1-04",
@@ -73,7 +73,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Sportsmanship (n): fair, respectful, and generous behavior in sports."
+    "explanation": "Sportsmanship (n): tinh thần thể thao công bằng và tôn trọng đối thủ."
   },
   {
     "id": "p1-u1-05",
@@ -92,7 +92,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Do business (v): engage in commercial trade or transactions."
+    "explanation": "Do business (v): kinh doanh, làm ăn, giao dịch buôn bán."
   },
   {
     "id": "p1-u1-06",
@@ -111,7 +111,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Start one's own business (v): establish and run an independent company or shop."
+    "explanation": "Start one's own business (v): tự khởi nghiệp, tự mở công ty/cửa hàng kinh doanh riêng."
   },
   {
     "id": "p1-u1-07",
@@ -130,7 +130,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "A shortage of food = lack of food."
+    "explanation": "A shortage of food = lack of food (sự thiếu hụt lương thực/thực phẩm)."
   },
   {
     "id": "p1-u1-08",
@@ -149,7 +149,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Healthy food contrasts with junk food (nutritionally poor fast food)."
+    "explanation": "Healthy food (thực phẩm lành mạnh) đối chiếu với junk food (đồ ăn vặt/nhanh không tốt cho sức khỏe)."
   },
   {
     "id": "p1-u1-09",
@@ -168,7 +168,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Amuse someone: entertain or make someone enjoy themselves."
+    "explanation": "Amuse someone = enjoying themselves (làm ai đó vui vẻ, giải trí)."
   },
   {
     "id": "p1-u1-10",
@@ -187,7 +187,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Hurricane = a violent storm with very strong winds."
+    "explanation": "Hurricane = a violent storm with very strong winds (bão mạnh, cuồng phong)."
   },
   {
     "id": "p1-u1-11",
@@ -206,7 +206,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Lavish = luxurious (adj): rich, elaborate, and expensive."
+    "explanation": "Lavish = luxurious (adj): xa hoa, sang trọng, lộng lẫy."
   },
   {
     "id": "p1-u1-12",
@@ -225,7 +225,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "International = world news section."
+    "explanation": "International = world news section (tin quốc tế / thời sự thế giới)."
   },
   {
     "id": "p1-u1-13",
@@ -244,7 +244,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Note the distinction: use 'center of London', whereas 'central London' takes NO 'of'."
+    "explanation": "Lưu ý phân biệt: dùng 'center of London', còn 'central London' KHÔNG có giới từ 'of'."
   },
   {
     "id": "p1-u1-14",
@@ -263,7 +263,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Followed by 'of', use the noun 'center' (the center of London = central London)."
+    "explanation": "Có giới từ 'of' đi sau nên dùng danh từ 'center' (the center of London = central London)."
   },
   {
     "id": "p1-u1-15",
@@ -282,7 +282,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Outskirts = suburb: the outer residential area of a city."
+    "explanation": "Outskirts = suburb: vùng ngoại ô."
   },
   {
     "id": "p1-u1-16",
@@ -301,7 +301,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Health and safety regulations are commonly contrasted with health insurance."
+    "explanation": "Health and safety regulations (các quy định về sức khỏe và an toàn) thường đối chiếu cùng health insurance."
   },
   {
     "id": "p1-u1-17",
@@ -320,7 +320,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Present Simple for habits ('every morning'); singular subject 'My brother' + verb ending in -sh takes -es -> brushes."
+    "explanation": "Thì Hiện tại đơn diễn tả thói quen ('every morning'); chủ ngữ số ít 'My brother' + động từ tận cùng 'sh' thêm '-es' → brushes."
   },
   {
     "id": "p1-u1-18",
@@ -339,7 +339,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Present Continuous ('today') describes a temporary action differing from a usual routine ('usually')."
+    "explanation": "Thì Hiện tại tiếp diễn ('today') diễn tả hành động diễn ra tạm thời khác thói quen thường ngày ('usually')."
   },
   {
     "id": "p1-u1-19",
@@ -358,7 +358,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Present Continuous is used for arranged future plans ('next month')."
+    "explanation": "Thì Hiện tại tiếp diễn dùng cho kế hoạch tương lai đã sắp xếp sẵn ('next month')."
   },
   {
     "id": "p1-u1-20",
@@ -377,7 +377,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Present Perfect: subject + have/has + just + past participle."
+    "explanation": "Thì Hiện tại hoàn thành: S + have/has + just + V3/ed."
   },
   {
     "id": "p1-u1-21",
@@ -396,7 +396,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Adverb 'already' goes between 'has' and the past participle in Present Perfect."
+    "explanation": "Trạng từ 'already' đứng giữa 'has' và 'V3/ed' trong thì Hiện tại hoàn thành."
   },
   {
     "id": "p1-u1-22",
@@ -415,7 +415,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Time markers 'so far' and 'this year' (unfinished time) -> Present Perfect."
+    "explanation": "Dấu hiệu 'so far' và 'this year' (thời gian chưa kết thúc) → chia thì Hiện tại hoàn thành."
   },
   {
     "id": "p1-u1-23",
@@ -434,7 +434,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Phrase 'in the last 3 years' signals Present Perfect (have/has + past participle)."
+    "explanation": "Cụm 'in the last 3 years' là dấu hiệu của thì Hiện tại hoàn thành (S + have/has + V3/ed)."
   },
   {
     "id": "p1-u1-24",
@@ -453,7 +453,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Present Perfect structure: subject + have/has + past participle + since + subject + Past Simple."
+    "explanation": "Cấu trúc Hiện tại hoàn thành: S + have/has + V3 + since + S + V2 (mốc thời gian ở quá khứ)."
   },
   {
     "id": "p1-u1-25",
@@ -472,7 +472,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Present Perfect Continuous (has/have been + V-ing) explains a visible present result ('hair is wet')."
+    "explanation": "Thì Hiện tại hoàn thành tiếp diễn (has/have been + V-ing) diễn tả hành động vừa kết thúc để lại dấu hiệu rõ rệt ở hiện tại ('hair is wet')."
   },
   {
     "id": "p1-u1-26",
@@ -491,7 +491,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Present result ('out of breath right now') from continuous recent activity -> Present Perfect Continuous."
+    "explanation": "Dấu hiệu kết quả ở hiện tại ('out of breath right now') + hành động liên tục → Hiện tại hoàn thành tiếp diễn."
   },
   {
     "id": "p1-u1-27",
@@ -510,7 +510,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Specific finished past time ('six years ago') -> Past Simple."
+    "explanation": "Có mốc thời gian xác định trong quá khứ ('six years ago') → dùng Quá khứ đơn (V2)."
   },
   {
     "id": "p1-u1-28",
@@ -529,7 +529,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Specific point in the past ('At 11.00 last night') -> Past Continuous (was/were + V-ing)."
+    "explanation": "Thời điểm xác định trong quá khứ ('At 11.00 last night') → dùng Quá khứ tiếp diễn (was/were + V-ing)."
   },
   {
     "id": "p1-u1-29",
@@ -548,7 +548,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Two simultaneous past actions joined by 'while' -> both take Past Continuous."
+    "explanation": "Hai hành động xảy ra song song trong quá khứ nối với 'while' → cả hai chia Quá khứ tiếp diễn."
   },
   {
     "id": "p1-u1-30",
@@ -567,7 +567,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Ongoing past action (Past Continuous) interrupted by a shorter action (Past Simple)."
+    "explanation": "Hành động đang diễn ra (Quá khứ tiếp diễn) thì hành động khác xen vào → hành động xen vào chia Quá khứ đơn."
   },
   {
     "id": "p1-u1-31",
@@ -586,7 +586,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Action completed before another past event ('By the time + Past Simple') -> Past Perfect (had + past participle)."
+    "explanation": "Hành động xảy ra trước một mốc/hành động khác trong quá khứ ('By the time + S + V2') → dùng Quá khứ hoàn thành (had + V3/ed)."
   },
   {
     "id": "p1-u1-32",
@@ -605,7 +605,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Past Perfect Continuous (had been + V-ing) emphasizes duration before a past event ('before + Past Simple')."
+    "explanation": "Quá khứ hoàn thành tiếp diễn (had been + V-ing) nhấn mạnh quá trình liên tục trước một hành động trong quá khứ ('before + S + V2')."
   },
   {
     "id": "p1-u1-33",
@@ -624,7 +624,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "A travel agent is a person whose job is to book tickets and arrange hotel rooms for travelers; a travel agency is the company."
+    "explanation": "Travel agent (n): nhân viên đại lý du lịch (người đặt vé tàu xe, phòng khách sạn cho khách); travel agency là công ty/đại lý."
   },
   {
     "id": "p1-u1-34",
@@ -643,7 +643,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Lavish means luxurious, elaborate, and impressive."
+    "explanation": "Lavish (adj): xa hoa, lộng lẫy, sang trọng (đồng nghĩa với luxurious)."
   },
   {
     "id": "p1-u1-35",
@@ -662,7 +662,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Suburb is synonymous with outskirts, referring to a residential area on the outer edge of a city."
+    "explanation": "Suburb (n): vùng ngoại ô, đồng nghĩa với outskirts."
   },
   {
     "id": "p1-u1-36",
@@ -681,7 +681,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Health insurance covers medical care and relates to workplace health and safety regulations."
+    "explanation": "Health insurance (n): bảo hiểm y tế (thường đối chiếu với quy định an toàn sức khỏe nơi làm việc)."
   },
   {
     "id": "p1-u1-37",
@@ -700,7 +700,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Simple Present for daily habits ('every evening'); verbs ending in -sh take -es with a singular subject -> washes."
+    "explanation": "Thì Hiện tại đơn diễn tả thói quen ('every evening'); chủ ngữ số ít + động từ tận cùng bằng -sh thêm -es → washes."
   },
   {
     "id": "p1-u1-38",
@@ -719,7 +719,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "In a Simple Present question with 'does', the main verb stays in the base form -> mean."
+    "explanation": "Trong câu hỏi Hiện tại đơn có trợ động từ 'does', động từ chính giữ nguyên mẫu không 'to' → mean."
   },
   {
     "id": "p1-u1-39",
@@ -738,7 +738,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Present Continuous is used for a scheduled, arranged future event ('this Saturday')."
+    "explanation": "Thì Hiện tại tiếp diễn dùng cho lịch trình tương lai đã sắp xếp ('this Saturday') → is playing."
   },
   {
     "id": "p1-u1-40",
@@ -757,7 +757,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Use 'will + base verb' for a future action ('next month') stated as a general announcement or decision rather than a personal arrangement."
+    "explanation": "Dùng 'will + V0' cho hành động tương lai ('next month') mang tính thông báo hoặc kế hoạch chưa cố định cá nhân → will open."
   },
   {
     "id": "p1-u1-41",
@@ -776,7 +776,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Use Present Perfect ('Have/Has + subject + ever + past participle') to ask about life experience up to now."
+    "explanation": "Thì Hiện tại hoàn thành ('Have/Has + S + ever + V3/ed') dùng để hỏi về trải nghiệm từ trước đến nay."
   },
   {
     "id": "p1-u1-42",
@@ -795,7 +795,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Time expression 'for ages' (unspecified long duration up to the present) goes with Present Perfect."
+    "explanation": "Cụm thời gian 'for ages' (rất lâu rồi, không xác định mốc) đi với thì Hiện tại hoàn thành."
   },
   {
     "id": "p1-u1-43",
@@ -814,7 +814,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Marker 'Up to now' signals Present Perfect (have/has + past participle)."
+    "explanation": "Dấu hiệu 'Up to now' (cho đến nay) chia thì Hiện tại hoàn thành (have/has + V3/ed) → have completed."
   },
   {
     "id": "p1-u1-44",
@@ -833,7 +833,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Use 'since' before a specific starting point in time (2018); use 'for' before a duration."
+    "explanation": "Dùng 'since' trước mốc thời gian cụ thể trong quá khứ (2018); dùng 'for' trước khoảng thời gian."
   },
   {
     "id": "p1-u1-45",
@@ -852,7 +852,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Finished past time marker ('last Tuesday') requires Past Simple -> competed."
+    "explanation": "Dấu hiệu thời gian đã kết thúc ('last Tuesday') chia thì Quá khứ đơn → competed."
   },
   {
     "id": "p1-u1-46",
@@ -871,7 +871,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Present Perfect Continuous ('has been working') describes an uninterrupted action that started in the past and continues right now."
+    "explanation": "Thì Hiện tại hoàn thành tiếp diễn ('has been working') diễn tả hành động bắt đầu ở quá khứ và đang tiếp tục liên tục đến hiện tại."
   },
   {
     "id": "p1-u1-47",
@@ -890,7 +890,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Ongoing background state interrupted by a past action ('when he stepped outside') takes Past Continuous -> wasn't smiling."
+    "explanation": "Trạng thái đang diễn ra thì hành động quá khứ xen vào ('when he stepped outside') chia Quá khứ tiếp diễn → wasn't smiling."
   },
   {
     "id": "p1-u1-48",
@@ -909,7 +909,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "An action completed prior to another past action ('Before we arrived') uses Past Perfect -> had received."
+    "explanation": "Hành động xảy ra hoàn tất trước một hành động khác trong quá khứ ('Before we arrived') chia Quá khứ hoàn thành → had received."
   },
   {
     "id": "p1-u2-01",
@@ -928,7 +928,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Primary (adj): main, basic, or most important (primary colors)."
+    "explanation": "Primary (adj): chính, chủ yếu, cơ bản (Primary colors = màu cơ bản)."
   },
   {
     "id": "p1-u2-02",
@@ -947,7 +947,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Communicate with someone (v): exchange information or talk with someone."
+    "explanation": "Communicate with sb (v): giao tiếp, liên lạc với ai."
   },
   {
     "id": "p1-u2-03",
@@ -966,7 +966,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Ignore (v): pay no attention to (opposite of respond)."
+    "explanation": "Ignore (v): phớt lờ, bỏ qua (trái nghĩa với respond = phản hồi)."
   },
   {
     "id": "p1-u2-04",
@@ -985,7 +985,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Screen my calls (phr): check incoming calls before deciding to answer."
+    "explanation": "Screen my calls (phr): kiểm tra/lọc cuộc gọi trước khi nghe máy."
   },
   {
     "id": "p1-u2-05",
@@ -1004,7 +1004,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Overload (n): an excessive amount (information overload / work overload)."
+    "explanation": "Overload (n): sự quá tải (information overload / work overload)."
   },
   {
     "id": "p1-u2-06",
@@ -1023,7 +1023,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Stick to (v): continue following a plan or rule despite difficulties."
+    "explanation": "Stick to (v): kiên trì, bám sát, tuân thủ kế hoạch bất chấp khó khăn."
   },
   {
     "id": "p1-u2-07",
@@ -1042,7 +1042,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "An adverb is needed to modify the verb 'speaks' -> fluently."
+    "explanation": "Cần trạng từ bổ nghĩa cho động từ 'speaks' → fluently (một cách trôi chảy)."
   },
   {
     "id": "p1-u2-08",
@@ -1061,7 +1061,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Causative structure: subject + have + object + base verb (without 'to')."
+    "explanation": "Cấu trúc S + have + O + V (nguyên mẫu không 'to'): nhờ ai làm gì."
   },
   {
     "id": "p1-u2-09",
@@ -1080,7 +1080,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Active causative: make + object + base verb (without 'to')."
+    "explanation": "Cấu trúc chủ động: make + O + V (nguyên mẫu không 'to') = bắt/khiến ai làm gì."
   },
   {
     "id": "p1-u2-10",
@@ -1099,7 +1099,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Verb + object + to-infinitive group: remind / ask / tell / advise / invite / persuade / force + object + to-V."
+    "explanation": "Nhóm động từ + O + to-V: remind / ask / tell / advise / invite / persuade / force + O + to-V."
   },
   {
     "id": "p1-u2-11",
@@ -1118,7 +1118,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Structure: encourage somebody to do something."
+    "explanation": "Cấu trúc: encourage somebody to do something (khuyến khích ai làm gì)."
   },
   {
     "id": "p1-u2-12",
@@ -1137,7 +1137,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Single lakes take NO 'the' (Xuan Huong Lake); mountain ranges take 'the' (The Rocky Mountains)."
+    "explanation": "Tên một hồ số ít KHÔNG dùng 'the' (Xuan Huong Lake); tên dãy núi CÓ dùng 'the' (The Rocky Mountains)."
   },
   {
     "id": "p1-u2-13",
@@ -1156,7 +1156,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "'honest' starts with a silent 'h' and a vowel sound -> use 'an'."
+    "explanation": "'honest' có âm 'h' câm, bắt đầu bằng nguyên âm /ɒ/ nên dùng mạo từ 'an'."
   },
   {
     "id": "p1-u2-14",
@@ -1175,7 +1175,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Rule: 'the + ordinal number + noun' (the third chapter), vs. 'noun + cardinal number' (Chapter Two, no 'the')."
+    "explanation": "Quy tắc: 'the + số thứ tự + danh từ' (the third chapter), còn danh từ đi với số đếm (Chapter Two) thì không dùng 'the'."
   },
   {
     "id": "p1-u2-15",
@@ -1194,7 +1194,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Musical instruments take 'the' (play the violin); sports take NO 'the' (basketball)."
+    "explanation": "Nhạc cụ khi nói chung/chơi nhạc cụ dùng 'the' (play the violin); tên môn thể thao KHÔNG dùng 'the' (basketball)."
   },
   {
     "id": "p1-u2-16",
@@ -1213,7 +1213,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Named universities before 'University' take NO 'the' (Dalat University); 'The University of + name' takes 'the'."
+    "explanation": "Tên trường có tên riêng đứng trước KHÔNG dùng 'the' (Dalat University); cấu trúc 'The University of + tên riêng' CÓ 'the'."
   },
   {
     "id": "p1-u2-17",
@@ -1232,7 +1232,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Respond to something (v): reply or answer a message or request."
+    "explanation": "Respond to something (v): phản hồi, trả lời tin nhắn hoặc yêu cầu."
   },
   {
     "id": "p1-u2-18",
@@ -1251,7 +1251,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Set aside (time/money): reserve or keep time or money for a specific purpose."
+    "explanation": "Set aside (v): để dành (thời gian hoặc tiền bạc) cho một mục đích cụ thể."
   },
   {
     "id": "p1-u2-19",
@@ -1270,7 +1270,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Debilitate (v): make someone or something physically or mentally weak."
+    "explanation": "Debilitate (v): làm suy yếu thể chất hoặc tinh thần."
   },
   {
     "id": "p1-u2-20",
@@ -1289,7 +1289,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Tip for doing something (n): a helpful piece of advice or practical suggestion."
+    "explanation": "Tip for doing something (n): mẹo hay, lời khuyên hữu ích để làm việc gì."
   },
   {
     "id": "p1-u2-21",
@@ -1308,7 +1308,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Mow (v): cut grass using a lawnmower (mow the lawn)."
+    "explanation": "Mow (v): cắt cỏ bằng máy (cụm từ: mow the lawn)."
   },
   {
     "id": "p1-u2-22",
@@ -1327,7 +1327,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Increase (v): rise or go up in amount, level, or price."
+    "explanation": "Increase (v): tăng lên, leo thang (đồng nghĩa với rise, go up)."
   },
   {
     "id": "p1-u2-23",
@@ -1346,7 +1346,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "After the adjective 'Clear', a noun is required -> communication."
+    "explanation": "Sau tính từ 'Clear' cần một danh từ làm chủ ngữ → communication (sự giao tiếp)."
   },
   {
     "id": "p1-u2-24",
@@ -1365,7 +1365,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "After 'no', a noun is needed -> response."
+    "explanation": "Sau từ phủ định 'no' cần danh từ → response (sự phản hồi)."
   },
   {
     "id": "p1-u2-25",
@@ -1384,7 +1384,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "After the article and adjective 'a noticeable', a noun is required -> improvement."
+    "explanation": "Sau mạo từ và tính từ 'a noticeable' cần danh từ → improvement (sự tiến bộ, cải thiện)."
   },
   {
     "id": "p1-u2-26",
@@ -1403,7 +1403,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "After the adjective 'High', use the noun form -> fluency."
+    "explanation": "Sau tính từ 'High' cần danh từ → fluency (sự lưu loát, trôi chảy)."
   },
   {
     "id": "p1-u2-27",
@@ -1422,7 +1422,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "After the adjective 'Public', a noun is needed -> ignorance (lack of knowledge or awareness)."
+    "explanation": "Sau tính từ 'Public' cần danh từ → ignorance (sự thiếu hiểu biết, phớt lờ)."
   },
   {
     "id": "p1-u2-28",
@@ -1441,7 +1441,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Adjectives ending in -ed describe a person's feeling ('students felt bored'); -ing describes the thing causing the feeling."
+    "explanation": "Tính từ đuôi -ed diễn tả cảm xúc của con người ('students felt bored'); đuôi -ing miêu tả tính chất sự vật."
   },
   {
     "id": "p1-u2-29",
@@ -1460,7 +1460,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Adjectives ending in -ing describe a thing or situation ('The documentary was interesting')."
+    "explanation": "Tính từ đuôi -ing dùng để miêu tả tính chất của sự vật, bộ phim ('The documentary was interesting')."
   },
   {
     "id": "p1-u2-30",
@@ -1479,7 +1479,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Use -ing ('tiring') to describe an activity or situation that causes tiredness."
+    "explanation": "Dùng tính từ đuôi -ing ('tiring': gây mệt mỏi) để miêu tả tính chất của công việc hoặc hoạt động."
   },
   {
     "id": "p1-u2-31",
@@ -1498,7 +1498,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Structure: let + object + bare infinitive (without 'to') -> let me help."
+    "explanation": "Cấu trúc truyền khiến: let + tân ngữ + động từ nguyên mẫu không 'to' → let me help."
   },
   {
     "id": "p1-u2-32",
@@ -1517,7 +1517,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Verbs such as persuade, advise, tell, ask, force, and permit take object + to-infinitive -> to lead."
+    "explanation": "Nhóm động từ 'persuade, advise, tell, ask, force, permit' đi với tân ngữ + to-V → to lead."
   },
   {
     "id": "p1-u2-33",
@@ -1536,7 +1536,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Prepositional phrase 'to be interested in' is always followed by a gerund (V-ing) -> joining."
+    "explanation": "Cấu trúc cố định: to be interested in + V-ing (quan tâm, thích thú việc gì) → joining."
   },
   {
     "id": "p1-u2-34",
@@ -1555,7 +1555,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "The verb 'refuse' is followed by to-infinitive -> refused to lower."
+    "explanation": "Động từ 'refuse' đi với to-V (từ chối làm gì) → refused to lower."
   },
   {
     "id": "p1-u2-35",
@@ -1574,7 +1574,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "The verb 'deny' is followed by a gerund (V-ing) -> denied seeing."
+    "explanation": "Động từ 'deny' đi với danh động từ V-ing (phủ nhận đã làm gì) → denied seeing."
   },
   {
     "id": "p1-u2-36",
@@ -1593,7 +1593,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Both 'can't stand' and 'avoid' take a gerund (V-ing) -> can't stand waiting."
+    "explanation": "Cả 'can't stand' và 'avoid' đều đi với V-ing → can't stand waiting."
   },
   {
     "id": "p1-u2-37",
@@ -1612,7 +1612,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "The verb 'avoid' is followed by a gerund (V-ing) -> avoid using."
+    "explanation": "Động từ 'avoid' đi với V-ing (tránh làm gì) → avoid using."
   },
   {
     "id": "p1-u2-38",
@@ -1631,7 +1631,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Phrasal verb 'turn down' (reject) takes a gerund (V-ing) -> turned down working."
+    "explanation": "Cụm động từ 'turn down' (từ chối) theo sau bởi V-ing → turned down working."
   },
   {
     "id": "p1-u2-39",
@@ -1650,7 +1650,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "When the subject of the action is a thing ('the old elevator'), 'suggest' takes the passive gerund: being + past participle -> being repaired."
+    "explanation": "Khi chủ ngữ là vật ('the old elevator'), động từ 'suggest' dùng dạng bị động V-ing: being + V3/ed → being repaired."
   },
   {
     "id": "p1-u2-40",
@@ -1669,7 +1669,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Subjunctive pattern: It is essential that + subject + base verb (bare infinitive) -> submit."
+    "explanation": "Cấu trúc giả định: It is essential that + chủ ngữ + động từ nguyên mẫu (không chia -s) → submit."
   },
   {
     "id": "p1-u2-41",
@@ -1688,7 +1688,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Oceans, seas, rivers, and bays take 'the' -> the Atlantic Ocean."
+    "explanation": "Tên đại dương, biển, sông và vịnh luôn dùng mạo từ 'the' → the Atlantic Ocean."
   },
   {
     "id": "p1-u2-42",
@@ -1707,7 +1707,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "The name of a single mountain takes NO article (Ø) -> Mount Langbiang (unlike mountain ranges, which take 'the')."
+    "explanation": "Tên một ngọn núi đơn lẻ không dùng 'the' (Ø) → Mount Langbiang (khác với dãy núi dùng 'the')."
   },
   {
     "id": "p1-u2-43",
@@ -1726,7 +1726,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Unique celestial objects take 'the' (the moon, the Earth), whereas individual named planets take NO article (Mars)."
+    "explanation": "Vật thể duy nhất trong vũ trụ dùng 'the' (the moon, the Earth); tên hành tinh riêng lẻ không dùng 'the' (Mars)."
   },
   {
     "id": "p1-u2-44",
@@ -1745,7 +1745,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Countries with plural or multi-word official names take 'the' (the United States), while countries starting with 'New' take NO article (New Zealand)."
+    "explanation": "Tên nước có nhiều từ hoặc số nhiều dùng 'the' (the United States); tên nước bắt đầu bằng 'New' không dùng 'the' (New Zealand)."
   },
   {
     "id": "p1-u2-45",
@@ -1764,7 +1764,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "School subjects (Mathematics) and public holidays (Christmas) take NO article (Ø)."
+    "explanation": "Tên môn học (Mathematics) và ngày lễ (Christmas) nói chung không dùng mạo từ (Ø)."
   },
   {
     "id": "p1-u2-46",
@@ -1783,7 +1783,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Both 'the salt' and 'the light' refer to specific items understood in the shared context."
+    "explanation": "Cả 'the salt' và 'the light' đều chỉ vật cụ thể mà người nói và người nghe đều ngầm hiểu → dùng 'the / the'."
   },
   {
     "id": "p1-u2-47",
@@ -1802,7 +1802,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Uncountable noun 'experience' used in a general sense takes NO article (Ø)."
+    "explanation": "Danh từ không đếm được 'experience' dùng theo nghĩa chung chung không dùng mạo từ (Ø)."
   },
   {
     "id": "p1-u2-48",
@@ -1821,7 +1821,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Fixed idioms 'go to bed' and 'go to work' take NO article (Ø)."
+    "explanation": "Các cụm cố định chỉ sinh hoạt thường ngày 'go to bed' và 'go to work' không dùng mạo từ (Ø)."
   },
   {
     "id": "p1-u3-01",
@@ -1840,7 +1840,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Poach (v): simmer gently in liquid or sauce (poached fish)."
+    "explanation": "Poach (v): kho/rim với nước sốt (poached fish = cá kho)."
   },
   {
     "id": "p1-u3-02",
@@ -1859,7 +1859,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Sour (adj): having a sharp acidic taste like a lemon."
+    "explanation": "Sour (adj): vị chua (như vị chanh)."
   },
   {
     "id": "p1-u3-03",
@@ -1878,7 +1878,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Creamy (adj): thick, smooth, and rich like cream."
+    "explanation": "Creamy (adj): béo ngậy, sánh mịn như kem."
   },
   {
     "id": "p1-u3-04",
@@ -1897,7 +1897,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Icy (adj): freezing cold or covered with ice."
+    "explanation": "Icy (adj): lạnh buốt, đóng băng (covered with ice)."
   },
   {
     "id": "p1-u3-05",
@@ -1916,7 +1916,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Cocoa bean: the dried seed used to make chocolate paste and cocoa."
+    "explanation": "Cocoa bean: hạt ca cao (nguyên liệu chế biến sô-cô-la dạng paste)."
   },
   {
     "id": "p1-u3-06",
@@ -1935,7 +1935,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Key advice pattern: If I were you, I would + base verb (= You should...)."
+    "explanation": "Cấu trúc giao tiếp trọng tâm: If I were you, I would V... (= You should V...)."
   },
   {
     "id": "p1-u3-07",
@@ -1954,7 +1954,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "If I were you, I would + base verb = polite advice (= You should...)."
+    "explanation": "If I were you, I would V... = You should V... (đưa ra lời khuyên lịch sự)."
   },
   {
     "id": "p1-u3-08",
@@ -1973,7 +1973,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Linking verb pattern: subject + sound/sounds + adjective."
+    "explanation": "Cấu trúc: S + sound/sounds + adjective (có vẻ như / nghe có vẻ)."
   },
   {
     "id": "p1-u3-09",
@@ -1992,7 +1992,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Why don't you + base verb...? = polite suggestion (= You should...)."
+    "explanation": "Why don't you V...? = You should V... (gợi ý, khuyên nên làm gì)."
   },
   {
     "id": "p1-u3-10",
@@ -2011,7 +2011,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Collocations: famous for and served with."
+    "explanation": "Famous for (nổi tiếng về) và served with (được dùng kèm với)."
   },
   {
     "id": "p1-u3-11",
@@ -2030,7 +2030,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Present Simple Passive ('every morning'): is/are/am + past participle."
+    "explanation": "Bị động Hiện tại đơn ('every morning'): S + is/are/am + V3/ed."
   },
   {
     "id": "p1-u3-12",
@@ -2049,7 +2049,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Present Continuous Passive ('right now'): am/is/are + being + past participle."
+    "explanation": "Bị động Hiện tại tiếp diễn ('right now'): S + am/is/are + being + V3/ed."
   },
   {
     "id": "p1-u3-13",
@@ -2068,7 +2068,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Repeated count ('three times') with 'since' -> Present Perfect Passive (has/have been + past participle)."
+    "explanation": "Có số lần ('three times') và 'since' → dùng bị động Hiện tại hoàn thành (has/have been + V3/ed)."
   },
   {
     "id": "p1-u3-14",
@@ -2087,7 +2087,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Negative sentence with 'yet' -> Present Perfect Passive (haven't/hasn't been + past participle)."
+    "explanation": "Dấu hiệu 'yet' trong câu phủ định → chia bị động Hiện tại hoàn thành (haven't/hasn't been + V3/ed)."
   },
   {
     "id": "p1-u3-15",
@@ -2106,7 +2106,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Time clause: Cook the water until it boils (Present Simple after 'until')."
+    "explanation": "Mệnh đề chỉ thời gian: Cook the water until it boils (đun nước cho đến khi sôi), dùng Hiện tại đơn sau 'until'."
   },
   {
     "id": "p1-u3-16",
@@ -2125,7 +2125,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "In time clauses (as soon as, when, before, after, until), use Present Simple for future meaning."
+    "explanation": "Trong mệnh đề thời gian (as soon as, when, before, after, until), động từ chia ở Hiện tại đơn dù mang nghĩa tương lai."
   },
   {
     "id": "p1-u3-17",
@@ -2144,7 +2144,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Roast (adj/v): cooked in an oven or over an open fire (roast/roasted chicken)."
+    "explanation": "Roast (adj/v): quay, nướng lò (roast/roasted chicken: gà quay)."
   },
   {
     "id": "p1-u3-18",
@@ -2163,7 +2163,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Boiled eggs are cooked in boiling water."
+    "explanation": "Boiled eggs: trứng luộc (nấu trong nước sôi, không dầu mỡ)."
   },
   {
     "id": "p1-u3-19",
@@ -2182,7 +2182,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Bland (adj): lacking a strong taste or flavor."
+    "explanation": "Bland (adj): nhạt, nhạt nhẽo, ít gia vị."
   },
   {
     "id": "p1-u3-20",
@@ -2201,7 +2201,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Spicy (adj): having a strong, hot flavor from spices or chili."
+    "explanation": "Spicy (adj): cay nồng, đậm gia vị (vị ớt trong bún bò)."
   },
   {
     "id": "p1-u3-21",
@@ -2220,7 +2220,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Crunchy (adj): firm and crisp, making a sharp sound when chewed."
+    "explanation": "Crunchy (adj): giòn rụm, phát ra tiếng giòn khi cắn."
   },
   {
     "id": "p1-u3-22",
@@ -2239,7 +2239,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Sticky (adj): tending to stick to things it touches (sticky rice)."
+    "explanation": "Sticky (adj): dẻo dính (gạo nếp đồ lên bị dính dẻo)."
   },
   {
     "id": "p1-u3-23",
@@ -2258,7 +2258,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Chewy (adj): needing to be chewed a lot before it can be swallowed."
+    "explanation": "Chewy (adj): dai, cần nhai lâu trước khi nuốt."
   },
   {
     "id": "p1-u3-24",
@@ -2277,7 +2277,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Paste is a thick soft mixture; a mold is a hollow container used to give shape to liquid food as it cools."
+    "explanation": "Paste (n): hỗn hợp dạng sệt/bột nhão; mold (n): khuôn đúc hình bánh hoặc thanh sô-cô-la."
   },
   {
     "id": "p1-u3-25",
@@ -2296,7 +2296,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Idiom: I have no idea = I don't know."
+    "explanation": "Thành ngữ giao tiếp: I have no idea = I don't know (Tôi không biết)."
   },
   {
     "id": "p1-u3-26",
@@ -2315,7 +2315,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Pattern: subject + sound(s) + adjective = seem or appear based on what you hear."
+    "explanation": "Cấu trúc động từ nối: chủ ngữ + sound(s) + tính từ (nghe có vẻ như thế nào)."
   },
   {
     "id": "p1-u3-27",
@@ -2334,7 +2334,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Linking verb 'sound' takes an adjective ('great'), and singular subject 'Your plan' requires 'sounds'."
+    "explanation": "Sau động từ nối 'sound' dùng tính từ ('great'); chủ ngữ số ít 'Your plan' chia 'sounds'."
   },
   {
     "id": "p1-u3-28",
@@ -2353,7 +2353,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Suggestion structure: Why don't you + base verb...? (= You should...)."
+    "explanation": "Cấu trúc gợi ý: Why don't you + động từ nguyên mẫu không 'to'...? (= You should...)."
   },
   {
     "id": "p1-u3-29",
@@ -2372,7 +2372,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Routine general truth ('every morning') in passive voice uses Simple Present Passive: are + past participle."
+    "explanation": "Thói quen, sự thật hàng ngày ('every morning') ở dạng bị động → Hiện tại đơn bị động: are emptied / are swept."
   },
   {
     "id": "p1-u3-30",
@@ -2391,7 +2391,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Simple Present Passive with frequency adverb: are + always + past participle (paid)."
+    "explanation": "Hiện tại đơn bị động có trạng từ tần suất: are + always + V3/ed (paid)."
   },
   {
     "id": "p1-u3-31",
@@ -2410,7 +2410,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Simple Present Passive describing ingredients/origin: is made from."
+    "explanation": "Hiện tại đơn bị động miêu tả nguyên liệu làm món ăn: is made from (được làm từ)."
   },
   {
     "id": "p1-u3-32",
@@ -2429,7 +2429,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Action happening right now in passive voice -> Present Continuous Passive (is being + past participle)."
+    "explanation": "Hành động đang diễn ra ngay lúc nói ('right now') ở thể bị động → Hiện tại tiếp diễn bị động: is being washed."
   },
   {
     "id": "p1-u3-33",
@@ -2448,7 +2448,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Marker 'so far' in passive voice -> Present Perfect Passive (have been + past participle)."
+    "explanation": "Dấu hiệu 'so far' (cho đến nay) ở thể bị động → Hiện tại hoàn thành bị động: have been written."
   },
   {
     "id": "p1-u3-34",
@@ -2467,7 +2467,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Present result with passive subject ('Our original travel plan') -> Present Perfect Passive: has been changed."
+    "explanation": "Kết quả hiện tại với chủ ngữ bị động là vật ('Our original travel plan') → Hiện tại hoàn thành bị động: has been changed."
   },
   {
     "id": "p1-u3-35",
@@ -2486,7 +2486,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Logical sequence: put the coffee in first, so use 'Before' you pour hot water (with a comma between clauses)."
+    "explanation": "Hợp nghĩa trình tự: cho cà phê vào phin trước khi rót nước sôi → dùng 'Before' (có dấu phẩy ngăn cách hai mệnh đề)."
   },
   {
     "id": "p1-u3-36",
@@ -2505,7 +2505,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "In a future time clause starting with 'when', use Simple Present -> boils."
+    "explanation": "Trong mệnh đề thời gian tương lai bắt đầu bằng 'when', chia thì Hiện tại đơn → boils."
   },
   {
     "id": "p1-u3-37",
@@ -2524,7 +2524,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "'Until' means up to the point when an event happens ('keep studying until I pass')."
+    "explanation": "Liên từ 'until' (cho đến khi) chỉ điểm mốc kết thúc hành động học tập ('đến khi đỗ kỳ thi cuối kỳ')."
   },
   {
     "id": "p1-u3-38",
@@ -2543,7 +2543,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Time clauses beginning with 'after' use Simple Present (not 'will') for future events -> gets."
+    "explanation": "Mệnh đề thời gian bắt đầu bằng 'after' dùng Hiện tại đơn (không dùng 'will') cho nghĩa tương lai → gets."
   },
   {
     "id": "p1-u3-39",
@@ -2562,7 +2562,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "After 'before' referring to a future milestone, use Simple Present -> gets."
+    "explanation": "Sau 'before' chỉ mốc thời gian tương lai, động từ chia Hiện tại đơn → gets."
   },
   {
     "id": "p1-u3-40",
@@ -2581,7 +2581,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "The main clause expresses a future action ('will get engaged'), while the 'before' clause takes Simple Present ('get married')."
+    "explanation": "Mệnh đề chính diễn tả hành động tương lai dùng 'will + V0' ('will get engaged'), còn mệnh đề 'before' chia Hiện tại đơn ('get married')."
   },
   {
     "id": "p1-u4-01",
@@ -2600,7 +2600,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Fixed phrase: give someone a compliment ON something."
+    "explanation": "Cụm cố định: give someone a compliment ON something (khen ngợi ai về điều gì)."
   },
   {
     "id": "p1-u4-02",
@@ -2619,7 +2619,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Structure: apologize TO somebody FOR something / doing something."
+    "explanation": "Cấu trúc: apologize TO somebody FOR something / doing something (xin lỗi ai vì việc gì)."
   },
   {
     "id": "p1-u4-03",
@@ -2638,7 +2638,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Noun 'explanation' collocates with 'for': an explanation for something."
+    "explanation": "Danh từ 'explanation' đi với giới từ 'for': explanation for something (lời giải thích cho điều gì)."
   },
   {
     "id": "p1-u4-04",
@@ -2657,7 +2657,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Collocation: make an excuse FOR something."
+    "explanation": "Cụm từ: make an excuse FOR something (đưa ra lý do, viện cớ cho điều gì)."
   },
   {
     "id": "p1-u4-05",
@@ -2676,7 +2676,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Offer someone your seat: give up your seat to another person."
+    "explanation": "Offer someone your seat: nhường ghế của bạn cho ai đó."
   },
   {
     "id": "p1-u4-06",
@@ -2695,7 +2695,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Do someone a favor: help someone by doing something kind."
+    "explanation": "Do someone a favor: giúp đỡ ai một việc (a favor = sự giúp đỡ, ân huệ)."
   },
   {
     "id": "p1-u4-07",
@@ -2714,7 +2714,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Second Conditional (unreal present): If + Past Simple ('were' for all subjects), would/could + base verb."
+    "explanation": "Câu điều kiện loại 2 (trái hiện tại): If + S + V2/ed (to be chia 'were' cho mọi ngôi), S + would/could + V."
   },
   {
     "id": "p1-u4-08",
@@ -2733,7 +2733,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Second Conditional: If + subject + had, subject + would/could + base verb."
+    "explanation": "Câu điều kiện loại 2: If + S + V2/ed (had), S + would/could + V(nguyên mẫu)."
   },
   {
     "id": "p1-u4-09",
@@ -2752,7 +2752,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Extended Pattern 2 (polite advice): If I were you, I would (not) + base verb."
+    "explanation": "Công thức mở rộng 2 (đưa ra lời khuyên lịch sự): If I were you, I would (not) + V(nguyên mẫu)."
   },
   {
     "id": "p1-u4-10",
@@ -2771,7 +2771,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Extended Pattern 3 (present wish): If I could be somebody else, I would like to be a/an + noun."
+    "explanation": "Công thức mở rộng 3 (ước muốn ở hiện tại): If I could be somebody else, I would like to be a/an + noun."
   },
   {
     "id": "p1-u4-11",
@@ -2790,7 +2790,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Extended Pattern 4: Unless + affirmative Past Simple (no 'not'), would + base verb (= If you didn't learn hard...)."
+    "explanation": "Công thức mở rộng 4: Unless + S + V2 (khẳng định, không 'not'), S + would + V (= If you didn't learn hard...)."
   },
   {
     "id": "p1-u4-12",
@@ -2809,7 +2809,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Rule for 'Unless' (= If... not): do NOT use negative 'not' inside the Unless-clause -> use 'were'."
+    "explanation": "Quy tắc 'Unless' (= If... not): trong mệnh đề chứa 'Unless' KHÔNG dùng 'not' → chia 'were'."
   },
   {
     "id": "p1-u4-13",
@@ -2828,7 +2828,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Extended Pattern 5: Without + Noun / V-ing, would (not) + base verb (= If there were no water...)."
+    "explanation": "Công thức mở rộng 5: Without + Noun / V-ing, S + would (not) + V (= If there were no water...)."
   },
   {
     "id": "p1-u4-14",
@@ -2847,7 +2847,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Past Modal: shouldn't have + past participle (criticism of a past action that was a mistake)."
+    "explanation": "Past Modal: S + shouldn't have + V3/ed (phê bình việc đáng lẽ không nên làm trong quá khứ)."
   },
   {
     "id": "p1-u4-15",
@@ -2866,7 +2866,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Past Modal: could have + past participle (unrealized past possibility)."
+    "explanation": "Past Modal: S + could have + V3/ed (khả năng đáng lẽ có thể làm được trong quá khứ nếu mọi việc khác đi)."
   },
   {
     "id": "p1-u4-16",
@@ -2885,7 +2885,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Past Modal: would have + past participle (imagined result in an unreal past situation)."
+    "explanation": "Past Modal: S + would have + V3/ed (tưởng tượng hành vi/kết quả trong tình huống quá khứ giả định)."
   },
   {
     "id": "p1-u4-17",
@@ -2904,7 +2904,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Collocation: keep someone waiting (keep + object + V-ing)."
+    "explanation": "Cụm từ cố định: keep someone waiting (để ai đó phải chờ đợi)."
   },
   {
     "id": "p1-u4-18",
@@ -2923,7 +2923,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Collocations with 'apology': offer / make / demand / accept an apology."
+    "explanation": "Các động từ đi với 'apology': offer / make / demand / accept an apology (đưa ra/xin/đòi/chấp nhận lời xin lỗi)."
   },
   {
     "id": "p1-u4-19",
@@ -2942,7 +2942,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Fixed phrase: give someone a gift."
+    "explanation": "Cụm từ cố định: give someone a gift (tặng quà cho ai đó)."
   },
   {
     "id": "p1-u4-20",
@@ -2961,7 +2961,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Favor (n): unfair preference or a kind helpful act (do someone a favor / show favor)."
+    "explanation": "Favor (n): sự thiên vị, ưu ái (hoặc sự giúp đỡ trong 'do someone a favor')."
   },
   {
     "id": "p1-u4-21",
@@ -2980,7 +2980,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Noun phrase pattern: an apology TO somebody FOR something."
+    "explanation": "Cấu trúc danh từ: an apology TO somebody FOR something (lời xin lỗi gửi tới ai về việc gì)."
   },
   {
     "id": "p1-u4-22",
@@ -2999,7 +2999,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "The verb and noun 'compliment' collocate with 'on' -> compliment someone ON something."
+    "explanation": "Động từ và danh từ 'compliment' đi với giới từ 'on' → compliment someone ON something (khen ai về điều gì)."
   },
   {
     "id": "p1-u4-23",
@@ -3018,7 +3018,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "After the preposition 'for' in 'apologize to somebody for ...', use a gerund (V-ing) -> forgetting."
+    "explanation": "Sau giới từ 'for' trong cụm 'apologize to somebody for...' dùng danh động từ V-ing → forgetting."
   },
   {
     "id": "p1-u4-24",
@@ -3037,7 +3037,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Fixed preposition: an explanation FOR something."
+    "explanation": "Giới từ đi kèm cố định: an explanation FOR something (lời giải thích cho điều gì)."
   },
   {
     "id": "p1-u4-25",
@@ -3056,7 +3056,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Second Conditional (Pattern 1, unreal present): use 'were' for all subjects in the if-clause."
+    "explanation": "Câu điều kiện loại 2 (công thức 1 — trái hiện tại): động từ 'to be' chia 'were' cho mọi ngôi ở mệnh đề if."
   },
   {
     "id": "p1-u4-26",
@@ -3075,7 +3075,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Second Conditional (Pattern 1): If + subject + Past Simple ('had'), subject + would/could + base verb ('could fly')."
+    "explanation": "Câu điều kiện loại 2: If + chủ ngữ + Quá khứ đơn ('had'), chủ ngữ + would/could + V0 ('could fly')."
   },
   {
     "id": "p1-u4-27",
@@ -3094,7 +3094,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Second Conditional (Pattern 1): negative unreal present uses 'weren't' in the if-clause."
+    "explanation": "Câu điều kiện loại 2 dạng phủ định: dùng 'weren't' trong mệnh đề if cho tình huống không có thật ở hiện tại."
   },
   {
     "id": "p1-u4-28",
@@ -3113,7 +3113,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Second Conditional (Pattern 2, polite advice): If I were you, I would (not) + base verb."
+    "explanation": "Câu điều kiện loại 2 (công thức 2 — lời khuyên lịch sự): If I were you, I would (not) + V0."
   },
   {
     "id": "p1-u4-29",
@@ -3132,7 +3132,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Second Conditional (Pattern 3, present wish): If I could be somebody else, I would like to be + noun."
+    "explanation": "Câu điều kiện loại 2 (công thức 3 — ước muốn ở hiện tại): If I could be somebody else, I would like to be + danh từ."
   },
   {
     "id": "p1-u4-30",
@@ -3151,7 +3151,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Second Conditional (Pattern 4): 'Unless + affirmative Past Simple' equals 'If ... not'."
+    "explanation": "Câu điều kiện loại 2 (công thức 4): 'Unless + Quá khứ đơn khẳng định' tương đương với 'If ... not'."
   },
   {
     "id": "p1-u4-31",
@@ -3170,7 +3170,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Second Conditional (Pattern 5): 'Without + Noun / V-ing, subject + would + base verb' -> Without having."
+    "explanation": "Câu điều kiện loại 2 (công thức 5): Without + Danh từ / V-ing, chủ ngữ + would + V0 → Without having."
   },
   {
     "id": "p1-u4-32",
@@ -3189,7 +3189,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Second Conditional (Pattern 5): 'Without + Noun' is equivalent to 'If there were no + Noun' in unreal present conditions."
+    "explanation": "Câu điều kiện loại 2 (công thức 5): 'Without + Danh từ' mang nghĩa tương đương 'If there were no + Danh từ'."
   },
   {
     "id": "p1-u4-33",
@@ -3208,7 +3208,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Past Modal: 'should have + past participle' expresses regret about a right action not taken in the past."
+    "explanation": "Động từ khuyết thiếu quá khứ: 'should have + V3/ed' diễn tả sự tiếc nuối về việc đáng lẽ nên làm nhưng đã không làm."
   },
   {
     "id": "p1-u4-34",
@@ -3227,7 +3227,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Use 'should have + past participle' to say what someone ought to have done in the past."
+    "explanation": "Dùng 'should have + V3/ed' để nói về việc đúng đắn lẽ ra nên làm trong quá khứ."
   },
   {
     "id": "p1-u4-35",
@@ -3246,7 +3246,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Past Modal: 'shouldn't have + past participle' criticizes a past mistake."
+    "explanation": "Dùng 'shouldn't have + V3/ed' để phê bình một sai lầm lẽ ra không nên làm trong quá khứ."
   },
   {
     "id": "p1-u4-36",
@@ -3265,7 +3265,7 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Past Modal: 'could have + past participle' describes an available past option or possibility that wasn't used."
+    "explanation": "Dùng 'could have + V3/ed' để diễn tả một khả năng hoặc lựa chọn có thể đã làm được trong quá khứ."
   },
   {
     "id": "p1-u4-37",
@@ -3284,7 +3284,7 @@
     ],
     "answerIndex": 0,
     "preserveOptionOrder": false,
-    "explanation": "Use 'could have + past participle' for an unrealized past ability or possibility."
+    "explanation": "Dùng 'could have + V3/ed' để chỉ khả năng có thể đã xảy ra nếu quá khứ diễn ra khác đi."
   },
   {
     "id": "p1-u4-38",
@@ -3303,7 +3303,7 @@
     ],
     "answerIndex": 1,
     "preserveOptionOrder": false,
-    "explanation": "Past Modal: 'would have + past participle' expresses an imagined action in a hypothetical past situation."
+    "explanation": "Dùng 'would have + V3/ed' để tưởng tượng hành động sẽ làm trong tình huống quá khứ giả định."
   },
   {
     "id": "p1-u4-39",
@@ -3322,7 +3322,7 @@
     ],
     "answerIndex": 2,
     "preserveOptionOrder": false,
-    "explanation": "Past Modal: 'would have + past participle' states an imagined or expected outcome in a past scenario."
+    "explanation": "Dùng 'would have + V3/ed' để suy đoán kết quả giả định trong quá khứ."
   },
   {
     "id": "p1-u4-40",
@@ -3341,6 +3341,6 @@
     ],
     "answerIndex": 3,
     "preserveOptionOrder": false,
-    "explanation": "Use 'should have + past participle' to point out the proper action someone failed to do in the past."
+    "explanation": "Dùng 'should have + V3/ed' để nhắc việc đúng đắn lẽ ra phải làm ngay lúc đó trong quá khứ."
   }
 ]
