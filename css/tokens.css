@@ -1,0 +1,112 @@
+@layer reset, tokens, base, layout, components, utilities;
+
+@layer tokens {
+  :root {
+    color-scheme: light dark;
+
+    --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+    /* Literal Light & Dark tokens */
+    --raw-canvas-light: #F8FAFC;
+    --raw-canvas-dark: #0F172A;
+    --raw-surface-light: #FFFFFF;
+    --raw-surface-dark: #1E293B;
+    --raw-text-primary-light: #0F172A;
+    --raw-text-primary-dark: #F8FAFC;
+    --raw-text-muted-light: #475569;
+    --raw-text-muted-dark: #CBD5E1;
+    --raw-border-light: #CBD5E1;
+    --raw-border-dark: #334155;
+
+    --raw-primary-light: #2563EB;
+    --raw-primary-dark: #60A5FA;
+    --raw-on-primary-light: #FFFFFF;
+    --raw-on-primary-dark: #0F172A;
+
+    --raw-success-light: #15803D;
+    --raw-success-dark: #4ADE80;
+    --raw-success-tint-light: #DCFCE7;
+    --raw-success-tint-dark: #14532D;
+
+    --raw-error-light: #B91C1C;
+    --raw-error-dark: #F87171;
+    --raw-error-tint-light: #FEE2E2;
+    --raw-error-tint-dark: #7F1D1D;
+
+    --raw-reveal-light: #B45309;
+    --raw-reveal-dark: #FBBF24;
+    --raw-reveal-tint-light: #FEF3C7;
+    --raw-reveal-tint-dark: #451A03;
+
+    /* Semantic defaults (Light baseline) */
+    --bg-canvas: var(--raw-canvas-light);
+    --bg-surface: var(--raw-surface-light);
+    --text-primary: var(--raw-text-primary-light);
+    --text-muted: var(--raw-text-muted-light);
+    --border-default: var(--raw-border-light);
+
+    --color-primary: var(--raw-primary-light);
+    --on-primary: var(--raw-on-primary-light);
+
+    --color-success: var(--raw-success-light);
+    --bg-success-tint: var(--raw-success-tint-light);
+
+    --color-error: var(--raw-error-light);
+    --bg-error-tint: var(--raw-error-tint-light);
+
+    --color-reveal: var(--raw-reveal-light);
+    --bg-reveal-tint: var(--raw-reveal-tint-light);
+
+    --bg-interactive-hover: color-mix(in oklab, var(--color-primary) 8%, var(--bg-surface));
+    --bg-surface-subtle: color-mix(in oklab, var(--text-primary) 5%, var(--bg-surface));
+
+    --radius-sm: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+    --container-max: 40rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-canvas: var(--raw-canvas-dark);
+      --bg-surface: var(--raw-surface-dark);
+      --text-primary: var(--raw-text-primary-dark);
+      --text-muted: var(--raw-text-muted-dark);
+      --border-default: var(--raw-border-dark);
+
+      --color-primary: var(--raw-primary-dark);
+      --on-primary: var(--raw-on-primary-dark);
+
+      --color-success: var(--raw-success-dark);
+      --bg-success-tint: var(--raw-success-tint-dark);
+
+      --color-error: var(--raw-error-dark);
+      --bg-error-tint: var(--raw-error-tint-dark);
+
+      --color-reveal: var(--raw-reveal-dark);
+      --bg-reveal-tint: var(--raw-reveal-tint-dark);
+    }
+  }
+
+  @supports (color: light-dark(white, black)) {
+    :root {
+      --bg-canvas: light-dark(var(--raw-canvas-light), var(--raw-canvas-dark));
+      --bg-surface: light-dark(var(--raw-surface-light), var(--raw-surface-dark));
+      --text-primary: light-dark(var(--raw-text-primary-light), var(--raw-text-primary-dark));
+      --text-muted: light-dark(var(--raw-text-muted-light), var(--raw-text-muted-dark));
+      --border-default: light-dark(var(--raw-border-light), var(--raw-border-dark));
+
+      --color-primary: light-dark(var(--raw-primary-light), var(--raw-primary-dark));
+      --on-primary: light-dark(var(--raw-on-primary-light), var(--raw-on-primary-dark));
+
+      --color-success: light-dark(var(--raw-success-light), var(--raw-success-dark));
+      --bg-success-tint: light-dark(var(--raw-success-tint-light), var(--raw-success-tint-dark));
+
+      --color-error: light-dark(var(--raw-error-light), var(--raw-error-dark));
+      --bg-error-tint: light-dark(var(--raw-error-tint-light), var(--raw-error-tint-dark));
+
+      --color-reveal: light-dark(var(--raw-reveal-light), var(--raw-reveal-dark));
+      --bg-reveal-tint: light-dark(var(--raw-reveal-tint-light), var(--raw-reveal-tint-dark));
+    }
+  }
+}
