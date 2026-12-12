@@ -29,7 +29,7 @@ export function pickNextQuestion(part2Pool, part1Pool, recentIds = [], rng = Mat
   const hasPart2 = Array.isArray(part2Pool) && part2Pool.length > 0;
   const hasPart1 = Array.isArray(part1Pool) && part1Pool.length > 0;
   if (!hasPart2 && !hasPart1) {
-    throw new Error('Không có câu hỏi nào trong ngân hàng.');
+    throw new Error('No questions available in the question bank.');
   }
 
   let selectedPool;
@@ -87,7 +87,7 @@ export function prepareQuestionView(question, rng = Math.random) {
  */
 export function evaluateAttempt(questionView, chosenIndex) {
   if (!Number.isInteger(chosenIndex) || chosenIndex < 0 || chosenIndex > 3) {
-    throw new Error('Lựa chọn không hợp lệ.');
+    throw new Error('Invalid option index.');
   }
   return {
     isCorrect: chosenIndex === questionView.correctIndex,

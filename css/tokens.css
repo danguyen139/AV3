@@ -6,44 +6,57 @@
 
     --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
-    /* Literal Light & Dark tokens */
-    --raw-canvas-light: #F8FAFC;
-    --raw-canvas-dark: #0F172A;
+    /* Literal Light & Dark palette */
+    --raw-canvas-light: #F1F5F9;
+    --raw-canvas-dark: #0B1120;
     --raw-surface-light: #FFFFFF;
-    --raw-surface-dark: #1E293B;
+    --raw-surface-dark: #131C31;
+    --raw-surface-elevated-light: #F8FAFC;
+    --raw-surface-elevated-dark: #1C2742;
+
     --raw-text-primary-light: #0F172A;
-    --raw-text-primary-dark: #F8FAFC;
+    --raw-text-primary-dark: #F1F5F9;
     --raw-text-muted-light: #475569;
-    --raw-text-muted-dark: #CBD5E1;
+    --raw-text-muted-dark: #94A3B8;
+
     --raw-border-light: #CBD5E1;
     --raw-border-dark: #334155;
+    --raw-border-subtle-light: #E2E8F0;
+    --raw-border-subtle-dark: #24324B;
 
     --raw-primary-light: #2563EB;
     --raw-primary-dark: #60A5FA;
     --raw-on-primary-light: #FFFFFF;
-    --raw-on-primary-dark: #0F172A;
+    --raw-on-primary-dark: #0B1120;
 
     --raw-success-light: #15803D;
     --raw-success-dark: #4ADE80;
     --raw-success-tint-light: #DCFCE7;
-    --raw-success-tint-dark: #14532D;
+    --raw-success-tint-dark: #103725;
 
-    --raw-error-light: #B91C1C;
-    --raw-error-dark: #F87171;
+    --raw-error-light: #DC2626;
+    --raw-error-dark: #FB7185;
     --raw-error-tint-light: #FEE2E2;
-    --raw-error-tint-dark: #7F1D1D;
+    --raw-error-tint-dark: #3F1522;
 
     --raw-reveal-light: #B45309;
     --raw-reveal-dark: #FBBF24;
     --raw-reveal-tint-light: #FEF3C7;
-    --raw-reveal-tint-dark: #451A03;
+    --raw-reveal-tint-dark: #3B2407;
+
+    --raw-shadow-card-light: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    --raw-shadow-card-dark: 0 1px 3px rgba(0, 0, 0, 0.35);
+    --raw-shadow-popover-light: 0 10px 28px -6px rgba(15, 23, 42, 0.16), 0 4px 10px -4px rgba(15, 23, 42, 0.08);
+    --raw-shadow-popover-dark: 0 12px 32px -4px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(148, 163, 184, 0.14);
 
     /* Semantic defaults (Light baseline) */
     --bg-canvas: var(--raw-canvas-light);
     --bg-surface: var(--raw-surface-light);
+    --bg-surface-elevated: var(--raw-surface-elevated-light);
     --text-primary: var(--raw-text-primary-light);
     --text-muted: var(--raw-text-muted-light);
     --border-default: var(--raw-border-light);
+    --border-subtle: var(--raw-border-subtle-light);
 
     --color-primary: var(--raw-primary-light);
     --on-primary: var(--raw-on-primary-light);
@@ -57,7 +70,10 @@
     --color-reveal: var(--raw-reveal-light);
     --bg-reveal-tint: var(--raw-reveal-tint-light);
 
-    --bg-interactive-hover: color-mix(in oklab, var(--color-primary) 8%, var(--bg-surface));
+    --shadow-card: var(--raw-shadow-card-light);
+    --shadow-popover: var(--raw-shadow-popover-light);
+
+    --bg-interactive-hover: color-mix(in oklab, var(--color-primary) 9%, var(--bg-surface));
     --bg-surface-subtle: color-mix(in oklab, var(--text-primary) 5%, var(--bg-surface));
 
     --radius-sm: 0.5rem;
@@ -66,35 +82,84 @@
     --container-max: 40rem;
   }
 
+  /* System dark fallback when not explicitly pinned to light */
   @media (prefers-color-scheme: dark) {
-    :root {
+    :root:not([data-theme="light"]):not(:has(> head > meta[name="color-scheme"][content="light"])) {
       --bg-canvas: var(--raw-canvas-dark);
       --bg-surface: var(--raw-surface-dark);
+      --bg-surface-elevated: var(--raw-surface-elevated-dark);
       --text-primary: var(--raw-text-primary-dark);
       --text-muted: var(--raw-text-muted-dark);
       --border-default: var(--raw-border-dark);
-
+      --border-subtle: var(--raw-border-subtle-dark);
       --color-primary: var(--raw-primary-dark);
       --on-primary: var(--raw-on-primary-dark);
-
       --color-success: var(--raw-success-dark);
       --bg-success-tint: var(--raw-success-tint-dark);
-
       --color-error: var(--raw-error-dark);
       --bg-error-tint: var(--raw-error-tint-dark);
-
       --color-reveal: var(--raw-reveal-dark);
       --bg-reveal-tint: var(--raw-reveal-tint-dark);
+      --shadow-card: var(--raw-shadow-card-dark);
+      --shadow-popover: var(--raw-shadow-popover-dark);
     }
+  }
+
+  /* Explicit dark override fallback */
+  :root[data-theme="dark"],
+  :root:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+    --bg-canvas: var(--raw-canvas-dark);
+    --bg-surface: var(--raw-surface-dark);
+    --bg-surface-elevated: var(--raw-surface-elevated-dark);
+    --text-primary: var(--raw-text-primary-dark);
+    --text-muted: var(--raw-text-muted-dark);
+    --border-default: var(--raw-border-dark);
+    --border-subtle: var(--raw-border-subtle-dark);
+    --color-primary: var(--raw-primary-dark);
+    --on-primary: var(--raw-on-primary-dark);
+    --color-success: var(--raw-success-dark);
+    --bg-success-tint: var(--raw-success-tint-dark);
+    --color-error: var(--raw-error-dark);
+    --bg-error-tint: var(--raw-error-tint-dark);
+    --color-reveal: var(--raw-reveal-dark);
+    --bg-reveal-tint: var(--raw-reveal-tint-dark);
+    --shadow-card: var(--raw-shadow-card-dark);
+    --shadow-popover: var(--raw-shadow-popover-dark);
+  }
+
+  /* Explicit light override fallback */
+  :root[data-theme="light"],
+  :root:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+    --bg-canvas: var(--raw-canvas-light);
+    --bg-surface: var(--raw-surface-light);
+    --bg-surface-elevated: var(--raw-surface-elevated-light);
+    --text-primary: var(--raw-text-primary-light);
+    --text-muted: var(--raw-text-muted-light);
+    --border-default: var(--raw-border-light);
+    --border-subtle: var(--raw-border-subtle-light);
+    --color-primary: var(--raw-primary-light);
+    --on-primary: var(--raw-on-primary-light);
+    --color-success: var(--raw-success-light);
+    --bg-success-tint: var(--raw-success-tint-light);
+    --color-error: var(--raw-error-light);
+    --bg-error-tint: var(--raw-error-tint-light);
+    --color-reveal: var(--raw-reveal-light);
+    --bg-reveal-tint: var(--raw-reveal-tint-light);
+    --shadow-card: var(--raw-shadow-card-light);
+    --shadow-popover: var(--raw-shadow-popover-light);
   }
 
   @supports (color: light-dark(white, black)) {
     :root {
       --bg-canvas: light-dark(var(--raw-canvas-light), var(--raw-canvas-dark));
       --bg-surface: light-dark(var(--raw-surface-light), var(--raw-surface-dark));
+      --bg-surface-elevated: light-dark(var(--raw-surface-elevated-light), var(--raw-surface-elevated-dark));
       --text-primary: light-dark(var(--raw-text-primary-light), var(--raw-text-primary-dark));
       --text-muted: light-dark(var(--raw-text-muted-light), var(--raw-text-muted-dark));
       --border-default: light-dark(var(--raw-border-light), var(--raw-border-dark));
+      --border-subtle: light-dark(var(--raw-border-subtle-light), var(--raw-border-subtle-dark));
 
       --color-primary: light-dark(var(--raw-primary-light), var(--raw-primary-dark));
       --on-primary: light-dark(var(--raw-on-primary-light), var(--raw-on-primary-dark));

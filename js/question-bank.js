@@ -7,30 +7,30 @@ const PART1_PATH = './data/questions-part1-generated.json';
  */
 function assertValidQuestion(item, index, label) {
   if (!item || typeof item !== 'object') {
-    throw new Error(`Dữ liệu ${label}[${index}] không hợp lệ.`);
+    throw new Error(`Invalid item at ${label}[${index}].`);
   }
   if (typeof item.id !== 'string' || !item.id.trim()) {
-    throw new Error(`Thiếu mã câu hỏi tại ${label}[${index}].`);
+    throw new Error(`Missing question id at ${label}[${index}].`);
   }
   if (typeof item.prompt !== 'string' || !item.prompt.trim()) {
-    throw new Error(`Thiếu nội dung câu hỏi tại ${item.id}.`);
+    throw new Error(`Missing question prompt for ${item.id}.`);
   }
   if (!Array.isArray(item.options) || item.options.length !== 4) {
-    throw new Error(`Câu ${item.id} phải có đúng 4 phương án.`);
+    throw new Error(`Question ${item.id} must have exactly 4 options.`);
   }
   for (const option of item.options) {
     if (typeof option !== 'string' || !option.trim()) {
-      throw new Error(`Câu ${item.id} có phương án trống.`);
+      throw new Error(`Question ${item.id} contains an empty option.`);
     }
   }
   if (!Number.isInteger(item.answerIndex) || item.answerIndex < 0 || item.answerIndex > 3) {
-    throw new Error(`Câu ${item.id} có answerIndex không hợp lệ.`);
+    throw new Error(`Question ${item.id} has an invalid answerIndex.`);
   }
   if (typeof item.weight !== 'number' || !Number.isFinite(item.weight) || item.weight <= 0) {
-    throw new Error(`Câu ${item.id} có weight không hợp lệ.`);
+    throw new Error(`Question ${item.id} has an invalid weight.`);
   }
   if (typeof item.examFocus !== 'boolean' || typeof item.preserveOptionOrder !== 'boolean') {
-    throw new Error(`Câu ${item.id} thiếu cờ boolean bắt buộc.`);
+    throw new Error(`Question ${item.id} is missing required boolean flags.`);
   }
 }
 
@@ -39,19 +39,19 @@ async function fetchJsonPool(path, label) {
   try {
     response = await fetch(path);
   } catch {
-    throw new Error(`Không thể kết nối để tải ${label}. Hãy kiểm tra mạng và thử lại.`);
+    throw new Error(`Could not connect to load ${label}. Check your connection and try again.`);
   }
   if (!response.ok) {
-    throw new Error(`Lỗi tải ${label} (HTTP ${response.status}).`);
+    throw new Error(`Failed to load ${label} (HTTP ${response.status}).`);
   }
   let data;
   try {
     data = await response.json();
   } catch {
-    throw new Error(`Dữ liệu ${label} không phải JSON hợp lệ.`);
+    throw new Error(`Invalid JSON format in ${label}.`);
   }
   if (!Array.isArray(data) || data.length === 0) {
-    throw new Error(`Ngân hàng ${label} rỗng hoặc sai định dạng.`);
+    throw new Error(`${label} is empty or malformed.`);
   }
   data.forEach((item, index) => assertValidQuestion(item, index, label));
   return data;
@@ -62,8 +62,8 @@ async function fetchJsonPool(path, label) {
  */
 export async function loadQuestionBank() {
   const [part2Pool, part1Pool] = await Promise.all([
-    fetchJsonPool(PART2_PATH, 'ngân hàng Phần 2'),
-    fetchJsonPool(PART1_PATH, 'biến thể Phần 1'),
+    fetchJsonPool(PART2_PATH, 'Part 2 exam bank'),
+    fetchJsonPool(PART1_PATH, 'Part 1 practice bank'),
   ]);
   return { part2Pool, part1Pool };
 }

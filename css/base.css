@@ -15,7 +15,8 @@
   fieldset,
   legend,
   button,
-  dialog {
+  dialog,
+  hr {
     box-sizing: border-box;
   }
 
@@ -64,7 +65,12 @@
 
   @media (forced-colors: active) {
     .question-card,
+    .stat-card,
+    .header-menu,
     .option-btn,
+    .icon-btn,
+    .theme-pill,
+    .menu-action-btn,
     .btn,
     .feedback-banner,
     .reveal-panel,

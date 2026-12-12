@@ -1,7 +1,6 @@
 import { OPTION_LETTERS } from './quiz-engine.js';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
-
 const SVG_ATTRS = {
   class: 'icon', viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor',
   'stroke-width': '2', 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true',
@@ -48,6 +47,8 @@ export function createQuizView(doc = document) {
     statWrong: byId('stat-wrong'),
     statAccuracy: byId('stat-accuracy'),
     resetBtn: byId('reset-session-btn'),
+    headerMenuBtn: byId('header-menu-btn'),
+    headerMenu: byId('header-menu'),
     statusPanel: byId('status-panel'),
     quizCard: byId('quiz-card'),
     focusIndicator: byId('exam-focus-indicator'),
@@ -105,14 +106,14 @@ export function createQuizView(doc = document) {
     renderLoading() {
       els.quizCard.hidden = true;
       els.actionBar.hidden = true;
-      els.statusPanel.replaceChildren(createEl('p', '', 'Đang tải ngân hàng câu hỏi AN3...'));
+      els.statusPanel.replaceChildren(createEl('p', '', 'Loading English 3 question bank...'));
       els.statusPanel.hidden = false;
     },
 
     renderError(message, onRetry) {
       els.quizCard.hidden = true;
       els.actionBar.hidden = true;
-      const retryBtn = createEl('button', 'btn btn-primary', 'Thử tải lại');
+      const retryBtn = createEl('button', 'btn btn-primary', 'Try again');
       retryBtn.type = 'button';
       retryBtn.addEventListener('click', onRetry);
       els.statusPanel.replaceChildren(createEl('p', '', message), retryBtn);
@@ -146,11 +147,10 @@ export function createQuizView(doc = document) {
       const wasFocused = getOptionButtons()[chosenIndex] === doc.activeElement;
       markButtonState(chosenIndex, 'is-wrong', 'x');
       const letter = OPTION_LETTERS[chosenIndex];
-      const msg = `Phương án ${letter} chưa chính xác. Hãy suy nghĩ và thử lại hoặc nhấn Xem đáp án.`;
-      setBanner('is-error', 'x', msg);
+      setBanner('is-error', 'x', 'Incorrect. Try again or tap Show answer.');
       els.revealBtn.hidden = false;
       els.revealBtn.setAttribute('aria-expanded', 'false');
-      els.srAnnouncer.textContent = msg;
+      els.srAnnouncer.textContent = `Option ${letter} is incorrect. Try again or tap Show answer.`;
       if (wasFocused) {
         (getOptionButtons().find((b) => !b.disabled) || els.revealBtn).focus({ preventScroll: true });
       }
@@ -160,11 +160,11 @@ export function createQuizView(doc = document) {
       const hadFocusInOptions = els.optionsList.contains(doc.activeElement);
       getOptionButtons().forEach((btn) => { btn.disabled = true; });
       markButtonState(questionView.correctIndex, 'is-correct', 'check');
-      populateRevealPanel('Đáp án đúng', questionView, false);
+      populateRevealPanel('Correct answer', questionView, false);
       els.revealBtn.setAttribute('aria-expanded', 'true');
       els.nextBtn.disabled = false;
       const letter = OPTION_LETTERS[questionView.correctIndex];
-      els.srAnnouncer.textContent = `Đáp án đúng: ${letter}. ${questionView.options[questionView.correctIndex]}`;
+      els.srAnnouncer.textContent = `Correct answer: ${letter}. ${questionView.options[questionView.correctIndex]}`;
       if (hadFocusInOptions) els.nextBtn.focus({ preventScroll: true });
     },
 
@@ -180,12 +180,12 @@ export function createQuizView(doc = document) {
       markButtonState(chosenIndex, 'is-correct', 'check');
       els.revealBtn.hidden = true;
       els.revealBtn.setAttribute('aria-expanded', 'false');
-      const feedbackText = wasRetried ? 'Chính xác sau khi thử lại!' : 'Chính xác!';
+      const feedbackText = wasRetried ? 'Correct on retry!' : 'Correct!';
       setBanner('is-success', 'check', feedbackText);
-      populateRevealPanel('Đáp án', questionView, true);
+      populateRevealPanel('Answer', questionView, true);
       els.nextBtn.disabled = false;
       const letter = OPTION_LETTERS[questionView.correctIndex];
-      els.srAnnouncer.textContent = `${feedbackText} Đáp án: ${letter}. ${questionView.options[questionView.correctIndex]}`;
+      els.srAnnouncer.textContent = `${feedbackText} Answer: ${letter}. ${questionView.options[questionView.correctIndex]}`;
       if (hadFocusInOptions) els.nextBtn.focus({ preventScroll: true });
     },
 

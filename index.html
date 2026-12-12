@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
+  <script src="./js/theme-init.js"></script>
   <meta name="text-scale" content="scale">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self';">
-  <title>AV3 — Ôn thi Tiếng Anh 3</title>
+  <title>AV3 — English 3 Practice</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" referrerpolicy="no-referrer">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin referrerpolicy="no-referrer">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" referrerpolicy="no-referrer">
@@ -17,39 +18,112 @@
   <script type="module" src="./js/main.js"></script>
 </head>
 <body>
-  <header class="stats-bar" aria-label="Thống kê phiên làm bài">
-    <div class="stats-bar-inner">
-      <dl class="stats-list">
-        <div class="stat-item">
-          <dt class="stat-label">Đã làm</dt>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-top-row">
+        <h1 class="app-brand">
+          <span class="brand-badge">AV3</span>
+          <span class="brand-subtitle">English 3</span>
+        </h1>
+
+        <div class="header-utility-group">
+          <button type="button" id="theme-toggle-btn" class="icon-btn" aria-label="Toggle color theme">
+            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2"/>
+              <path d="M12 20v2"/>
+              <path d="m4.93 4.93 1.41 1.41"/>
+              <path d="m17.66 17.66 1.41 1.41"/>
+              <path d="M2 12h2"/>
+              <path d="M20 12h2"/>
+              <path d="m6.34 17.66-1.41 1.41"/>
+              <path d="m19.07 4.93-1.41 1.41"/>
+            </svg>
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </button>
+
+          <span class="utility-divider" aria-hidden="true"></span>
+
+          <button type="button" id="header-menu-btn" class="icon-btn" popovertarget="header-menu" aria-label="Open options menu">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="5" r="1.5" fill="currentColor"/>
+              <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+              <circle cx="12" cy="19" r="1.5" fill="currentColor"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <dl class="stats-grid" aria-label="Session statistics">
+        <div class="stat-card">
+          <dt class="stat-label">Done</dt>
           <dd id="stat-total" class="stat-value">0</dd>
         </div>
-        <div class="stat-item">
-          <dt class="stat-label">Đúng</dt>
+        <div class="stat-card stat-card-success">
+          <dt class="stat-label">Correct</dt>
           <dd id="stat-correct" class="stat-value stat-value-success">0</dd>
         </div>
-        <div class="stat-item">
-          <dt class="stat-label">Sai</dt>
+        <div class="stat-card stat-card-error">
+          <dt class="stat-label">Wrong</dt>
           <dd id="stat-wrong" class="stat-value stat-value-error">0</dd>
         </div>
-        <div class="stat-item">
-          <dt class="stat-label">Tỷ lệ</dt>
-          <dd id="stat-accuracy" class="stat-value">0%</dd>
+        <div class="stat-card stat-card-primary">
+          <dt class="stat-label">Accuracy</dt>
+          <dd id="stat-accuracy" class="stat-value stat-value-primary">0%</dd>
         </div>
       </dl>
-      <button type="button" id="reset-session-btn" class="btn btn-ghost btn-compact">
+    </div>
+
+    <div id="header-menu" class="header-menu" popover="auto" aria-label="Options">
+      <div class="menu-section">
+        <p class="menu-section-label">Theme</p>
+        <div class="theme-segmented" role="group" aria-label="Choose color theme">
+          <button type="button" class="theme-pill" data-theme-choice="system" aria-pressed="false">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="14" x="2" y="3" rx="2"/>
+              <line x1="8" x2="16" y1="21" y2="21"/>
+              <line x1="12" x2="12" y1="17" y2="21"/>
+            </svg>
+            <span>Auto</span>
+          </button>
+          <button type="button" class="theme-pill" data-theme-choice="light" aria-pressed="false">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2"/>
+              <path d="M12 20v2"/>
+              <path d="m4.93 4.93 1.41 1.41"/>
+              <path d="m17.66 17.66 1.41 1.41"/>
+              <path d="M2 12h2"/>
+              <path d="M20 12h2"/>
+              <path d="m6.34 17.66-1.41 1.41"/>
+              <path d="m19.07 4.93-1.41 1.41"/>
+            </svg>
+            <span>Light</span>
+          </button>
+          <button type="button" class="theme-pill" data-theme-choice="dark" aria-pressed="false">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+            <span>Dark</span>
+          </button>
+        </div>
+      </div>
+
+      <hr class="menu-divider">
+
+      <button type="button" id="reset-session-btn" class="menu-action-btn menu-action-danger">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
           <path d="M3 3v5h5"/>
         </svg>
-        <span>Làm mới</span>
+        <span>Reset session</span>
       </button>
     </div>
   </header>
 
   <main id="quiz-app" class="quiz-shell">
-    <h1 class="visually-hidden">Ôn thi Tiếng Anh 3 (AN3)</h1>
-
     <section id="status-panel" class="status-panel" aria-live="polite" hidden></section>
 
     <article id="quiz-card" class="question-card" hidden>
@@ -57,19 +131,19 @@
         <svg class="icon icon-focus" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 2.5l2.85 5.77 6.37.93-4.61 4.49 1.09 6.34L12 17.03l-5.7 3 1.09-6.34L2.78 9.2l6.37-.93L12 2.5z"/>
         </svg>
-        <span class="visually-hidden">Trọng tâm ra thi</span>
+        <span class="visually-hidden">High-priority exam question</span>
       </div>
 
-      <p id="question-prompt" class="question-prompt" lang="en" tabindex="-1"></p>
+      <p id="question-prompt" class="question-prompt" tabindex="-1"></p>
 
       <fieldset class="options-fieldset">
-        <legend class="visually-hidden">Chọn một phương án đúng</legend>
-        <div id="options-list" class="options-list" lang="en"></div>
+        <legend class="visually-hidden">Choose the correct answer</legend>
+        <div id="options-list" class="options-list"></div>
       </fieldset>
 
       <div id="feedback-banner" class="feedback-banner" hidden></div>
 
-      <section id="answer-reveal-panel" class="reveal-panel" aria-label="Đáp án và giải thích" hidden></section>
+      <section id="answer-reveal-panel" class="reveal-panel" aria-label="Answer and explanation" hidden></section>
     </article>
 
     <div id="sr-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
@@ -81,10 +155,10 @@
             <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/>
             <circle cx="12" cy="12" r="3"/>
           </svg>
-          <span>Xem đáp án</span>
+          <span>Show answer</span>
         </button>
         <button type="button" id="next-question-btn" class="btn btn-primary" disabled>
-          <span>Câu tiếp theo</span>
+          <span>Next question</span>
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M5 12h14"/>
             <path d="m13 5 7 7-7 7"/>
@@ -96,11 +170,11 @@
 
   <dialog id="reset-dialog" class="confirm-dialog" aria-labelledby="reset-dialog-title">
     <div class="dialog-content">
-      <h2 id="reset-dialog-title" class="dialog-title">Làm mới phiên làm bài?</h2>
-      <p class="dialog-desc">Toàn bộ số câu đã làm, đúng, sai và tỷ lệ hiện tại sẽ được đặt về 0.</p>
+      <h2 id="reset-dialog-title" class="dialog-title">Reset session?</h2>
+      <p class="dialog-desc">Your answered count, correct and wrong totals, and accuracy will be reset to 0.</p>
       <form method="dialog" class="dialog-actions">
-        <button type="submit" value="cancel" class="btn btn-secondary" autofocus>Hủy</button>
-        <button type="submit" value="confirm" class="btn btn-danger">Làm mới</button>
+        <button type="submit" value="cancel" class="btn btn-secondary" autofocus>Cancel</button>
+        <button type="submit" value="confirm" class="btn btn-danger">Reset</button>
       </form>
     </div>
   </dialog>
