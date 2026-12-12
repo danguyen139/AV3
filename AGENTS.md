@@ -5,15 +5,15 @@ Tệp này chứa các quy tắc bắt buộc cho mọi tác nhân (agent) khi l
 ## Bất biến sản phẩm (Product Invariants)
 
 - Hình thức duy nhất: **trắc nghiệm 4 lựa chọn (MCQ)**.
-- Chọn câu hỏi theo **xác suất 2 tầng (Two-Stage Weighted Random)** để giữ tỷ lệ cố định **80% Phần 2 / 20% Phần 1 biến thể**:
-  - **Tầng 1 (chọn nguồn):** **80%** rút từ Phần 2 (`data/questions-part2.json`), **20%** rút từ biến thể Phần 1 (`data/questions-part1-generated.json`).
-  - **Tầng 2 (trọng số nội bộ trong Phần 2):** ưu tiên cao câu `[RA THI]` (`examFocus: true`, `weight: 5`) so với phần còn lại của Phần 2 (`examFocus: false`, `weight: 3`); trong Phần 1 biến thể giữ đều (`weight: 1`).
+- Chọn câu hỏi theo **xác suất 2 tầng (Two-Stage Weighted Random)** để giữ tỷ lệ cố định **80% Nhóm trọng tâm thi / 20% Phần 1 biến thể**:
+  - **Tầng 1 (chọn nguồn):** **80%** rút từ Nhóm trọng tâm thi (`data/questions-part2.json` + `data/questions-unit5-6-focus.json`), **20%** rút từ biến thể Phần 1 (`data/questions-part1-generated.json`).
+  - **Tầng 2 (trọng số nội bộ trong Nhóm 80%):** ưu tiên cao câu `[RA THI]` Phần 2 (`examFocus: true`, `weight: 5`), tiếp theo là câu trọng tâm Bài 5–6 slide Zoom (`examFocus: true`, `weight: 3`) và phần còn lại của Phần 2 (`examFocus: false`, `weight: 3`); trong Phần 1 biến thể giữ đều (`weight: 1`).
 - Khi xáo trộn phương án trả lời trên UI, **cấm xáo trộn** các câu có `preserveOptionOrder: true` (ví dụ phương án tham chiếu chữ cái như `"B & C are correct"`).
 - Sau khi người dùng trả lời, báo ngay trạng thái **Đúng** hoặc **Sai**.
 - **TUYỆT ĐỐI KHÔNG tự động hiển thị đáp án đúng khi người dùng trả lời sai.** Giữ kín đáp án để người dùng tự suy nghĩ và chỉ hiển thị khi người dùng chủ động nhấn nút **"Xem đáp án"**.
 - Luôn hiển thị thống kê phiên làm hiện tại: số câu đã làm, số câu đúng, số câu sai và tỷ lệ đúng (%).
 - Ưu tiên trải nghiệm mobile sạch sẽ, gọn gàng cho **iPhone 15 Plus (`430×932` CSS px, Safari iOS)**.
-- Tài liệu gốc đã được trích xuất thành Markdown lưu trữ tại `data/source/an3-part1-lessons.md` và `data/source/an3-part2-exam-bank.md`; không commit file `.pdf` gốc vào repo.
+- Tài liệu gốc đã được trích xuất thành Markdown lưu trữ tại `data/source/an3-part1-lessons.md`, `data/source/an3-part2-exam-bank.md` và `data/source/an3-unit5-6-slides.md`; không commit file `.pdf` hoặc ảnh `.jpg` gốc vào repo.
 - Bắt buộc chạy `python scripts/validate-question-bank.py` sau mọi chỉnh sửa dữ liệu trong `data/`.
 
 ## Kiến trúc & Ràng buộc GitHub Pages

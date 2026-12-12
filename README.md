@@ -17,8 +17,8 @@ Sau đó truy cập `http://localhost:8000`.
 
 ## Dữ liệu & Kiểm tra ngân hàng câu hỏi
 
-- Tài liệu Markdown lưu trữ độc lập với PDF gốc: [data/source/an3-part1-lessons.md](./data/source/an3-part1-lessons.md) và [data/source/an3-part2-exam-bank.md](./data/source/an3-part2-exam-bank.md).
-- Ngân hàng câu hỏi JSON: [data/questions-part2.json](./data/questions-part2.json) và [data/questions-part1-generated.json](./data/questions-part1-generated.json).
+- Tài liệu Markdown lưu trữ độc lập với PDF/ảnh gốc: [data/source/an3-part1-lessons.md](./data/source/an3-part1-lessons.md), [data/source/an3-part2-exam-bank.md](./data/source/an3-part2-exam-bank.md) và [data/source/an3-unit5-6-slides.md](./data/source/an3-unit5-6-slides.md).
+- Ngân hàng câu hỏi JSON: [data/questions-part2.json](./data/questions-part2.json), [data/questions-unit5-6-focus.json](./data/questions-unit5-6-focus.json) và [data/questions-part1-generated.json](./data/questions-part1-generated.json).
 - Kiểm tra toàn vẹn ngân hàng câu hỏi:
 
 ```powershell
