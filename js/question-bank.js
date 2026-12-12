@@ -1,6 +1,6 @@
-const PART2_PATH = './data/questions-part2.json?v=4';
-const UNIT56_PATH = './data/questions-unit5-6-focus.json?v=4';
-const PART1_PATH = './data/questions-part1-generated.json?v=4';
+const PART2_PATH = './data/questions-part2.json?v=5';
+const UNIT56_PATH = './data/questions-unit5-6-focus.json?v=5';
+const PART1_PATH = './data/questions-part1-generated.json?v=5';
 
 /**
  * Validate an individual question object loaded from JSON.

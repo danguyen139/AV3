@@ -25,10 +25,11 @@ function createSvgIcon(kind, extraClass = '') {
   return svg;
 }
 
-function createEl(tag, className, text) {
+function createEl(tag, className, text, lang) {
   const el = document.createElement(tag);
   if (className) el.className = className;
   if (text !== undefined) el.textContent = text;
+  if (lang) el.lang = lang;
   return el;
 }
 
@@ -152,7 +153,7 @@ export function createQuizView(doc = document) {
       const letter = OPTION_LETTERS[questionView.correctIndex];
       const correctText = questionView.options[questionView.correctIndex];
       const children = [createEl('p', 'reveal-answer-line', `Correct answer: ${letter}. ${correctText}`)];
-      if (questionView.explanation) children.push(createEl('p', 'reveal-explanation', questionView.explanation));
+      if (questionView.explanation) children.push(createEl('p', 'reveal-explanation', questionView.explanation, 'vi'));
       els.revealPanel.className = 'reveal-panel';
       els.revealPanel.replaceChildren(...children);
       els.revealPanel.hidden = false;
@@ -178,7 +179,7 @@ export function createQuizView(doc = document) {
       setBanner('is-success', 'check', feedbackText);
       if (questionView.explanation) {
         els.revealPanel.className = 'reveal-panel is-success-tone';
-        els.revealPanel.replaceChildren(createEl('p', 'reveal-explanation', questionView.explanation));
+        els.revealPanel.replaceChildren(createEl('p', 'reveal-explanation', questionView.explanation, 'vi'));
         els.revealPanel.hidden = false;
       } else {
         els.revealPanel.replaceChildren();

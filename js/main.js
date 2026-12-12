@@ -1,10 +1,10 @@
-import { loadQuestionBank } from './question-bank.js?v=4';
+import { loadQuestionBank } from './question-bank.js?v=5';
 import {
   evaluateAttempt,
   pickNextQuestion,
   prepareQuestionView,
 } from './quiz-engine.js?v=3';
-import { createQuizView } from './quiz-view.js?v=3';
+import { createQuizView } from './quiz-view.js?v=5';
 import {
   getAccuracy,
   loadSessionStats,
