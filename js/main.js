@@ -3,8 +3,8 @@ import {
   evaluateAttempt,
   pickNextQuestion,
   prepareQuestionView,
-} from './quiz-engine.js?v=3';
-import { createQuizView } from './quiz-view.js?v=5';
+} from './quiz-engine.js?v=6';
+import { createQuizView } from './quiz-view.js?v=6';
 import {
   getAccuracy,
   loadSessionStats,

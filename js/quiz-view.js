@@ -1,4 +1,4 @@
-import { OPTION_LETTERS } from './quiz-engine.js?v=3';
+import { OPTION_LETTERS } from './quiz-engine.js?v=6';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const ICON_DEFS = {

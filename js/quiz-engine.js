@@ -1,4 +1,4 @@
-export const PART2_PROBABILITY = 0.8;
+export const PART2_PROBABILITY = 0.9;
 export const OPTION_LETTERS = ['A', 'B', 'C', 'D'];
 
 /**
@@ -21,7 +21,7 @@ function pickWeighted(pool, rng) {
 
 /**
  * Two-stage weighted random question picker:
- * Stage 1: 80% Part 2 pool, 20% Part 1 generated pool.
+ * Stage 1: 90% Part 2 pool, 10% Part 1 generated pool.
  * Stage 2: weighted sampling within the chosen pool (examFocus=5, other Part2=3, Part1=1).
  * Excludes recentIds unless every item in the chosen pool was seen recently.
  */

@@ -59,7 +59,7 @@ async function fetchJsonPool(path, label) {
 }
 
 /**
- * Load the 80% Exam Pool (Part 2 + Unit 5-6 Zoom focus) and 20% Part 1 practice pool.
+ * Load the 90% Exam Pool (Part 2 + Unit 5-6 Zoom focus) and 10% Part 1 practice pool.
  */
 export async function loadQuestionBank() {
   const [part2ExamBank, unit56Focus, part1Pool] = await Promise.all([

@@ -67,7 +67,7 @@ function createThrowingStorage() {
 
 // 1. Monte Carlo 10,000 draws with recentIds = []
 {
-  assert.equal(PART2_PROBABILITY, 0.8);
+  assert.equal(PART2_PROBABILITY, 0.9);
   const rng = createSeededRng(42);
   const runs = 10000;
   let examPoolCount = 0;
@@ -95,20 +95,20 @@ function createThrowingStorage() {
   const unit56Pct = (unit56Count / runs) * 100;
   const totalFocusPct = (totalFocusCount / runs) * 100;
   assert.ok(
-    examPoolPct >= 78 && examPoolPct <= 82,
-    `Exam pool ratio ${examPoolPct.toFixed(2)}% outside [78%, 82%]`
+    examPoolPct >= 88 && examPoolPct <= 92,
+    `Exam pool ratio ${examPoolPct.toFixed(2)}% outside [88%, 92%]`
   );
   assert.ok(
-    part2FocusPct >= 24.0 && part2FocusPct <= 28.0,
-    `Part 2 [RA THI] ratio ${part2FocusPct.toFixed(2)}% outside [24.0%, 28.0%]`
+    part2FocusPct >= 27.2 && part2FocusPct <= 31.2,
+    `Part 2 [RA THI] ratio ${part2FocusPct.toFixed(2)}% outside [27.2%, 31.2%]`
   );
   assert.ok(
-    unit56Pct >= 22.9 && unit56Pct <= 26.9,
-    `Unit 5-6 Zoom [RA THI] ratio ${unit56Pct.toFixed(2)}% outside [22.9%, 26.9%]`
+    unit56Pct >= 26.0 && unit56Pct <= 30.0,
+    `Unit 5-6 Zoom [RA THI] ratio ${unit56Pct.toFixed(2)}% outside [26.0%, 30.0%]`
   );
   assert.ok(
-    totalFocusPct >= 48.5 && totalFocusPct <= 53.3,
-    `Total examFocus ratio ${totalFocusPct.toFixed(2)}% outside [48.5%, 53.3%]`
+    totalFocusPct >= 54.8 && totalFocusPct <= 59.8,
+    `Total examFocus ratio ${totalFocusPct.toFixed(2)}% outside [54.8%, 59.8%]`
   );
   console.log(
     `Monte Carlo (N=${runs}): Exam Pool = ${examPoolPct.toFixed(2)}%, Part 2 [RA THI] = ${part2FocusPct.toFixed(2)}%, Unit 5-6 Zoom = ${unit56Pct.toFixed(2)}%, Total Exam Focus = ${totalFocusPct.toFixed(2)}%`

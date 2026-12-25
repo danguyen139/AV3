@@ -163,9 +163,9 @@ def validate() -> int:
 
             all_items.append(q)
 
-    # Summary statistics (two-stage pool sampling: 80% Exam Pool / 20% Part 1 variants)
-    exam_pool_prob = 0.80
-    part1_pool_prob = 0.20
+    # Summary statistics (two-stage pool sampling: 90% Exam Pool / 10% Part 1 variants)
+    exam_pool_prob = 0.90
+    part1_pool_prob = 0.10
 
     t_focus = [q for q in all_items if q["source"] == "part2" and q["examFocus"]]
     t_high = [q for q in all_items if q["source"] == "part2" and not q["examFocus"]]
@@ -185,7 +185,7 @@ def validate() -> int:
     p_exam = 100.0 * exam_pool_prob
     p_p1 = 100.0 * part1_pool_prob
 
-    print("=== QUESTION BANK SUMMARY (Two-stage: 80% Exam Pool / 20% Part 1) ===")
+    print("=== QUESTION BANK SUMMARY (Two-stage: 90% Exam Pool / 10% Part 1) ===")
     for label, count, gw, pct in [
         ("Part 2 [RA THI]       (weight=5)", len(t_focus), w_focus, p_focus),
         ("Part 2 other          (weight=3)", len(t_high), w_high, p_high),
