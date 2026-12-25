@@ -17,13 +17,13 @@ session-stats.js ◀──(recentIds/stats)──▶ quiz-engine.js (thuần, kh
 
 ## Thuật toán chọn câu hỏi 2 tầng (Two-Stage Weighted Random)
 
-1. **Tầng 1 (chọn nguồn):** `rng() < 0.80` rút từ nhóm ưu tiên thi (`part2Pool` = 172 câu Phần 2 + 96 câu trọng tâm Bài 5–6 Zoom), ngược lại rút từ `part1Pool` (176 câu biến thể Bài 1–4).
+1. **Tầng 1 (chọn nguồn):** `rng() < 0.90` rút từ nhóm ưu tiên thi (`part2Pool` = 172 câu Phần 2 + 96 câu trọng tâm Bài 5–6 Zoom), ngược lại rút từ `part1Pool` (176 câu biến thể Bài 1–4).
 2. **Chống lặp gần đây:** Lọc bỏ các câu có `id` trong `recentIds` (tối đa 15 câu gần nhất). Nếu mọi câu trong nguồn đang chọn đều nằm trong `recentIds`, fallback về toàn bộ nguồn đó.
 3. **Tầng 2 (trọng số nội bộ):** Chọn theo `weight`:
-   - Phần 2 `[RA THI]` (`examFocus: true`): `weight: 5` (~26.0% hiệu dụng).
-   - Phần 2 còn lại (`examFocus: false`): `weight: 3` (~29.1% hiệu dụng).
-   - Bài 5–6 Slide Zoom (`source: "unit5_6_focus"`, `examFocus: true`): `weight: 3` (~24.9% hiệu dụng).
-   - Phần 1 biến thể (`source: "part1_generated"`): `weight: 1` (20.0% hiệu dụng).
+   - Phần 2 `[RA THI]` (`examFocus: true`): `weight: 5` (~29.2% hiệu dụng).
+   - Phần 2 còn lại (`examFocus: false`): `weight: 3` (~32.7% hiệu dụng).
+   - Bài 5–6 Slide Zoom (`source: "unit5_6_focus"`, `examFocus: true`): `weight: 3` (~28.1% hiệu dụng).
+   - Phần 1 biến thể (`source: "part1_generated"`): `weight: 1` (10.0% hiệu dụng).
 4. **Chuẩn bị phương án (`prepareQuestionView`):** Chỉ xáo trộn Fisher-Yates khi `preserveOptionOrder === false`; các câu có `preserveOptionOrder: true` (`p2-s3-26`, `p2-s3-27`, `p2-s3-28`) giữ nguyên thứ tự A–D.
 
 ## Máy trạng thái giao diện (Quiz State Machine)

@@ -35,5 +35,5 @@ python scripts/validate-question-bank.py
 | [docs/code-standards.md](./docs/code-standards.md) | Tổ chức thư mục, quy chuẩn modular JS/CSS, naming và kiểm thử |
 | [docs/deployment-guide.md](./docs/deployment-guide.md) | Lưu ý deploy GitHub Pages dưới subpath `/AV3/` |
 | [docs/codebase-summary.md](./docs/codebase-summary.md) | Bản đồ tệp tin và vai trò từng module |
-| [docs/system-architecture.md](./docs/system-architecture.md) | Luồng dữ liệu, thuật toán 80/20, state machine và lưu trữ phiên |
+| [docs/system-architecture.md](./docs/system-architecture.md) | Luồng dữ liệu, thuật toán 90/10, state machine và lưu trữ phiên |
 | [.agent/workflows/deploy.md](./.agent/workflows/deploy.md) | Quy trình đẩy code lên nhánh `main` |

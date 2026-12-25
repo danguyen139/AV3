@@ -6,11 +6,11 @@
 
 ## Luật vận hành cốt lõi (Core Quiz Contract)
 
-1. **Hình thức & chọn câu hỏi ngẫu nhiên tỷ lệ 80% / 20%:** Toàn bộ bài tập dùng dạng **trắc nghiệm 4 lựa chọn (MCQ)** và được chọn theo mô hình **2 tầng (Two-Stage Weighted Random)**:
-   - **Tầng 1 (tỷ lệ nguồn cố định):** **80%** câu hỏi lấy từ nhóm trọng tâm thi ([data/questions-part2.json](../data/questions-part2.json) + [data/questions-unit5-6-focus.json](../data/questions-unit5-6-focus.json)), **20%** lấy từ biến thể Phần 1 ([data/questions-part1-generated.json](../data/questions-part1-generated.json)).
+1. **Hình thức & chọn câu hỏi ngẫu nhiên tỷ lệ 90% / 10%:** Toàn bộ bài tập dùng dạng **trắc nghiệm 4 lựa chọn (MCQ)** và được chọn theo mô hình **2 tầng (Two-Stage Weighted Random)**:
+   - **Tầng 1 (tỷ lệ nguồn cố định):** **90%** câu hỏi lấy từ nhóm trọng tâm thi ([data/questions-part2.json](../data/questions-part2.json) + [data/questions-unit5-6-focus.json](../data/questions-unit5-6-focus.json)), **10%** lấy từ biến thể Phần 1 ([data/questions-part1-generated.json](../data/questions-part1-generated.json)).
    - **Tầng 2 (trọng số trong từng nguồn):**
-     - Trong nhóm 80%: câu gắn nhãn `[RA THI]` của Phần 2 (`examFocus: true`, `priority: "exam-focus"`) có **`weight: 5`**, câu trọng tâm Bài 5–6 từ slide Zoom (`examFocus: true`, `priority: "exam-focus"`) có **`weight: 3`**, và các câu Phần 2 còn lại (`examFocus: false`, `priority: "high"`) có **`weight: 3`**.
-     - Trong nhóm biến thể Phần 1 (20%): chọn đều giữa các câu (`priority: "practice"`, **`weight: 1`**).
+     - Trong nhóm 90%: câu gắn nhãn `[RA THI]` của Phần 2 (`examFocus: true`, `priority: "exam-focus"`) có **`weight: 5`**, câu trọng tâm Bài 5–6 từ slide Zoom (`examFocus: true`, `priority: "exam-focus"`) có **`weight: 3`**, và các câu Phần 2 còn lại (`examFocus: false`, `priority: "high"`) có **`weight: 3`**.
+     - Trong nhóm biến thể Phần 1 (10%): chọn đều giữa các câu (`priority: "practice"`, **`weight: 1`**).
 2. **Bảo toàn thứ tự phương án khi cần:** Các câu có `preserveOptionOrder: true` (ví dụ `"B & C are correct"`) phải giữ nguyên thứ tự A–D khi hiển thị.
 3. **Phản hồi tức thì Đúng / Sai:** Ngay khi người dùng chọn hoặc gửi câu trả lời, giao diện báo rõ kết quả **Đúng** hay **Sai**.
 4. **Ẩn đáp án khi trả lời sai (Luật bắt buộc):** Nếu người dùng trả lời sai, hệ thống **không tự động hiển thị đáp án đúng** để người học tự suy nghĩ và thử lại. Đáp án đúng (kèm giải thích trong trường `explanation` nếu có) chỉ mở ra khi người dùng chủ động nhấn nút **"Xem đáp án"**.
